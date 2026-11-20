@@ -3364,6 +3364,206 @@
    ],
    "tool": false,
    "feature": "hiring"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "living-wage",
+   "url": "/blog/living-wage/",
+   "keyword": "living wage",
+   "intent": "informational",
+   "volume": 40500,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "what is a living wage",
+    "living wage vs minimum wage",
+    "living wage calculator",
+    "living wage by state"
+   ],
+   "tool": false,
+   "feature": "payroll"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "total-compensation",
+   "url": "/blog/total-compensation/",
+   "keyword": "total compensation",
+   "intent": "informational",
+   "volume": 6600,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "what is total compensation",
+    "total compensation statement",
+    "total compensation package",
+    "total rewards"
+   ],
+   "tool": false,
+   "feature": "payroll"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "supplemental-wages",
+   "url": "/blog/supplemental-wages/",
+   "keyword": "supplemental wages",
+   "intent": "informational",
+   "volume": 2900,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "supplemental wages tax rate",
+    "bonus tax rate",
+    "supplemental pay",
+    "how are bonuses taxed"
+   ],
+   "tool": false,
+   "feature": "payroll"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "clopening",
+   "url": "/blog/clopening/",
+   "keyword": "clopening",
+   "intent": "informational",
+   "volume": 2400,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "clopening shift",
+    "clopening laws",
+    "rest between shifts",
+    "close open shift"
+   ],
+   "tool": false,
+   "feature": "scheduling"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "leave-of-absence",
+   "url": "/blog/leave-of-absence/",
+   "keyword": "leave of absence",
+   "intent": "informational",
+   "volume": 22200,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "what is a leave of absence",
+    "leave of absence policy",
+    "personal leave of absence",
+    "leave of absence request"
+   ],
+   "tool": false,
+   "feature": "pto"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "sabbatical",
+   "url": "/blog/sabbatical/",
+   "keyword": "sabbatical",
+   "intent": "informational",
+   "volume": 27100,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "what is a sabbatical",
+    "sabbatical leave",
+    "paid sabbatical",
+    "sabbatical policy"
+   ],
+   "tool": false,
+   "feature": "pto"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "okrs",
+   "url": "/blog/okrs/",
+   "keyword": "okrs",
+   "intent": "informational",
+   "volume": 33100,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "what are okrs",
+    "objectives and key results",
+    "okr examples",
+    "okr vs kpi"
+   ],
+   "tool": false,
+   "feature": "performance-reviews"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "employee-referral-program",
+   "url": "/blog/employee-referral-program/",
+   "keyword": "employee referral program",
+   "intent": "informational",
+   "volume": 6600,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "employee referral bonus",
+    "referral program ideas",
+    "how employee referrals work",
+    "referral bonus tax"
+   ],
+   "tool": false,
+   "feature": "hiring"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "personal-day",
+   "url": "/blog/personal-day/",
+   "keyword": "personal day",
+   "intent": "informational",
+   "volume": 8100,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "what is a personal day",
+    "personal day vs sick day",
+    "personal day policy",
+    "personal time off"
+   ],
+   "tool": false,
+   "feature": "pto"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "signing-bonus",
+   "url": "/blog/signing-bonus/",
+   "keyword": "signing bonus",
+   "intent": "informational",
+   "volume": 12100,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "sign-on bonus",
+    "signing bonus clawback",
+    "signing bonus tax",
+    "how signing bonuses work"
+   ],
+   "tool": false,
+   "feature": "hiring"
   }
  ],
  "features": [
