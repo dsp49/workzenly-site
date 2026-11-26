@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open Source Employee Monitoring Software: 5 Projects</title>
+  <meta name="description" content="Open source employee monitoring software compared: Kimai, ActivityWatch, Veyon, osquery and Wazuh, licenses, what each tracks and real self-hosting costs.">
+  <meta name="theme-color" content="#0b0b0b">
+  <link rel="canonical" href="https://workzenly.com/employee-monitoring/open-source-employee-monitoring-software/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Workzenly">
+  <meta property="og:url" content="https://workzenly.com/employee-monitoring/open-source-employee-monitoring-software/">
+  <meta property="og:title" content="Open Source Employee Monitoring Software: 5 Projects">
+  <meta property="og:description" content="Open source employee monitoring software compared: Kimai, ActivityWatch, Veyon, osquery and Wazuh, licenses, what each tracks and real self-hosting costs.">
+  <meta property="og:image" content="https://workzenly.com/og-image.png">
+  <meta property="article:published_time" content="2026-11-26">
+  <meta property="article:section" content="Employee monitoring">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/blog.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "Open source employee monitoring software: projects, licenses and costs",
+        "description": "Open source employee monitoring software compared: Kimai, ActivityWatch, Veyon, osquery and Wazuh, licenses, what each tracks and real self-hosting costs.",
+        "datePublished": "2026-11-26",
+        "dateModified": "2026-11-26",
+        "author": {
+          "@type": "Organization",
+          "sameAs": [
+            "https://www.linkedin.com/company/workzenly"
+          ],
+          "name": "Workzenly",
+          "url": "https://workzenly.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Workzenly",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://workzenly.com/apple-touch-icon.png"
+          }
+        },
+        "mainEntityOfPage": "https://workzenly.com/employee-monitoring/open-source-employee-monitoring-software/",
+        "image": "https://workzenly.com/og-image.png",
+        "keywords": "open source employee monitoring software",
+        "isPartOf": {
+          "@type": "CollectionPage",
+          "name": "Employee monitoring software",
+          "url": "https://workzenly.com/employee-monitoring/employee-monitoring-software/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://workzenly.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Employee monitoring",
+            "item": "https://workzenly.com/employee-monitoring/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Employee monitoring software",
+            "item": "https://workzenly.com/employee-monitoring/employee-monitoring-software/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Open source monitoring software",
+            "item": "https://workzenly.com/employee-monitoring/open-source-employee-monitoring-software/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is there a full open source alternative to tools like Teramind or Hubstaff?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not as a single product. Open source projects cover parts of the job: Kimai for team time tracking, ActivityWatch for personal app tracking, Veyon for classroom screen monitoring, and osquery and Wazuh for IT and security visibility. Combining them takes setup work, and none offers the payroll, scheduling and mobile clock-in features of commercial time and attendance tools."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is open source monitoring software safe to use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It can be safer than closed tools because the code is public and can be reviewed. Safety depends on how you run it: keep the server patched, restrict admin access, encrypt connections and back up data. A self-hosted system holding employee records that is never updated is a security risk, whatever its license."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use AGPL software like Kimai inside my company?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The AGPL allows free use and modification. Its main extra condition applies if you modify the software and let others interact with it over a network; then you must offer those users your modified source code. A company running Kimai unchanged for its own staff typically has no extra obligations, but check with counsel for your case."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does open source monitoring software take screenshots?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Some does. Veyon can show live screens in a lab, with screen recording as a commercial add-on. Kimai and ActivityWatch do not take screenshots, and osquery and Wazuh focus on system and security data rather than screen images. Before using any screen capture tool on employees, give written notice and limit it to clearly defined situations."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I still need to notify employees if I use open source tools?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Notice laws apply to the monitoring, not the software license. New York requires written notice at hiring, acknowledgment and a posted notice; Connecticut and Delaware also require advance notice. A short written policy that lists each tool and what it collects covers these states and builds trust elsewhere."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-keyword="open source employee monitoring software" data-intent="commercial" data-topic="Employee monitoring">
+
+<header class="nav">
+  <a class="logo" href="/" aria-label="Workzenly home"><img src="/assets/workzenly-logo-sm.png" alt="Workzenly" class="logo__img" width="168" height="52"></a>
+  <nav class="nav__links" aria-label="Main">
+    <a class="link" href="/features/">Features</a>
+    <a class="link" href="/features/scheduling/">Scheduling</a>
+    <a class="link" href="/features/payroll/">Payroll</a>
+    <a class="link" href="/solutions/">Solutions</a>
+    <a class="link" href="/pricing/">Pricing</a>
+    <a class="link" href="/blog/" aria-current="page">Resources</a>
+  </nav>
+  <a class="button button--small" href="/#start">Book a demo</a>
+</header>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="/">Home</a></li>
+    <li><a href="/employee-monitoring/">Employee monitoring</a></li>
+    <li><a href="/employee-monitoring/employee-monitoring-software/">Employee monitoring software</a></li>
+    <li aria-current="page">Open source monitoring software</li>
+  </ol>
+</nav>
+
+<main>
+  <header class="post-head">
+    <div class="post-head__text">
+      <h1>Open source employee monitoring software: projects, licenses and costs</h1>
+      <p class="post-head__lead">Five open source projects sorted by the job they do, what their licenses mean for an employer, and what it really costs to host monitoring yourself.</p>
+      <p class="post-meta"><span>By <b>Workzenly team</b></span><span>Updated November 26, 2026</span><span>7 min read</span></p>
+    </div>
+    <aside class="post-head__aside">
+      <strong>Rather not run a server?</strong>
+      <p>Workzenly is hosted time and attendance: GPS clock-ins, breaks, overtime and payroll-ready timesheets.</p>
+      <a class="button button--small" href="/features/time-and-attendance/">See time and attendance</a>
+    </aside>
+  </header>
+
+  <div class="post">
+    <nav class="toc" aria-label="On this page">
+      <p class="toc__title">On this page</p>
+      <ol>
+        <li><a href="#what-open-source-means">What open source means</a></li>
+        <li><a href="#licenses">Licenses in plain English</a></li>
+        <li><a href="#projects">Projects by job</a></li>
+        <li><a href="#self-hosting">Self-hosting costs</a></li>
+        <li><a href="#example">Example stack</a></li>
+        <li><a href="#fit">Where it fits</a></li>
+        <li><a href="#faq">Frequently asked questions</a></li>
+      </ol>
+    </nav>
+
+    <article class="prose">
+      <div class="summary">
+        <p class="summary__title">Quick answer</p>
+        <ul>
+          <li>Open source employee monitoring software is a set of focused projects, not one suite: Kimai, ActivityWatch, Veyon, osquery and Wazuh.</li>
+          <li>Licenses (AGPL, GPL, MPL, Apache) rarely affect a company using the software unchanged for its own staff.</li>
+          <li>No license fee, but you pay in servers, patches, backups and admin time; notice laws apply either way.</li>
+        </ul>
+      </div>
+
+<p>Open source employee monitoring software lets you read the code, host it on your own server and pay no license fee. In practice, no single open source project does everything a commercial monitoring suite does. Instead there are focused projects: Kimai for team time tracking, ActivityWatch for personal activity tracking, Veyon for classroom-style screen monitoring, and osquery and Wazuh for IT and security visibility. This guide explains what each one does, what its license asks of you, and what self-hosting really costs a US small or mid-sized business.</p>
+
+      <h2 id="what-open-source-means">What open source means for monitoring</h2>
+      <p>"Open source" describes the license, not the price or the hosting. Three things change when you choose an open source tool:</p>
+      <ul>
+        <li><strong>You can verify what it collects.</strong> Commercial agents are black boxes. With open source, your IT team, or an outside auditor, can confirm exactly which data leaves each device. That is a real trust advantage when you tell employees what is monitored.</li>
+        <li><strong>You choose where data lives.</strong> Self-hosting keeps time records and logs on servers you control, which helps when clients or regulators ask where employee data is stored.</li>
+        <li><strong>You take on the operations.</strong> Installing, securing, backing up and upgrading the software becomes your job, unless you pay for a managed version.</li>
+      </ul>
+      <p>Open source is not the same as free of cost. Our guide to <a href="/employee-monitoring/free-employee-monitoring-software/">free employee monitoring software</a> compares open source tools with hosted free plans and trials.</p>
+
+      <h2 id="licenses">Licenses in plain English</h2>
+      <p>The license decides what you may do with the code, especially if you change it. This is a summary, not legal advice.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>License</th><th>Used by</th><th>What it means for an employer using it internally</th></tr></thead>
+          <tbody>
+            <tr><td>AGPL 3</td><td>Kimai</td><td>Free to use and modify. If you modify it and let others use it over a network, you must offer them your modified source code.</td></tr>
+            <tr><td>GPL 2</td><td>Veyon, Wazuh (core), osquery (dual)</td><td>Free to use and modify. Sharing obligations apply when you distribute the software to others.</td></tr>
+            <tr><td>MPL 2.0</td><td>ActivityWatch</td><td>Free to use. Changes to MPL-licensed files must stay open if you distribute them.</td></tr>
+            <tr><td>Apache 2.0</td><td>osquery (dual), some Wazuh components</td><td>Permissive: use, modify and distribute with attribution and the license notice.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>For a company that installs a tool unchanged for its own staff, these licenses rarely create obligations. They matter when your developers customize the code or you host it for clients.</p>
+
+      <h2 id="projects">Open source employee monitoring software, by job</h2>
+      <p>We grouped the projects by the question each one answers. All five are actively published on their project sites and GitHub as of November 2026.</p>
+
+      <h3 id="kimai">Kimai</h3>
+      <p><strong>License:</strong> AGPL 3 · <strong>Job:</strong> team time tracking and punch-in time clock</p>
+      <p>Kimai is the most complete open source option for tracking work hours across a team. You can run it with Docker on your own server, group users into teams with their own permissions, switch on a punch in and punch out mode so it behaves like a time clock, and export timesheets to Excel, PDF, CSV or HTML. It also creates invoices and has a JSON API for connecting other systems. The project offers a paid managed cloud for teams that do not want to host it.</p>
+      <div class="proscons"><div class="pros"><p>Good fit when</p><ul><li>You need hours and projects, not screen activity</li><li>You want full control of where time data lives</li><li>Someone on staff can run a small web server</li></ul></div><div class="cons"><p>Watch out for</p><ul><li>No screenshots or activity tracking, by design</li><li>No built-in GPS or geofencing at clock-in</li><li>You own backups, upgrades and security patches</li></ul></div></div>
+      <p>Source and docs: <a href="https://www.kimai.org/" target="_blank" rel="noopener">kimai.org</a>.</p>
+      <h3 id="activitywatch">ActivityWatch</h3>
+      <p><strong>License:</strong> MPL 2.0 · <strong>Job:</strong> personal app and website tracking</p>
+      <p>ActivityWatch records which applications and websites a person uses and stores everything on that person's own device. It runs on Windows, macOS, Linux and Android, with browser extensions for Chrome and Firefox. There is no admin console and no central server, so it is a self-tracking tool. Some teams suggest it to employees who want to understand their own focus time and choose what, if anything, to share.</p>
+      <div class="proscons"><div class="pros"><p>Good fit when</p><ul><li>Employees want to track their own habits voluntarily</li><li>You want zero data leaving the device</li><li>Mixed Windows, Mac and Linux machines</li></ul></div><div class="cons"><p>Watch out for</p><ul><li>No team dashboard or central reporting</li><li>Not designed for employer oversight</li><li>Each user installs and manages it</li></ul></div></div>
+      <p>Source and docs: <a href="https://github.com/ActivityWatch/activitywatch" target="_blank" rel="noopener">ActivityWatch on GitHub</a>.</p>
+      <h3 id="veyon">Veyon</h3>
+      <p><strong>License:</strong> GPL 2 · <strong>Job:</strong> classroom and lab screen monitoring</p>
+      <p>Veyon is classroom management software for schools: a teacher or administrator can view a grid of screens in a computer lab, take remote control, send messages and lock workstations to get attention. Its documentation lists Windows 10 and 11 and several Linux distributions. Features such as internet access control and screen recording are commercial add-ons. Some businesses use it for training rooms; it is not built for tracking employee hours or productivity.</p>
+      <div class="proscons"><div class="pros"><p>Good fit when</p><ul><li>Training rooms or labs with shared computers</li><li>Supervised sessions where everyone knows screens are visible</li><li>Mixed Windows and Linux labs</li></ul></div><div class="cons"><p>Watch out for</p><ul><li>Live screen viewing is highly invasive for everyday work</li><li>No macOS version listed</li><li>Screen recording is a paid add-on</li></ul></div></div>
+      <p>Source and docs: <a href="https://veyon.io/en/" target="_blank" rel="noopener">veyon.io</a>.</p>
+
+      <aside class="cta-inline" aria-label="See Workzenly time and attendance">
+        <div>
+          <p class="cta-inline__title">Want accurate hours without running a server?</p>
+          <p>Workzenly gives hourly teams GPS and geofenced clock-ins on phones or a shared kiosk, break and overtime tracking, and timesheets that go to payroll. We host it, so there is nothing to patch.</p>
+        </div>
+        <a class="cta-inline__btn" href="/features/time-and-attendance/">See time and attendance</a>
+      </aside>
+
+      <h3 id="osquery">osquery</h3>
+      <p><strong>License:</strong> Apache 2.0 and GPL 2 · <strong>Job:</strong> endpoint visibility for IT and security</p>
+      <p>osquery turns the operating system into a database you query with SQL: running processes, installed software, logged-in users, open network connections, USB devices and more. It runs on Linux, macOS and Windows. Facebook released it, and in 2019 the Linux Foundation announced a new foundation to steward the project. osquery answers questions about devices, not about how employees spend their time.</p>
+      <div class="proscons"><div class="pros"><p>Good fit when</p><ul><li>IT needs an inventory and security baseline across a fleet</li><li>You have staff comfortable with SQL</li><li>You want the same tool on Linux, macOS and Windows</li></ul></div><div class="cons"><p>Watch out for</p><ul><li>Needs a separate fleet manager to query many machines centrally</li><li>Raw data, not ready-made HR reports</li><li>Can collect sensitive data if queries are not scoped</li></ul></div></div>
+      <p>Source and docs: <a href="https://github.com/osquery/osquery" target="_blank" rel="noopener">osquery on GitHub</a>.</p>
+      <h3 id="wazuh">Wazuh</h3>
+      <p><strong>License:</strong> mostly GPL 2, some components Apache 2.0 · <strong>Job:</strong> security monitoring (SIEM and XDR)</p>
+      <p>Wazuh is an open source security platform. Its agents and server provide intrusion detection, log analysis with rule-based alerts, file integrity monitoring, vulnerability detection, configuration assessment and active response. It is used by security teams to spot attacks and policy violations across servers, laptops and cloud workloads. A managed Wazuh Cloud service is also offered.</p>
+      <div class="proscons"><div class="pros"><p>Good fit when</p><ul><li>You need security event monitoring and compliance evidence</li><li>You run Linux servers alongside desktops</li><li>You have a security or IT person to tune rules</li></ul></div><div class="cons"><p>Watch out for</p><ul><li>Rule tuning and alert triage take real time</li><li>Supported agent platforms vary by version; check the docs</li><li>Not a productivity or attendance tool</li></ul></div></div>
+      <p>Source and docs: <a href="https://github.com/wazuh/wazuh" target="_blank" rel="noopener">Wazuh on GitHub</a>.</p>
+
+      <h2 id="self-hosting">What self-hosting really costs</h2>
+      <p>No license fee does not mean no cost. Budget for these before you choose open source:</p>
+      <ul>
+        <li><strong>A server.</strong> A small cloud virtual machine or an office server, plus a domain and a TLS certificate.</li>
+        <li><strong>Setup time.</strong> Installing with Docker, connecting email for password resets, configuring single sign-on if you use it, and importing users.</li>
+        <li><strong>Upgrades and patches.</strong> Security fixes ship regularly. A monitoring system that holds employee data and is left unpatched becomes a liability.</li>
+        <li><strong>Backups and restores.</strong> Time records may be needed years later. The FLSA requires employers to keep payroll records for at least three years and time cards for at least two.</li>
+        <li><strong>Support.</strong> Community forums are helpful but not on call. Some projects sell paid support or a managed cloud.</li>
+      </ul>
+      <p>A simple test: if nobody on your team would notice and fix a failed backup within a week, a hosted product is probably safer. Our guide to <a href="/employee-monitoring/employee-monitoring-software-pricing-models/">employee monitoring software pricing</a> shows how hosted per-user pricing compares.</p>
+
+      <h2 id="example">Example: a 25-person services firm</h2>
+      <p>A 25-person IT services firm wants project hours for client billing, proof of when field technicians start jobs, and basic security visibility on its laptops. An open source stack could look like this:</p>
+      <ol>
+        <li><strong>Kimai</strong> for project time and client invoices, self-hosted on a small cloud server.</li>
+        <li><strong>osquery</strong> on company laptops for a software inventory and USB device checks, reviewed by the IT lead.</li>
+        <li><strong>A written policy</strong> listing exactly what each tool collects, signed by every employee.</li>
+      </ol>
+      <p>What the stack does not cover is just as useful to know. None of these projects records GPS location at clock-in for technicians on site or checks a shared kiosk punch, and none sends approved hours with overtime worked out into payroll. Those gaps are why many firms pair open source IT tools with a hosted time and attendance system.</p>
+
+      <h2 id="fit">Where open source fits, and where it does not</h2>
+      <p>Open source tools are strongest at IT and security visibility, where osquery and Wazuh are widely used, and at simple time tracking with Kimai. They are weakest at the parts employers care about most for hourly staff: mobile clock-ins with location, shift schedules, break rules, overtime and payroll. If your staff use Linux heavily, our guide to <a href="/employee-monitoring/employee-monitoring-software-for-linux/">Linux employee monitoring software</a> covers commercial agents and server auditing as well. If you are comparing paid suites, start with our <a href="/employee-monitoring/best-employee-monitoring-software/">best employee monitoring software</a> list, and for security-focused programs read <a href="/employee-monitoring/what-is-data-loss-prevention/">what data loss prevention is</a>.</p>
+      <p>Whatever you choose, notice rules still apply. New York, Connecticut and Delaware require advance notice of electronic monitoring. The <a href="/employee-monitoring/employee-monitoring-software/">employee monitoring software</a> hub summarizes those rules, and our complete guide to <a href="/employee-monitoring/">employee monitoring</a> covers policy and rollout.</p>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq-list">
+        <details><summary>Is there a full open source alternative to tools like Teramind or Hubstaff?</summary><p>Not as a single product. Open source projects cover parts of the job: Kimai for team time tracking, ActivityWatch for personal app tracking, Veyon for classroom screen monitoring, and osquery and Wazuh for IT and security visibility. Combining them takes setup work, and none offers the payroll, scheduling and mobile clock-in features of commercial time and attendance tools.</p></details>
+        <details><summary>Is open source monitoring software safe to use?</summary><p>It can be safer than closed tools because the code is public and can be reviewed. Safety depends on how you run it: keep the server patched, restrict admin access, encrypt connections and back up data. A self-hosted system holding employee records that is never updated is a security risk, whatever its license.</p></details>
+        <details><summary>Can I use AGPL software like Kimai inside my company?</summary><p>Yes. The AGPL allows free use and modification. Its main extra condition applies if you modify the software and let others interact with it over a network; then you must offer those users your modified source code. A company running Kimai unchanged for its own staff typically has no extra obligations, but check with counsel for your case.</p></details>
+        <details><summary>Does open source monitoring software take screenshots?</summary><p>Some does. Veyon can show live screens in a lab, with screen recording as a commercial add-on. Kimai and ActivityWatch do not take screenshots, and osquery and Wazuh focus on system and security data rather than screen images. Before using any screen capture tool on employees, give written notice and limit it to clearly defined situations.</p></details>
+        <details><summary>Do I still need to notify employees if I use open source tools?</summary><p>Yes. Notice laws apply to the monitoring, not the software license. New York requires written notice at hiring, acknowledgment and a posted notice; Connecticut and Delaware also require advance notice. A short written policy that lists each tool and what it collects covers these states and builds trust elsewhere.</p></details>
+      </div>
+
+      <aside class="cta-inline cta-inline--quiet" aria-label="Book a demo">
+        <div>
+          <p class="cta-inline__title">See hosted time and attendance for hourly teams</p>
+          <p>Book a 20-minute demo to see GPS clock-ins, kiosk mode, overtime alerts and timesheets that flow into payroll.</p>
+        </div>
+        <a class="cta-inline__btn" href="/#start">Book a demo</a>
+      </aside>
+
+      <div class="byline">
+        <span class="byline__mark" aria-hidden="true">W</span>
+        <p>Written by the Workzenly team, who build time clock, scheduling, PTO and payroll software for US businesses. This guide is general information, not legal advice. Product features, plans and platform support change often; confirm current details on each vendor's site, and check federal and state monitoring rules with an employment attorney.</p>
+      </div>
+    </article>
+  </div>
+
+  <section class="related" aria-labelledby="related-title">
+    <h2 id="related-title">Keep reading</h2>
+    <div class="related__list">
+      <a class="related__item" href="/employee-monitoring/employee-monitoring-software-for-linux/"><b>Linux employee monitoring software</b><span>Employee monitoring software</span></a>
+      <a class="related__item" href="/employee-monitoring/free-employee-monitoring-software/"><b>Free employee monitoring software</b><span>Employee monitoring software</span></a>
+      <a class="related__item" href="/employee-monitoring/what-is-data-loss-prevention/"><b>What is data loss prevention?</b><span>Insider threat detection</span></a>
+    </div>
+  </section>
+
+  <section class="close-cta" aria-labelledby="close-title">
+    <h2 id="close-title">Run time, schedules and pay in one place</h2>
+    <div class="close-cta__side">
+      <p>Workzenly handles time clocks, schedules, PTO and payroll for employers, and gives every employee one app for all of it.</p>
+      <a class="button" href="/#start">Book a demo</a>
+    </div>
+  </section>
+</main>
+
+<footer class="simple-foot">
+  <div class="simple-foot__brand"><a class="logo" href="/" aria-label="Workzenly home"><img src="/assets/workzenly-logo-sm.png" alt="Workzenly" class="logo__img" width="168" height="52" loading="lazy"></a><p>© <span id="year">2026</span> Workzenly</p></div>
+  <nav aria-label="Footer">
+    <a href="/features/time-clock/">Time clock</a>
+    <a href="/features/scheduling/">Scheduling</a>
+    <a href="/features/payroll/">Payroll</a>
+    <a href="/features/pto/">PTO</a>
+    <a href="/solutions/">Solutions</a>
+    <a href="/tools/">Best tools</a>
+    <a href="/templates/">Free templates</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/blog/">Guides</a>
+  </nav>
+  <p><a href="mailto:info@workzenly.com">info@workzenly.com</a> · <a href="https://www.linkedin.com/company/workzenly" target="_blank" rel="noopener">LinkedIn</a></p>
+</footer>
+
+<script src="/blog.js" defer></script>
+</body>
+</html>

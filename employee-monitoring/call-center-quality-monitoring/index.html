@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Call Center Quality Monitoring: A Step-by-Step Guide</title>
+  <meta name="description" content="How call center quality monitoring works: build a scorecard, sample calls fairly, calibrate reviewers and coach agents, with a sample QA form.">
+  <meta name="theme-color" content="#0b0b0b">
+  <link rel="canonical" href="https://workzenly.com/employee-monitoring/call-center-quality-monitoring/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Workzenly">
+  <meta property="og:url" content="https://workzenly.com/employee-monitoring/call-center-quality-monitoring/">
+  <meta property="og:title" content="Call Center Quality Monitoring: A Step-by-Step Guide">
+  <meta property="og:description" content="How call center quality monitoring works: build a scorecard, sample calls fairly, calibrate reviewers and coach agents, with a sample QA form.">
+  <meta property="og:image" content="https://workzenly.com/og-image.png">
+  <meta property="article:published_time" content="2026-11-26">
+  <meta property="article:section" content="Employee monitoring">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/blog.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Call center quality monitoring: build a QA program agents trust",
+      "description": "How call center quality monitoring works: build a scorecard, sample calls fairly, calibrate reviewers and coach agents, with a sample QA form.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@type": "Organization",
+        "sameAs": [
+          "https://www.linkedin.com/company/workzenly"
+        ],
+        "name": "Workzenly",
+        "url": "https://workzenly.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Workzenly",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://workzenly.com/apple-touch-icon.png"
+        }
+      },
+      "mainEntityOfPage": "https://workzenly.com/employee-monitoring/call-center-quality-monitoring/",
+      "image": "https://workzenly.com/og-image.png",
+      "keywords": "call center quality monitoring, call center QA, quality assurance scorecard, call calibration, agent coaching"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://workzenly.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Employee monitoring",
+          "item": "https://workzenly.com/employee-monitoring/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Monitoring by industry",
+          "item": "https://workzenly.com/employee-monitoring/employee-monitoring-by-industry/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Call center quality monitoring",
+          "item": "https://workzenly.com/employee-monitoring/call-center-quality-monitoring/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many calls should QA review per agent?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no legal or industry-wide number. Many teams start with a small random sample each month per agent, add targeted reviews of complaints, transfers and long calls, and review new hires more often. If your platform scores every call automatically, use those scores to pick which calls a human reviewer should hear."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is call calibration in a call center?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Calibration is a regular session where several reviewers score the same interactions on their own, then compare results item by item and agree on the correct score. It keeps quality scores consistent across supervisors, exposes vague scorecard items, and gives agents confidence that their score does not depend on who reviewed the call."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should QA scores affect agent pay?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They can, but only once the program is stable. Before tying bonuses to quality scores, make sure the scorecard is calibrated, the sample is representative, and agents can dispute scores. Combine QA with outcome measures such as resolution and satisfaction so agents are not rewarded for following a script while customers still call back."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between quality monitoring and quality assurance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In most contact centers the terms are used interchangeably. Strictly, quality monitoring is the act of reviewing and scoring interactions, while quality assurance is the wider program: standards, scorecards, calibration, coaching and process fixes. Monitoring produces the data; assurance decides what to do with it."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body data-keyword="call center quality monitoring" data-intent="informational" data-topic="Employee monitoring">
+
+<header class="nav">
+  <a class="logo" href="/" aria-label="Workzenly home"><img src="/assets/workzenly-logo-sm.png" alt="Workzenly" class="logo__img" width="168" height="52"></a>
+  <nav class="nav__links" aria-label="Main">
+    <a class="link" href="/features/">Features</a>
+    <a class="link" href="/features/scheduling/">Scheduling</a>
+    <a class="link" href="/features/payroll/">Payroll</a>
+    <a class="link" href="/solutions/">Solutions</a>
+    <a class="link" href="/pricing/">Pricing</a>
+    <a class="link" href="/blog/" aria-current="page">Resources</a>
+  </nav>
+  <a class="button button--small" href="/#start">Book a demo</a>
+</header>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="/">Home</a></li>
+    <li><a href="/employee-monitoring/">Employee monitoring</a></li>
+    <li><a href="/employee-monitoring/employee-monitoring-by-industry/">Monitoring by industry</a></li>
+    <li aria-current="page">Call center quality monitoring</li>
+  </ol>
+</nav>
+
+<main>
+  <header class="post-head">
+    <div class="post-head__text">
+      <h1>Call center quality monitoring: build a QA program agents trust</h1>
+      <p class="post-head__lead">A practical way to review calls, score them consistently and turn the scores into better conversations, with a sample scorecard you can adapt.</p>
+      <p class="post-meta"><span>By <b>Workzenly team</b></span><span>Updated November 26, 2026</span><span>6 min read</span></p>
+    </div>
+    <aside class="post-head__aside">
+      <strong>Coaching sessions need a slot</strong>
+      <p>Workzenly schedules coaching and training time into agent shifts and records it as paid hours.</p>
+      <a class="button button--small" href="/features/scheduling/">See scheduling</a>
+    </aside>
+  </header>
+
+  <div class="post">
+    <nav class="toc" aria-label="On this page">
+      <p class="toc__title">On this page</p>
+      <ol>
+        <li><a href="#what">What it is</a></li>
+        <li><a href="#goals">Set the goals</a></li>
+        <li><a href="#scorecard">Build the scorecard</a></li>
+        <li><a href="#sampling">Choose which calls</a></li>
+        <li><a href="#calibration">Calibrate reviewers</a></li>
+        <li><a href="#coaching">Coach, don't police</a></li>
+        <li><a href="#metrics">Metrics that mislead</a></li>
+        <li><a href="#rules">Fairness and the law</a></li>
+        <li><a href="#faq">Questions</a></li>
+      </ol>
+    </nav>
+
+    <article class="prose">
+<div class="summary">
+        <p class="summary__title">Quick answer</p>
+        <ul>
+          <li>Call center quality monitoring means reviewing a sample of customer interactions against a written scorecard, then coaching agents on what the reviews show.</li>
+          <li>A good program has four parts: a short scorecard tied to customer outcomes, a fair sampling rule, regular calibration between reviewers, and coaching agents can act on.</li>
+          <li>Quality scores work best beside, not instead of, outcome metrics such as first contact resolution and customer satisfaction.</li>
+        </ul>
+      </div>
+
+      <p>Call center quality monitoring is the process of listening to or reading customer interactions, scoring them against a standard, and using the results to coach agents and fix broken processes. The software that records calls is only the starting point; the program around it decides whether customers notice a difference. This guide walks through building that program step by step: goals, scorecard, sampling, calibration, coaching and the metrics that mislead. For the tools themselves, see our buyer's guide to <a href="/employee-monitoring/call-center-monitoring-software/">call center monitoring software</a>. Both are part of our guide on <a href="/employee-monitoring/employee-monitoring-by-industry/">employee monitoring by industry</a>.</p>
+
+      <h2 id="what">What call center quality monitoring covers</h2>
+      <p>Quality monitoring, often shortened to QA, answers one question: did this interaction meet the standard the business set? It usually covers three kinds of behavior.</p>
+      <ul>
+        <li><strong>Compliance:</strong> required disclosures, identity verification, recording notices and anything a regulator or contract demands. These are pass or fail.</li>
+        <li><strong>Resolution:</strong> did the agent understand the problem, give a correct answer and set the right next step?</li>
+        <li><strong>Experience:</strong> tone, clarity, empathy and effort. Did the customer have to repeat themselves or wait in silence?</li>
+      </ul>
+      <p>Quality monitoring is not the same as productivity tracking. Counting calls per hour tells you how busy an agent was. Reviewing the calls tells you whether the work was any good.</p>
+
+      <h2 id="goals">Step 1: Set the goals before the form</h2>
+      <p>Start by writing down what good looks like for your customers, in plain words. For example: "Customers get a correct answer on the first contact, hear the required disclosures, and never have to repeat their account details." Every scorecard question should trace back to a sentence like that.</p>
+      <p>Then decide what the program is for. Most centers use QA for three purposes: coaching individual agents, finding process problems (a confusing policy, a broken tool), and proving compliance. Write down which decisions QA scores will feed. If scores will affect bonuses or discipline, the form, the sampling and the dispute process all need to be stricter and better documented.</p>
+
+      <h2 id="scorecard">Step 2: Build a short scorecard</h2>
+      <p>The most common mistake is a 40-question form that takes a reviewer 30 minutes per call and tells the agent nothing. Aim for 8 to 12 items that an agent can remember. Separate auto-fail compliance items from weighted behavior items, so one missed disclosure is not buried in an 87% score.</p>
+      <p>Here is a sample scorecard for a customer support line. Adjust the weights to your goals.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Section</th><th>Item</th><th>Scoring</th><th class="num">Weight</th></tr></thead>
+          <tbody>
+            <tr><td>Compliance</td><td>Recording notice given or confirmed</td><td>Pass / fail (auto-fail)</td><td class="num">n/a</td></tr>
+            <tr><td>Compliance</td><td>Identity verified before account details shared</td><td>Pass / fail (auto-fail)</td><td class="num">n/a</td></tr>
+            <tr><td>Resolution</td><td>Identified the real reason for the contact</td><td>0 / 1 / 2</td><td class="num">20%</td></tr>
+            <tr><td>Resolution</td><td>Gave a correct, complete answer</td><td>0 / 1 / 2</td><td class="num">25%</td></tr>
+            <tr><td>Resolution</td><td>Set clear next steps and timing</td><td>0 / 1 / 2</td><td class="num">15%</td></tr>
+            <tr><td>Experience</td><td>Clear language, no unexplained jargon</td><td>0 / 1 / 2</td><td class="num">10%</td></tr>
+            <tr><td>Experience</td><td>Acknowledged the customer's situation</td><td>0 / 1 / 2</td><td class="num">10%</td></tr>
+            <tr><td>Experience</td><td>Managed holds and silence (explained, checked back)</td><td>0 / 1 / 2</td><td class="num">10%</td></tr>
+            <tr><td>Process</td><td>Accurate notes and disposition in the system</td><td>0 / 1 / 2</td><td class="num">10%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Write a one-line definition for each score. "2 = answer correct and complete; 1 = correct but missing a step the customer needed; 0 = incorrect or no answer." Definitions are what make calibration possible.</p>
+
+      <h2 id="sampling">Step 3: Choose which calls to review</h2>
+      <p>Random sampling is fair but can miss problems. Targeted sampling finds problems but can feel like a hunt. Most programs mix both:</p>
+      <ul>
+        <li><strong>A random base sample</strong> per agent each month, spread across days, times and call types, so every agent is judged on a representative set.</li>
+        <li><strong>Targeted reviews</strong> for long calls, repeat callers, transfers, complaints, cancellations and low survey scores. Score these for process insight, and be careful about counting them in an agent's personal average.</li>
+        <li><strong>New-hire reviews</strong> at a higher rate during the first weeks on the phones.</li>
+      </ul>
+      <p>How many calls per agent is a judgment call. A handful of reviews a month gives a rough picture; it is not statistically precise. If your platform offers automated scoring of every interaction, use it to choose which calls a human should hear, not as a final grade on its own.</p>
+
+      <aside class="cta-inline" aria-label="See Workzenly scheduling">
+        <div>
+          <p class="cta-inline__title">Protect coaching time on the schedule</p>
+          <p>Workzenly lets you block coaching and training slots inside agent shifts, publish them to every phone and record the time as paid hours, so QA feedback actually gets delivered.</p>
+        </div>
+        <a class="cta-inline__btn" href="/features/scheduling/">See scheduling</a>
+      </aside>
+
+      <h2 id="calibration">Step 4: Calibrate reviewers every month</h2>
+      <p>Calibration is the habit that keeps scores fair. Without it, an agent's score depends on which supervisor pulled the call.</p>
+      <ol>
+        <li>Pick three to five interactions of different types, including at least one borderline call.</li>
+        <li>Every reviewer scores them alone, before the meeting.</li>
+        <li>Compare item by item. Discuss only the items where scores differ.</li>
+        <li>Agree on the right score and update the written definition if it caused the disagreement.</li>
+        <li>Track the spread over time. If reviewers are still far apart on the same item after several sessions, rewrite the item.</li>
+      </ol>
+      <p>Invite an experienced agent to sit in now and then. Agents who see how scores are set trust them more, and they often spot items that do not match how the job really works.</p>
+
+      <h2 id="coaching">Step 5: Coach, don't police</h2>
+      <p>Scores only change behavior when they reach the agent quickly and with something specific to try. A good coaching session takes 15 to 20 minutes:</p>
+      <ul>
+        <li>Listen to one call together. Let the agent say what went well and what they would change.</li>
+        <li>Focus on one behavior, not the whole scorecard.</li>
+        <li>Agree on one thing to try this week, and check back in the next session.</li>
+        <li>Share good calls too. Playing a strong call in a team huddle teaches more than a list of misses.</li>
+      </ul>
+      <p>Give agents a way to dispute a score with a short written reason, reviewed by someone other than the original evaluator. A dispute process costs little and does more for trust than any message from leadership. Our guide to <a href="/employee-monitoring/employee-monitoring-and-morale/">employee monitoring and morale</a> covers why perceived fairness matters so much.</p>
+      <p>Coaching time is work time. For non-exempt agents, coaching sessions, training and team huddles are hours worked and must be paid, including any that run before or after the scheduled shift.</p>
+
+      <h2 id="metrics">Metrics that mislead when used alone</h2>
+      <p>Quality scores sit beside operational metrics. Each tells part of the story, and each can be gamed when it is the only target.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Metric</th><th>What it shows</th><th>Risk when used alone</th></tr></thead>
+          <tbody>
+            <tr><td>Average handle time</td><td>How long interactions take</td><td>Agents rush, transfer or hang up to stay under target, and repeat calls rise</td></tr>
+            <tr><td>First contact resolution</td><td>Whether the issue was solved the first time</td><td>Hard to measure precisely; agents may avoid closing tickets</td></tr>
+            <tr><td>Customer satisfaction survey</td><td>How the customer felt</td><td>Low response rates; scores reflect policy as much as the agent</td></tr>
+            <tr><td>QA score</td><td>Whether the agent followed the standard</td><td>Can reward script-reading over solving the problem</td></tr>
+            <tr><td>Schedule adherence</td><td>Whether agents were available when planned</td><td>Punishes agents who stay on long calls to finish the job</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Look at them together. An agent with high QA scores, low handle time and many repeat callers is probably closing calls too early. For a broader view of measuring work without distorting it, see our hub on <a href="/employee-monitoring/employee-productivity-metrics/">employee productivity metrics</a>.</p>
+
+      <h2 id="rules">Fairness and the law</h2>
+      <p>Quality monitoring of business calls is lawful in the US when callers are told about recording where state law requires it and employees know their calls are reviewed. A few rules shape how the program runs:</p>
+      <ul>
+        <li><strong>Tell agents in writing.</strong> New York, Connecticut and Delaware require notice before monitoring employee phone or electronic communications, and a written QA policy is good practice everywhere.</li>
+        <li><strong>Be careful with emotion scoring.</strong> California's AB 1883, effective January 1, 2027, restricts AI tools that infer employees' emotional states, according to <a href="https://www.fisherphillips.com/en/insights/insights/californias-new-workplace-laws-put-ai-and-employee-monitoring-in-the-spotlight" target="_blank" rel="noopener">Fisher Phillips</a>. Score observable behavior ("acknowledged the customer's situation"), not inferred feelings.</li>
+        <li><strong>Leave protected activity alone.</strong> Agents talking with each other about pay or working conditions are protected under the National Labor Relations Act. QA reviews should cover customer interactions, not internal chats about the job.</li>
+        <li><strong>Use the same standard for everyone.</strong> Uneven sampling or scoring can look like discrimination if it lines up with a protected group. Calibration and documented sampling rules are your evidence of consistency.</li>
+      </ul>
+      <p>The same principles apply in other customer-facing industries. Retailers reviewing register footage face similar fairness questions; see <a href="/employee-monitoring/retail-employee-monitoring/">retail employee monitoring</a>. For the wider picture of how employers monitor, start with our <a href="/employee-monitoring/">employee monitoring guide</a>.</p>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq-list">
+        <details><summary>How many calls should QA review per agent?</summary><p>There is no legal or industry-wide number. Many teams start with a small random sample each month per agent, add targeted reviews of complaints, transfers and long calls, and review new hires more often. If your platform scores every call automatically, use those scores to pick which calls a human reviewer should hear.</p></details>
+        <details><summary>What is call calibration in a call center?</summary><p>Calibration is a regular session where several reviewers score the same interactions on their own, then compare results item by item and agree on the correct score. It keeps quality scores consistent across supervisors, exposes vague scorecard items, and gives agents confidence that their score does not depend on who reviewed the call.</p></details>
+        <details><summary>Should QA scores affect agent pay?</summary><p>They can, but only once the program is stable. Before tying bonuses to quality scores, make sure the scorecard is calibrated, the sample is representative, and agents can dispute scores. Combine QA with outcome measures such as resolution and satisfaction so agents are not rewarded for following a script while customers still call back.</p></details>
+        <details><summary>What is the difference between quality monitoring and quality assurance?</summary><p>In most contact centers the terms are used interchangeably. Strictly, quality monitoring is the act of reviewing and scoring interactions, while quality assurance is the wider program: standards, scorecards, calibration, coaching and process fixes. Monitoring produces the data; assurance decides what to do with it.</p></details>
+      </div>
+
+      <aside class="cta-inline cta-inline--quiet" aria-label="Book a demo">
+        <div>
+          <p class="cta-inline__title">Make room for coaching in every schedule</p>
+          <p>Book a 20-minute demo to see agent shifts, coaching blocks and paid hours in one place.</p>
+        </div>
+        <a class="cta-inline__btn" href="/#start">Book a demo</a>
+      </aside>
+
+      <div class="byline">
+        <span class="byline__mark" aria-hidden="true">W</span>
+        <p>Written by the Workzenly team, who build time clock, scheduling, PTO and payroll software for US businesses. This guide is general information, not legal advice. Federal, state and local rules change; confirm current requirements with your state labor department or an employment attorney.</p>
+      </div>
+    </article>
+  </div>
+
+  <section class="related" aria-labelledby="related-title">
+    <h2 id="related-title">Keep reading</h2>
+    <div class="related__list">
+      <a class="related__item" href="/employee-monitoring/call-center-monitoring-software/"><b>Call center monitoring software</b><span>Industry</span></a>
+      <a class="related__item" href="/employee-monitoring/employee-monitoring-by-industry/"><b>Employee monitoring by industry</b><span>Industry</span></a>
+      <a class="related__item" href="/employee-monitoring/employee-productivity-metrics/"><b>Employee productivity metrics</b><span>Metrics</span></a>
+    </div>
+  </section>
+
+  <section class="close-cta" aria-labelledby="close-title">
+    <h2 id="close-title">Run time, schedules and pay in one place</h2>
+    <div class="close-cta__side">
+      <p>Workzenly handles time clocks, schedules, PTO and payroll for employers, and gives every employee one app for all of it.</p>
+      <a class="button" href="/#start">Book a demo</a>
+    </div>
+  </section>
+</main>
+
+<footer class="simple-foot">
+  <div class="simple-foot__brand"><a class="logo" href="/" aria-label="Workzenly home"><img src="/assets/workzenly-logo-sm.png" alt="Workzenly" class="logo__img" width="168" height="52" loading="lazy"></a><p>© <span id="year">2026</span> Workzenly</p></div>
+  <nav aria-label="Footer">
+    <a href="/features/time-clock/">Time clock</a>
+    <a href="/features/scheduling/">Scheduling</a>
+    <a href="/features/payroll/">Payroll</a>
+    <a href="/features/pto/">PTO</a>
+    <a href="/solutions/">Solutions</a>
+    <a href="/tools/">Best tools</a>
+    <a href="/templates/">Free templates</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/blog/">Guides</a>
+  </nav>
+  <p><a href="mailto:info@workzenly.com">info@workzenly.com</a> · <a href="https://www.linkedin.com/company/workzenly" target="_blank" rel="noopener">LinkedIn</a></p>
+</footer>
+
+<script src="/blog.js" defer></script>
+</body>
+</html>

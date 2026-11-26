@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Linux Employee Monitoring Software: Wayland, Distros</title>
+  <meta name="description" content="Linux employee monitoring software in 2026: which vendors support Ubuntu, Fedora and RHEL, why Wayland breaks screenshots, and how to monitor Linux servers.">
+  <meta name="theme-color" content="#0b0b0b">
+  <link rel="canonical" href="https://workzenly.com/employee-monitoring/employee-monitoring-software-for-linux/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Workzenly">
+  <meta property="og:url" content="https://workzenly.com/employee-monitoring/employee-monitoring-software-for-linux/">
+  <meta property="og:title" content="Linux Employee Monitoring Software: Wayland, Distros">
+  <meta property="og:description" content="Linux employee monitoring software in 2026: which vendors support Ubuntu, Fedora and RHEL, why Wayland breaks screenshots, and how to monitor Linux servers.">
+  <meta property="og:image" content="https://workzenly.com/og-image.png">
+  <meta property="article:published_time" content="2026-11-26">
+  <meta property="article:section" content="Employee monitoring">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/blog.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "Linux employee monitoring software: desktops, Wayland and servers",
+        "description": "Linux employee monitoring software in 2026: which vendors support Ubuntu, Fedora and RHEL, why Wayland breaks screenshots, and how to monitor Linux servers.",
+        "datePublished": "2026-11-26",
+        "dateModified": "2026-11-26",
+        "author": {
+          "@type": "Organization",
+          "sameAs": [
+            "https://www.linkedin.com/company/workzenly"
+          ],
+          "name": "Workzenly",
+          "url": "https://workzenly.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Workzenly",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://workzenly.com/apple-touch-icon.png"
+          }
+        },
+        "mainEntityOfPage": "https://workzenly.com/employee-monitoring/employee-monitoring-software-for-linux/",
+        "image": "https://workzenly.com/og-image.png",
+        "keywords": "linux employee monitoring software",
+        "isPartOf": {
+          "@type": "CollectionPage",
+          "name": "Employee monitoring software",
+          "url": "https://workzenly.com/employee-monitoring/employee-monitoring-software/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://workzenly.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Employee monitoring",
+            "item": "https://workzenly.com/employee-monitoring/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Employee monitoring software",
+            "item": "https://workzenly.com/employee-monitoring/employee-monitoring-software/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Linux monitoring software",
+            "item": "https://workzenly.com/employee-monitoring/employee-monitoring-software-for-linux/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does employee monitoring software work on Wayland?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Often only partly. Wayland stops apps from reading other windows or capturing the screen without permission, so many agents lose screenshots and window tracking. Hubstaff and Time Doctor tell Linux users to run an Xorg session, and Insightful's Linux guide supports X11 only. Test any agent on a Wayland session before rolling it out."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which monitoring tools support Ubuntu?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Several vendors list Ubuntu: Teramind supports Ubuntu 24 and newer, Insightful's beta guide lists Ubuntu 20.04 and newer, DeskTime supports Ubuntu LTS 22.04, 24.04 and 26.04, and Hubstaff and Time Doctor offer Ubuntu apps. Check each vendor's current list, since supported releases change and some features need an X11 session."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I monitor activity on a Linux server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use server tools rather than desktop agents. The Linux audit system (auditd) records events such as logins, privileged commands and changes to sensitive files. osquery lets you query system state with SQL, and Wazuh adds alerting, file integrity monitoring and intrusion detection. Send logs to a central place and limit who can read them."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can an employer see my screen on a Linux work computer?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It depends on the software and session type. On X11, an installed agent can capture the screen. On Wayland, screen capture normally requires permission through the desktop's sharing prompt, although an admin with root access can change system configuration. Check your employer's monitoring policy, which notice laws in New York, Connecticut and Delaware require."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is ActivTrak available for Linux?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not as a native desktop agent. ActivTrak offers agents for Windows, macOS and ChromeOS. Its help center says the ChromeOS agent can be used in the Chrome browser on systems such as Linux that lack their own agent, which tracks browser activity but not desktop applications outside Chrome."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-keyword="linux employee monitoring software" data-intent="commercial" data-topic="Employee monitoring">
+
+<header class="nav">
+  <a class="logo" href="/" aria-label="Workzenly home"><img src="/assets/workzenly-logo-sm.png" alt="Workzenly" class="logo__img" width="168" height="52"></a>
+  <nav class="nav__links" aria-label="Main">
+    <a class="link" href="/features/">Features</a>
+    <a class="link" href="/features/scheduling/">Scheduling</a>
+    <a class="link" href="/features/payroll/">Payroll</a>
+    <a class="link" href="/solutions/">Solutions</a>
+    <a class="link" href="/pricing/">Pricing</a>
+    <a class="link" href="/blog/" aria-current="page">Resources</a>
+  </nav>
+  <a class="button button--small" href="/#start">Book a demo</a>
+</header>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="/">Home</a></li>
+    <li><a href="/employee-monitoring/">Employee monitoring</a></li>
+    <li><a href="/employee-monitoring/employee-monitoring-software/">Employee monitoring software</a></li>
+    <li aria-current="page">Linux monitoring software</li>
+  </ol>
+</nav>
+
+<main>
+  <header class="post-head">
+    <div class="post-head__text">
+      <h1>Linux employee monitoring software: desktops, Wayland and servers</h1>
+      <p class="post-head__lead">Which commercial agents support Linux desktops, why Wayland stops screen capture, and the built-in and open source tools that cover Linux servers.</p>
+      <p class="post-meta"><span>By <b>Workzenly team</b></span><span>Updated November 26, 2026</span><span>6 min read</span></p>
+    </div>
+    <aside class="post-head__aside">
+      <strong>Hours on any OS, no agent</strong>
+      <p>Workzenly clock-ins run on phones, kiosks and the web, with GPS at clock-in and payroll-ready timesheets.</p>
+      <a class="button button--small" href="/features/time-and-attendance/">See time and attendance</a>
+    </aside>
+  </header>
+
+  <div class="post">
+    <nav class="toc" aria-label="On this page">
+      <p class="toc__title">On this page</p>
+      <ol>
+        <li><a href="#wayland">Wayland vs X11</a></li>
+        <li><a href="#desktop-agents">Agents with Linux support</a></li>
+        <li><a href="#servers">Monitoring Linux servers</a></li>
+        <li><a href="#who-uses-linux">Who needs Linux coverage</a></li>
+        <li><a href="#example">Example: a mixed team</a></li>
+        <li><a href="#checklist">Linux buyer's checklist</a></li>
+        <li><a href="#faq">Frequently asked questions</a></li>
+      </ol>
+    </nav>
+
+    <article class="prose">
+      <div class="summary">
+        <p class="summary__title">Quick answer</p>
+        <ul>
+          <li>Linux employee monitoring software from Teramind, Hubstaff, Time Doctor, Insightful and DeskTime supports a short list of distributions, mainly Ubuntu.</li>
+          <li>Wayland blocks screen and window capture: Hubstaff, Time Doctor and Insightful document X11 (Xorg) for full features.</li>
+          <li>For servers, use auditd, osquery or Wazuh rather than desktop agents, and give notice whatever the operating system.</li>
+        </ul>
+      </div>
+
+<p>Linux employee monitoring software has to clear two hurdles that Windows tools never meet: hundreds of distributions instead of one operating system, and the shift from the X11 display server to Wayland, which blocks the screen and window capture many agents rely on. Several commercial vendors do support Linux desktops, but usually on a short list of distributions and often only in X11 sessions. On Linux servers the picture is different: built-in auditing and open source tools do most of the work. This guide covers both, with the vendor details we confirmed in November 2026.</p>
+
+      <h2 id="wayland">Wayland vs X11: the issue that breaks most agents</h2>
+      <p>On X11, any application can read the contents of other windows and take a screenshot of the whole display. Wayland was designed to stop that: each app sees only its own window unless the user grants access through the desktop's screen-sharing portal. That is good for privacy and security, and it is why monitoring agents built for X11 lose features under Wayland. Major desktops such as GNOME now start Wayland sessions by default on most hardware.</p>
+      <p>What vendors say about it:</p>
+      <ul>
+        <li><strong>Hubstaff:</strong> <a href="https://support.hubstaff.com/screenshot-capture-support-wayland-linux/" target="_blank" rel="noopener">Hubstaff's Wayland article</a> says the app should be able to record screenshots when the session is X11 and advises switching back to Xorg if the session reports Wayland. It also notes that GNOME 42 needs the gnome-screenshot package.</li>
+        <li><strong>Time Doctor:</strong> <a href="https://help.timedoctor.com/installing-time-doctor-on-linux-ubuntu" target="_blank" rel="noopener">Time Doctor's Ubuntu guide</a> says you must be logged in to an Xorg session, as Wayland is not supported.</li>
+        <li><strong>Insightful:</strong> <a href="https://help.insightful.io/en/articles/5306667-linux-installation-guide-beta" target="_blank" rel="noopener">Insightful's Linux installation guide</a>, marked beta, supports X11 only. On Wayland it cannot detect the active window and URLs and will not capture screenshots.</li>
+        <li><strong>Teramind:</strong> its <a href="https://knowledge.teramind.co/en/articles/15262363-what-features-are-supported-in-windows-mac-and-linux" target="_blank" rel="noopener">feature comparison</a> notes that recording locked sessions does not work in Wayland sessions.</li>
+      </ul>
+      <p>To check which session a Linux user is running, open a terminal and run <code>echo $XDG_SESSION_TYPE</code>. It prints <code>x11</code> or <code>wayland</code>. Asking developers to switch back to X11 so an agent can capture their screens is a real cost: it reverses a security improvement and tends to go down badly with technical staff.</p>
+
+      <h2 id="desktop-agents">Commercial agents with Linux desktop support</h2>
+      <p>The table lists what each vendor publishes about its Linux support. Distribution lists change with each release, so confirm on the vendor's site before you buy.</p>
+      <div class="table-wrap">
+        <table class="cmp">
+          <thead><tr><th>Tool</th><th>Linux support the vendor lists</th><th>Display server notes</th></tr></thead>
+          <tbody>
+            <tr><td>Teramind</td><td>Ubuntu 24+, Debian 13+, RHEL 9+ on AMD64</td><td>Locked-session recording does not work on Wayland</td></tr>
+            <tr><td>Hubstaff</td><td>Ubuntu 10.04 LTS or newer with TLS 1.2; other distributions listed on its Linux page</td><td>Screenshots need an X11 session</td></tr>
+            <tr><td>Time Doctor</td><td>Ubuntu</td><td>Xorg required; Wayland not supported</td></tr>
+            <tr><td>Insightful</td><td>Ubuntu 20.04+, Linux Mint 20+, Fedora 32+ (beta guide)</td><td>X11 only</td></tr>
+            <tr><td>DeskTime</td><td>Ubuntu LTS 22.04, 24.04 and 26.04</td><td>Not stated</td></tr>
+            <tr><td>Clockify</td><td>Linux desktop app (time tracking)</td><td>Not stated</td></tr>
+            <tr><td>ActivTrak</td><td>No native agent; Chrome-based tracking only</td><td>Browser activity only</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Two details deserve attention. First, <a href="https://knowledge.teramind.co/en/articles/11906389-teramind-agent-specifications-and-supported-platforms" target="_blank" rel="noopener">Teramind's agent specifications</a> say Linux, like Mac, has limited functionality compared with Windows. Its feature list shows Linux supports keystrokes and applications but lacks geolocation, offline recording and some file settings, while adding one Linux-only feature: recording interactive SSH sessions as video. Second, <a href="https://support.activtrak.com/" target="_blank" rel="noopener">ActivTrak's help center</a> explains that its ChromeOS agent can run in Chrome on other systems such as Linux, which covers browser activity but nothing outside the browser.</p>
+      <p><a href="https://desktime.com/desktop-time-tracking/time-tracker-for-linux" target="_blank" rel="noopener">DeskTime's Linux page</a> is typical of time trackers: its current app targets Ubuntu LTS, and users on other desktops are pointed to older versions. If your team runs Arch, NixOS or a tiling window manager, expect to be outside every vendor's support list.</p>
+
+      <aside class="cta-inline" aria-label="See Workzenly time and attendance">
+        <div>
+          <p class="cta-inline__title">Track hours without touching the Linux desktop</p>
+          <p>Workzenly time clocks run on phones, a shared kiosk and the web, so distro and display server do not matter. Clock-ins carry GPS and geofencing, and approved hours flow into payroll.</p>
+        </div>
+        <a class="cta-inline__btn" href="/features/time-and-attendance/">See time and attendance</a>
+      </aside>
+
+      <h2 id="servers">Monitoring Linux servers</h2>
+      <p>On servers, the question is usually "who did what, and when", for security and compliance, not productivity. Desktop agents are the wrong tool. Three options cover most needs:</p>
+      <h3>The Linux audit system</h3>
+      <p>Most distributions ship the Linux Audit framework, run by the <code>auditd</code> service. Administrators write rules that record events such as changes to sensitive files, use of privileged commands or logins, and send the logs to a central collector. It is built in and free, but the raw logs need a system to search and alert on them.</p>
+      <h3>osquery</h3>
+      <p>osquery, now stewarded by a Linux Foundation project, exposes system state as SQL tables: users, processes, open ports, installed packages and more. It runs on Linux, macOS and Windows, which helps when the same IT team looks after servers and laptops.</p>
+      <h3>Wazuh</h3>
+      <p>Wazuh adds intrusion detection, log analysis, file integrity monitoring and vulnerability detection on top of agents, with a dashboard and alert rules. It is a common choice for small security teams that need SIEM-style monitoring without a commercial license.</p>
+      <p>Our guide to <a href="/employee-monitoring/open-source-employee-monitoring-software/">open source employee monitoring software</a> compares the licenses and hosting effort of these projects in more detail, and our hub on <a href="/employee-monitoring/insider-threat-detection/">insider threat detection</a> explains how server logs fit an insider risk program.</p>
+
+      <h2 id="who-uses-linux">Who actually needs Linux coverage</h2>
+      <p>Linux desktops are common in a few places, and each calls for a different approach:</p>
+      <ul>
+        <li><strong>Software and data teams.</strong> Engineers on Ubuntu or Fedora laptops are the group most likely to run Wayland and most likely to object to screen capture. Project time tracking and code-level metrics usually tell you more than screenshots.</li>
+        <li><strong>Call centers and kiosks on locked-down Linux.</strong> Shared machines with a fixed image are easier to monitor because the session type and distribution are controlled. Check the vendor supports your exact image.</li>
+        <li><strong>Labs and training rooms.</strong> Supervised sessions on shared Linux machines are where tools like Veyon, built for classrooms, fit.</li>
+        <li><strong>Hourly staff who barely touch the computer.</strong> Warehouse, retail and field crews may use a Linux terminal for one task. Their hours are better captured on a time clock than through a desktop agent.</li>
+      </ul>
+
+      <h2 id="example">Example: a 40-person software company</h2>
+      <p>Picture a company with 30 engineers on Ubuntu and Fedora laptops, 6 staff on Macs, a support team of 4 on Windows, and a fleet of Linux servers in the cloud. Its goals are client billing by project, security evidence for a customer audit, and accurate hours for the 4 hourly support agents.</p>
+      <ol>
+        <li><strong>Project time:</strong> a time tracker with Linux, Mac and Windows apps, where engineers start and stop timers against client projects. No screenshots, so nobody has to switch from Wayland back to X11.</li>
+        <li><strong>Server evidence:</strong> auditd rules on every server for logins, sudo use and changes to configuration files, shipped to Wazuh for alerts and reports the auditor can read.</li>
+        <li><strong>Laptop security:</strong> osquery for a software and device inventory across all three operating systems, reviewed by the IT lead.</li>
+        <li><strong>Hourly hours:</strong> a time clock for the support agents that records clock-ins, breaks and overtime and sends hours to payroll, so FLSA overtime is paid from real punches.</li>
+      </ol>
+      <p>Each tool answers one question, every employee gets a written policy listing what is collected, and no desktop agent has to fight the display server.</p>
+
+      <h2 id="checklist">Linux buyer's checklist</h2>
+      <ol>
+        <li><strong>List your distributions and versions.</strong> Compare them with the vendor's written support list, not a sales claim of "Linux support".</li>
+        <li><strong>Check session types.</strong> Run <code>echo $XDG_SESSION_TYPE</code> on a sample of machines. If most report Wayland, test the agent there.</li>
+        <li><strong>Ask for the Linux feature list.</strong> Windows features rarely all carry over.</li>
+        <li><strong>Check packaging.</strong> Is there a .deb or .rpm, and does the agent update through your package manager or its own updater?</li>
+        <li><strong>Test browser coverage.</strong> Some tools do not support Snap or Flatpak browser builds, which Ubuntu uses for Firefox by default.</li>
+        <li><strong>Separate servers from desktops.</strong> Use audit logs and security tools for servers; reserve desktop agents for where you need them.</li>
+        <li><strong>Give notice.</strong> New York, Connecticut and Delaware require advance notice of electronic monitoring, whatever the operating system.</li>
+      </ol>
+      <p>For mixed fleets, our guide to <a href="/employee-monitoring/employee-monitoring-software-for-mac/">employee monitoring software for Mac</a> covers Apple's permission model, and the <a href="/employee-monitoring/best-employee-monitoring-software/">best employee monitoring software</a> comparison reviews these vendors across platforms. If you are unsure whether you need activity data at all, read <a href="/employee-monitoring/productivity-monitoring-vs-time-tracking/">productivity monitoring vs time tracking</a>. The <a href="/employee-monitoring/employee-monitoring-software/">employee monitoring software</a> hub and our complete guide to <a href="/employee-monitoring/">employee monitoring</a> cover the wider choices. Choosing Linux employee monitoring software comes down to matching your distributions, session types and actual question to what the vendor documents.</p>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq-list">
+        <details><summary>Does employee monitoring software work on Wayland?</summary><p>Often only partly. Wayland stops apps from reading other windows or capturing the screen without permission, so many agents lose screenshots and window tracking. Hubstaff and Time Doctor tell Linux users to run an Xorg session, and Insightful's Linux guide supports X11 only. Test any agent on a Wayland session before rolling it out.</p></details>
+        <details><summary>Which monitoring tools support Ubuntu?</summary><p>Several vendors list Ubuntu: Teramind supports Ubuntu 24 and newer, Insightful's beta guide lists Ubuntu 20.04 and newer, DeskTime supports Ubuntu LTS 22.04, 24.04 and 26.04, and Hubstaff and Time Doctor offer Ubuntu apps. Check each vendor's current list, since supported releases change and some features need an X11 session.</p></details>
+        <details><summary>How do I monitor activity on a Linux server?</summary><p>Use server tools rather than desktop agents. The Linux audit system (auditd) records events such as logins, privileged commands and changes to sensitive files. osquery lets you query system state with SQL, and Wazuh adds alerting, file integrity monitoring and intrusion detection. Send logs to a central place and limit who can read them.</p></details>
+        <details><summary>Can an employer see my screen on a Linux work computer?</summary><p>It depends on the software and session type. On X11, an installed agent can capture the screen. On Wayland, screen capture normally requires permission through the desktop's sharing prompt, although an admin with root access can change system configuration. Check your employer's monitoring policy, which notice laws in New York, Connecticut and Delaware require.</p></details>
+        <details><summary>Is ActivTrak available for Linux?</summary><p>Not as a native desktop agent. ActivTrak offers agents for Windows, macOS and ChromeOS. Its help center says the ChromeOS agent can be used in the Chrome browser on systems such as Linux that lack their own agent, which tracks browser activity but not desktop applications outside Chrome.</p></details>
+      </div>
+
+      <aside class="cta-inline cta-inline--quiet" aria-label="Book a demo">
+        <div>
+          <p class="cta-inline__title">See time and attendance that works on every device</p>
+          <p>Book a 20-minute demo to see GPS clock-ins, kiosk mode, overtime tracking and timesheets that flow into payroll.</p>
+        </div>
+        <a class="cta-inline__btn" href="/#start">Book a demo</a>
+      </aside>
+
+      <div class="byline">
+        <span class="byline__mark" aria-hidden="true">W</span>
+        <p>Written by the Workzenly team, who build time clock, scheduling, PTO and payroll software for US businesses. This guide is general information, not legal advice. Product features, plans and platform support change often; confirm current details on each vendor's site, and check federal and state monitoring rules with an employment attorney.</p>
+      </div>
+    </article>
+  </div>
+
+  <section class="related" aria-labelledby="related-title">
+    <h2 id="related-title">Keep reading</h2>
+    <div class="related__list">
+      <a class="related__item" href="/employee-monitoring/employee-monitoring-software-for-mac/"><b>Employee monitoring software for Mac</b><span>Employee monitoring software</span></a>
+      <a class="related__item" href="/employee-monitoring/open-source-employee-monitoring-software/"><b>Open source employee monitoring software</b><span>Employee monitoring software</span></a>
+      <a class="related__item" href="/employee-monitoring/insider-threat-detection/"><b>Insider threat detection</b><span>Insider threat detection</span></a>
+    </div>
+  </section>
+
+  <section class="close-cta" aria-labelledby="close-title">
+    <h2 id="close-title">Run time, schedules and pay in one place</h2>
+    <div class="close-cta__side">
+      <p>Workzenly handles time clocks, schedules, PTO and payroll for employers, and gives every employee one app for all of it.</p>
+      <a class="button" href="/#start">Book a demo</a>
+    </div>
+  </section>
+</main>
+
+<footer class="simple-foot">
+  <div class="simple-foot__brand"><a class="logo" href="/" aria-label="Workzenly home"><img src="/assets/workzenly-logo-sm.png" alt="Workzenly" class="logo__img" width="168" height="52" loading="lazy"></a><p>© <span id="year">2026</span> Workzenly</p></div>
+  <nav aria-label="Footer">
+    <a href="/features/time-clock/">Time clock</a>
+    <a href="/features/scheduling/">Scheduling</a>
+    <a href="/features/payroll/">Payroll</a>
+    <a href="/features/pto/">PTO</a>
+    <a href="/solutions/">Solutions</a>
+    <a href="/tools/">Best tools</a>
+    <a href="/templates/">Free templates</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/blog/">Guides</a>
+  </nav>
+  <p><a href="mailto:info@workzenly.com">info@workzenly.com</a> · <a href="https://www.linkedin.com/company/workzenly" target="_blank" rel="noopener">LinkedIn</a></p>
+</footer>
+
+<script src="/blog.js" defer></script>
+</body>
+</html>

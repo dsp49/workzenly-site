@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Employee Monitoring Software for Mac: Permissions, Tools</title>
+  <meta name="description" content="Employee monitoring software for Mac: how macOS screen recording permissions and MDM work, which tools support macOS, and the feature gaps to test first.">
+  <meta name="theme-color" content="#0b0b0b">
+  <link rel="canonical" href="https://workzenly.com/employee-monitoring/employee-monitoring-software-for-mac/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Workzenly">
+  <meta property="og:url" content="https://workzenly.com/employee-monitoring/employee-monitoring-software-for-mac/">
+  <meta property="og:title" content="Employee Monitoring Software for Mac: Permissions, Tools">
+  <meta property="og:description" content="Employee monitoring software for Mac: how macOS screen recording permissions and MDM work, which tools support macOS, and the feature gaps to test first.">
+  <meta property="og:image" content="https://workzenly.com/og-image.png">
+  <meta property="article:published_time" content="2026-11-26">
+  <meta property="article:section" content="Employee monitoring">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/blog.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "Employee monitoring software for Mac: permissions, MDM and tools",
+        "description": "Employee monitoring software for Mac: how macOS screen recording permissions and MDM work, which tools support macOS, and the feature gaps to test first.",
+        "datePublished": "2026-11-26",
+        "dateModified": "2026-11-26",
+        "author": {
+          "@type": "Organization",
+          "sameAs": [
+            "https://www.linkedin.com/company/workzenly"
+          ],
+          "name": "Workzenly",
+          "url": "https://workzenly.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Workzenly",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://workzenly.com/apple-touch-icon.png"
+          }
+        },
+        "mainEntityOfPage": "https://workzenly.com/employee-monitoring/employee-monitoring-software-for-mac/",
+        "image": "https://workzenly.com/og-image.png",
+        "keywords": "employee monitoring software for mac",
+        "isPartOf": {
+          "@type": "CollectionPage",
+          "name": "Employee monitoring software",
+          "url": "https://workzenly.com/employee-monitoring/employee-monitoring-software/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://workzenly.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Employee monitoring",
+            "item": "https://workzenly.com/employee-monitoring/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Employee monitoring software",
+            "item": "https://workzenly.com/employee-monitoring/employee-monitoring-software/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Monitoring software for Mac",
+            "item": "https://workzenly.com/employee-monitoring/employee-monitoring-software-for-mac/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can my employer monitor my Mac without me knowing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On a Mac, screen recording, accessibility and input monitoring each need approval in System Settings, and apps you have approved appear under Privacy and Security. On a supervised company Mac, IT can pre-approve some permissions through MDM, so check those lists and your employer's monitoring policy. New York, Connecticut and Delaware require employers to give advance notice."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does my Mac keep asking to allow screen recording?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Recent versions of macOS ask users to reconfirm screen recording access for apps that capture the screen. MacRumors reported in 2024 that macOS Sequoia moved to monthly reminders. On managed Macs, Apple added a device management setting that can change this behavior, depending on the macOS version, so ask your IT team how they configure it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does monitoring software work the same on Mac and Windows?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Usually not. Vendors often build for Windows first, and several publish lists of Mac gaps. Teramind, for example, says its Mac agent has limited keystroke capture, limited email coverage and no audio or instant messaging monitoring. Ask every vendor for its Mac versus Windows feature list before buying for a mixed fleet."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can MDM grant screen recording permission to a monitoring app?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not in the simple way it grants other settings. Apple's deployment guide describes its screen recording setting as one that denies specified apps access, and the payload requires a supervised Mac. In practice someone at the Mac approves screen recording; some MDM tools can allow a standard user to give that approval instead of an administrator."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the easiest way to track Mac users' work hours?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use a time clock that does not run on the Mac. Employees clock in and out from a phone app or a shared tablet, with GPS and geofencing confirming location, and managers review timesheets in a web browser. Nothing needs macOS permissions, nothing breaks after an update, and hours go to payroll without a desktop agent."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-keyword="employee monitoring software for mac" data-intent="commercial" data-topic="Employee monitoring">
+
+<header class="nav">
+  <a class="logo" href="/" aria-label="Workzenly home"><img src="/assets/workzenly-logo-sm.png" alt="Workzenly" class="logo__img" width="168" height="52"></a>
+  <nav class="nav__links" aria-label="Main">
+    <a class="link" href="/features/">Features</a>
+    <a class="link" href="/features/scheduling/">Scheduling</a>
+    <a class="link" href="/features/payroll/">Payroll</a>
+    <a class="link" href="/solutions/">Solutions</a>
+    <a class="link" href="/pricing/">Pricing</a>
+    <a class="link" href="/blog/" aria-current="page">Resources</a>
+  </nav>
+  <a class="button button--small" href="/#start">Book a demo</a>
+</header>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="/">Home</a></li>
+    <li><a href="/employee-monitoring/">Employee monitoring</a></li>
+    <li><a href="/employee-monitoring/employee-monitoring-software/">Employee monitoring software</a></li>
+    <li aria-current="page">Monitoring software for Mac</li>
+  </ol>
+</nav>
+
+<main>
+  <header class="post-head">
+    <div class="post-head__text">
+      <h1>Employee monitoring software for Mac: permissions, MDM and tools</h1>
+      <p class="post-head__lead">How Apple's privacy permissions limit monitoring on macOS, how to deploy an agent to a Mac fleet, which vendors support Macs and what to test before you buy.</p>
+      <p class="post-meta"><span>By <b>Workzenly team</b></span><span>Updated November 26, 2026</span><span>6 min read</span></p>
+    </div>
+    <aside class="post-head__aside">
+      <strong>No Mac agent needed for hours</strong>
+      <p>Workzenly time clocks run on phones, kiosks and the web, with GPS at clock-in and payroll-ready timesheets.</p>
+      <a class="button button--small" href="/features/time-and-attendance/">See time and attendance</a>
+    </aside>
+  </header>
+
+  <div class="post">
+    <nav class="toc" aria-label="On this page">
+      <p class="toc__title">On this page</p>
+      <ol>
+        <li><a href="#permissions">macOS permissions</a></li>
+        <li><a href="#mdm">Deploying with MDM</a></li>
+        <li><a href="#parity">Mac feature gaps</a></li>
+        <li><a href="#vendors">Tools that support macOS</a></li>
+        <li><a href="#scenarios">Matching the tool to your team</a></li>
+        <li><a href="#checklist">Mac buyer's checklist</a></li>
+        <li><a href="#byod">Personal Macs</a></li>
+        <li><a href="#faq">Frequently asked questions</a></li>
+      </ol>
+    </nav>
+
+    <article class="prose">
+      <div class="summary">
+        <p class="summary__title">Quick answer</p>
+        <ul>
+          <li>Employee monitoring software for Mac needs approval for screen recording, accessibility and input monitoring in macOS Privacy &amp; Security.</li>
+          <li>Apple's MDM payload can deny screen recording but not simply grant it, and recent macOS versions ask users to reconfirm access.</li>
+          <li>Mac agents often lag Windows: ask each vendor for a written Mac feature list and pilot on your oldest and newest macOS.</li>
+        </ul>
+      </div>
+
+<p>Employee monitoring software for Mac has to work inside Apple's privacy rules, and that changes how you buy and deploy it. On macOS, an app cannot capture the screen, read the active window or watch keyboard input until someone approves it in System Settings, and Apple's device management tools let IT deny screen recording but not silently grant it. Tools that run well on Windows often have fewer features on a Mac. This guide explains the permissions, how to roll a tool out to a Mac fleet with MDM, which vendors support macOS and what to test before you sign.</p>
+
+      <h2 id="permissions">How macOS permissions shape monitoring</h2>
+      <p>macOS groups sensitive access under <strong>System Settings &gt; Privacy &amp; Security</strong>. Each monitoring feature maps to a permission the user, or a managed device policy, must allow:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Monitoring feature</th><th>macOS permission it needs</th><th>What happens without it</th></tr></thead>
+          <tbody>
+            <tr><td>Screenshots, screen recording, live view</td><td>Screen &amp; System Audio Recording</td><td>Captures fail or come back mostly blank</td></tr>
+            <tr><td>Active window and app titles, some URL capture</td><td>Accessibility, and often Screen Recording</td><td>App names may appear without window or page details</td></tr>
+            <tr><td>Keystroke or input activity</td><td>Input Monitoring</td><td>No keyboard activity data</td></tr>
+            <tr><td>File activity in protected folders</td><td>Full Disk Access</td><td>Agent cannot see some user folders</td></tr>
+            <tr><td>Clock-in from a phone or browser</td><td>None on the Mac</td><td>Not affected</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><a href="https://support.apple.com/guide/mac-help/mchld6aa7d23/mac" target="_blank" rel="noopener">Apple's Mac User Guide</a> describes the Screen &amp; System Audio Recording list, where each app has its own on and off switch, and notes that anything a third-party app collects is governed by that app's own terms. That puts the employee one click away from switching the monitoring app off on an unmanaged Mac, which is one reason transparent tools and written policies matter more on macOS.</p>
+      <p>Hubstaff's documentation gives a concrete example: on macOS Catalina (10.15) and later, <a href="https://support.hubstaff.com/supported-operating-systems-browsers-devices/" target="_blank" rel="noopener">Hubstaff's support page</a> says screen capture permission must be granted before screenshots, apps and URLs are recorded.</p>
+
+      <h2 id="mdm">Deploying to a Mac fleet with MDM</h2>
+      <p>Most companies with more than a handful of Macs manage them with a mobile device management (MDM) service. MDM can push the monitoring app, its system extension and a Privacy Preferences Policy Control (PPPC) profile that pre-approves some permissions. Three Apple rules shape the rollout:</p>
+      <ol>
+        <li><strong>Supervision is required.</strong> <a href="https://support.apple.com/guide/deployment/privacy-preferences-policy-control-payload-dep38df53c2a/web" target="_blank" rel="noopener">Apple's deployment guide</a> says the PPPC payload needs a supervised Mac enrolled through Device Enrollment or Automated Device Enrollment.</li>
+        <li><strong>Screen recording cannot simply be granted.</strong> Apple's guide lists the screen recording setting as one that denies specified apps access to capture the display. In practice a person at the Mac still approves screen recording for monitoring apps; some MDM tools can let a standard user, not only an admin, give that approval.</li>
+        <li><strong>Approval may need repeating.</strong> <a href="https://www.macrumors.com/2024/08/15/macos-sequoia-screen-recording-app-permissions/" target="_blank" rel="noopener">MacRumors reported in August 2024</a> that macOS Sequoia would ask users to reconfirm screen recording access for apps on a monthly basis. According to <a href="https://tidbits.com/2024/09/23/how-to-avoid-sequoias-repetitive-screen-recording-permissions-prompts/" target="_blank" rel="noopener">TidBITS</a>, Apple later added an MDM setting for managed Macs, but behavior depends on the macOS version, so test on yours.</li>
+      </ol>
+      <p>Plan the rollout as a short project: a pilot group of five to ten Macs on your oldest and newest supported macOS versions, a written note telling employees which prompt to expect and what to click, and a check a week later that data is arriving. If you manage company phones and tablets too, our list of the <a href="/employee-monitoring/best-mdm-software/">best MDM software</a> compares device management tools.</p>
+
+      <h2 id="parity">Mac feature gaps versus Windows</h2>
+      <p>Vendors build for Windows first, and many publish lists of what their Mac agent cannot do. <a href="https://knowledge.teramind.co/en/articles/15262363-what-features-are-supported-in-windows-mac-and-linux" target="_blank" rel="noopener">Teramind's feature comparison</a> is one of the most detailed and shows the kind of gaps to ask every vendor about:</p>
+      <ul>
+        <li><strong>Keystrokes:</strong> limited on Mac; special and combination keys are not captured.</li>
+        <li><strong>Email:</strong> limited to Gmail, Outlook on the web and the new Outlook desktop app; classic Outlook is excluded.</li>
+        <li><strong>Websites:</strong> private browsing is tracked in Safari only.</li>
+        <li><strong>Windows-only features:</strong> audio, camera use, instant messaging, social media and online meeting monitoring.</li>
+      </ul>
+      <p>Whether you want those features at all is a separate question. Keystroke and email capture carry the highest privacy and legal risk; our guide to <a href="/employee-monitoring/keystroke-logging/">keystroke logging</a> explains why most employers should not use it.</p>
+
+      <aside class="cta-inline" aria-label="See Workzenly time and attendance">
+        <div>
+          <p class="cta-inline__title">Skip the Mac agent for hourly staff</p>
+          <p>Workzenly runs on phones, a shared tablet kiosk and the web, so there is nothing to approve in macOS settings. Employees clock in with GPS and geofencing; managers approve timesheets and send hours to payroll.</p>
+        </div>
+        <a class="cta-inline__btn" href="/features/time-and-attendance/">See time and attendance</a>
+      </aside>
+
+      <h2 id="vendors">Monitoring tools that support macOS</h2>
+      <p>These vendors list Mac support on their own sites as of November 2026. Mac feature depth varies, so ask each one for its Mac versus Windows comparison.</p>
+      <div class="table-wrap">
+        <table class="cmp">
+          <thead><tr><th>Tool</th><th>Approach</th><th>Mac notes from the vendor</th></tr></thead>
+          <tbody>
+            <tr><td>ActivTrak</td><td>Productivity analytics</td><td>Dedicated macOS agent; publishes macOS deployment guidance for new releases</td></tr>
+            <tr><td>Teramind</td><td>Insider risk and DLP</td><td>macOS Monterey 12.7.6 and newer; says Mac has limited functionality versus Windows</td></tr>
+            <tr><td>Hubstaff</td><td>Time tracking with screenshots</td><td>macOS 10.12 and newer; screen capture permission needed on 10.15 and later</td></tr>
+            <tr><td>Time Doctor</td><td>Time tracking with screenshots</td><td>Mac app alongside Windows, Linux and Chrome</td></tr>
+            <tr><td>Insightful</td><td>Activity analytics</td><td>macOS agent, plus Windows, Linux and virtual desktops</td></tr>
+            <tr><td>DeskTime</td><td>Automatic time tracking</td><td>Mac desktop app</td></tr>
+            <tr><td>CurrentWare</td><td>Web usage and device control</td><td>Mac monitoring mentioned for BrowseReporter; check other modules</td></tr>
+            <tr><td>Toggl Track</td><td>Time tracking, no monitoring</td><td>macOS app; Toggl says it does not take screenshots or record keystrokes</td></tr>
+            <tr><td>Workzenly</td><td>Time and attendance</td><td>No Mac agent; managers use a web browser, employees use phone or kiosk</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><a href="https://support.activtrak.com/hc/en-us/articles/360060260991" target="_blank" rel="noopener">ActivTrak's macOS deployment guidance</a> is a useful model of what to ask for: notes on each new macOS release and the minimum agent version the vendor still supports. For full reviews of these products across all platforms, see our <a href="/employee-monitoring/best-employee-monitoring-software/">best employee monitoring software</a> comparison.</p>
+
+      <h2 id="scenarios">Matching the tool to your Mac team</h2>
+      <p>Three common situations show how the right employee monitoring software for Mac depends on the job, not the platform.</p>
+      <ul>
+        <li><strong>A 12-person design studio on MacBooks, billing clients by the hour.</strong> The real need is accurate project time. A time tracker with optional, employee-visible activity data does the job; screenshots add little, and every designer would need to approve screen recording.</li>
+        <li><strong>An accounting firm with client files on company Macs.</strong> The concern is data leaving the firm. That points to device management, encryption and data loss prevention, deployed through MDM on supervised Macs, with a written policy employees sign.</li>
+        <li><strong>A retailer whose head office runs Macs and whose stores run on shifts.</strong> Store staff never touch the office Macs. A phone or kiosk time clock with GPS at clock-in covers attendance for everyone, and no Mac agent is needed for that question.</li>
+      </ul>
+      <p>In each case, start with the question, then check whether the employee monitoring software for Mac you are considering answers it with the permissions you are willing to ask employees to grant.</p>
+
+      <h2 id="checklist">Mac buyer's checklist</h2>
+      <ol>
+        <li><strong>Which macOS versions are supported?</strong> Compare the vendor's minimum with the oldest Mac in your fleet.</li>
+        <li><strong>Is there a written Mac feature list?</strong> Ask for it in writing, not a sales summary.</li>
+        <li><strong>How does it deploy with your MDM?</strong> Ask for a sample PPPC profile and installation package.</li>
+        <li><strong>What does the employee see?</strong> Prompts, a menu bar icon, a dashboard of their own data. Visible is better.</li>
+        <li><strong>How fast does the vendor support new macOS releases?</strong> Apple ships a major release every fall; agents that lag break.</li>
+        <li><strong>Does it slow the Mac down?</strong> Watch battery and CPU during the pilot, especially with frequent screenshots.</li>
+        <li><strong>Do you need an agent at all?</strong> If the question is hours worked, a phone or browser time clock avoids the permission problem entirely.</li>
+      </ol>
+
+      <h2 id="byod">Personal Macs and remote workers</h2>
+      <p>Installing a monitoring agent on an employee's personal Mac is a different decision from monitoring a company laptop. The agent sees family photos in the screen capture, personal browsing and messages, and the employee can revoke its permissions at any time. Notice laws still apply: New York, Connecticut and Delaware require advance notice of electronic monitoring, and a policy should say which devices are covered. Our guide to <a href="/employee-monitoring/can-employers-monitor-personal-phones/">whether employers can monitor personal phones</a> covers the same issues for mobile devices.</p>
+      <p>For remote staff on personal Macs, the cleaner approach is to keep monitoring off the device: track hours with a time clock app and keep company data in managed cloud apps. If your team also uses Linux machines, read our guide to <a href="/employee-monitoring/employee-monitoring-software-for-linux/">Linux employee monitoring software</a>; for self-hosted choices, see <a href="/employee-monitoring/open-source-employee-monitoring-software/">open source employee monitoring software</a>. The <a href="/employee-monitoring/employee-monitoring-software/">employee monitoring software</a> hub and our complete guide to <a href="/employee-monitoring/">employee monitoring</a> cover the wider choices.</p>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq-list">
+        <details><summary>Can my employer monitor my Mac without me knowing?</summary><p>On a Mac, screen recording, accessibility and input monitoring each need approval in System Settings, and apps you have approved appear under Privacy and Security. On a supervised company Mac, IT can pre-approve some permissions through MDM, so check those lists and your employer's monitoring policy. New York, Connecticut and Delaware require employers to give advance notice.</p></details>
+        <details><summary>Why does my Mac keep asking to allow screen recording?</summary><p>Recent versions of macOS ask users to reconfirm screen recording access for apps that capture the screen. MacRumors reported in 2024 that macOS Sequoia moved to monthly reminders. On managed Macs, Apple added a device management setting that can change this behavior, depending on the macOS version, so ask your IT team how they configure it.</p></details>
+        <details><summary>Does monitoring software work the same on Mac and Windows?</summary><p>Usually not. Vendors often build for Windows first, and several publish lists of Mac gaps. Teramind, for example, says its Mac agent has limited keystroke capture, limited email coverage and no audio or instant messaging monitoring. Ask every vendor for its Mac versus Windows feature list before buying for a mixed fleet.</p></details>
+        <details><summary>Can MDM grant screen recording permission to a monitoring app?</summary><p>Not in the simple way it grants other settings. Apple's deployment guide describes its screen recording setting as one that denies specified apps access, and the payload requires a supervised Mac. In practice someone at the Mac approves screen recording; some MDM tools can allow a standard user to give that approval instead of an administrator.</p></details>
+        <details><summary>What is the easiest way to track Mac users' work hours?</summary><p>Use a time clock that does not run on the Mac. Employees clock in and out from a phone app or a shared tablet, with GPS and geofencing confirming location, and managers review timesheets in a web browser. Nothing needs macOS permissions, nothing breaks after an update, and hours go to payroll without a desktop agent.</p></details>
+      </div>
+
+      <aside class="cta-inline cta-inline--quiet" aria-label="Book a demo">
+        <div>
+          <p class="cta-inline__title">Track hours on any device, Mac included</p>
+          <p>Book a 20-minute demo to see phone and kiosk clock-ins with GPS, break and overtime tracking, and timesheets that flow into payroll.</p>
+        </div>
+        <a class="cta-inline__btn" href="/#start">Book a demo</a>
+      </aside>
+
+      <div class="byline">
+        <span class="byline__mark" aria-hidden="true">W</span>
+        <p>Written by the Workzenly team, who build time clock, scheduling, PTO and payroll software for US businesses. This guide is general information, not legal advice. Product features, plans and platform support change often; confirm current details on each vendor's site, and check federal and state monitoring rules with an employment attorney.</p>
+      </div>
+    </article>
+  </div>
+
+  <section class="related" aria-labelledby="related-title">
+    <h2 id="related-title">Keep reading</h2>
+    <div class="related__list">
+      <a class="related__item" href="/employee-monitoring/employee-monitoring-software-for-linux/"><b>Linux employee monitoring software</b><span>Employee monitoring software</span></a>
+      <a class="related__item" href="/employee-monitoring/best-employee-monitoring-software/"><b>Best employee monitoring software</b><span>Employee monitoring software</span></a>
+      <a class="related__item" href="/employee-monitoring/best-mdm-software/"><b>Best MDM software</b><span>BYOD and mobile devices</span></a>
+    </div>
+  </section>
+
+  <section class="close-cta" aria-labelledby="close-title">
+    <h2 id="close-title">Run time, schedules and pay in one place</h2>
+    <div class="close-cta__side">
+      <p>Workzenly handles time clocks, schedules, PTO and payroll for employers, and gives every employee one app for all of it.</p>
+      <a class="button" href="/#start">Book a demo</a>
+    </div>
+  </section>
+</main>
+
+<footer class="simple-foot">
+  <div class="simple-foot__brand"><a class="logo" href="/" aria-label="Workzenly home"><img src="/assets/workzenly-logo-sm.png" alt="Workzenly" class="logo__img" width="168" height="52" loading="lazy"></a><p>© <span id="year">2026</span> Workzenly</p></div>
+  <nav aria-label="Footer">
+    <a href="/features/time-clock/">Time clock</a>
+    <a href="/features/scheduling/">Scheduling</a>
+    <a href="/features/payroll/">Payroll</a>
+    <a href="/features/pto/">PTO</a>
+    <a href="/solutions/">Solutions</a>
+    <a href="/tools/">Best tools</a>
+    <a href="/templates/">Free templates</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/blog/">Guides</a>
+  </nav>
+  <p><a href="mailto:info@workzenly.com">info@workzenly.com</a> · <a href="https://www.linkedin.com/company/workzenly" target="_blank" rel="noopener">LinkedIn</a></p>
+</footer>
+
+<script src="/blog.js" defer></script>
+</body>
+</html>
