@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monitoring Internet Activity at Work: How It Works</title>
+  <meta name="description" content="How monitoring internet activity works at work: the 4 ways employers collect web data, what each can and cannot see over HTTPS, and the US notice laws.">
+  <meta name="theme-color" content="#0b0b0b">
+  <link rel="canonical" href="https://workzenly.com/employee-monitoring/monitoring-internet-activity/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Workzenly">
+  <meta property="og:url" content="https://workzenly.com/employee-monitoring/monitoring-internet-activity/">
+  <meta property="og:title" content="Monitoring Internet Activity at Work: How It Works">
+  <meta property="og:description" content="How monitoring internet activity works at work: the 4 ways employers collect web data, what each can and cannot see over HTTPS, and the US notice laws.">
+  <meta property="og:image" content="https://workzenly.com/og-image.png">
+  <meta property="article:published_time" content="2026-11-26">
+  <meta property="article:section" content="Employee monitoring">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/blog.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Monitoring internet activity at work: how it works and what it sees",
+      "description": "How monitoring internet activity works at work: the 4 ways employers collect web data, what each can and cannot see over HTTPS, and the US notice laws.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@type": "Organization",
+        "sameAs": [
+          "https://www.linkedin.com/company/workzenly"
+        ],
+        "name": "Workzenly",
+        "url": "https://workzenly.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Workzenly",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://workzenly.com/apple-touch-icon.png"
+        }
+      },
+      "mainEntityOfPage": "https://workzenly.com/employee-monitoring/monitoring-internet-activity/",
+      "image": "https://workzenly.com/og-image.png",
+      "keywords": "monitoring internet activity, web activity monitoring, website tracking at work, DNS filtering, secure web gateway, TLS inspection"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://workzenly.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Employee monitoring",
+          "item": "https://workzenly.com/employee-monitoring/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Employee monitoring features",
+          "item": "https://workzenly.com/employee-monitoring/employee-monitoring-features/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Monitoring internet activity",
+          "item": "https://workzenly.com/employee-monitoring/monitoring-internet-activity/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can my employer see what websites I visit on work Wi-Fi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually they can see which domains you reach, such as a news site or a shopping site, because DNS lookups and connection logs pass through company equipment. Without software on your device or TLS inspection, they normally cannot see the exact pages, what you typed or the content of encrypted sites. On a personal phone using cellular data, the company network sees nothing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does incognito or private browsing hide activity from an employer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Private browsing only stops your own browser from saving history, cookies and form data on that device. DNS filters, firewalls and web gateways still log the connection, and an endpoint agent or managed browser extension on a company laptop can record the visit as it happens. Treat private mode as hiding history from the next person on the computer, not from IT."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do employers have to tell employees they monitor internet use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In some states, yes. New York and Delaware require notice and an employee acknowledgment before monitoring internet access or usage, and Connecticut requires prior written notice of electronic monitoring. Elsewhere notice is not always mandatory, but a written policy and signed acknowledgment remain the safest practice and support the consent defenses under federal communications law."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a VPN stop my employer from monitoring internet activity?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A personal VPN can hide domain names from the office network, but it does not hide anything from software installed on the device, and most companies block or forbid personal VPNs on work machines. Using one may break the acceptable use policy and draw more attention than the browsing itself. On a work laptop, assume the employer can see what you do."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is web filtering the same as monitoring internet activity?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not quite. Filtering blocks categories such as malware, phishing or adult sites before a page loads, and can run without tying traffic to a named person. Monitoring keeps a log of who visited what and when, so someone can review it later. Many tools do both, but you can switch on blocking while keeping per-person logs off or tightly limited."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body data-keyword="monitoring internet activity" data-intent="informational" data-topic="Employee monitoring">
+
+<header class="nav">
+  <a class="logo" href="/" aria-label="Workzenly home"><img src="/assets/workzenly-logo-sm.png" alt="Workzenly" class="logo__img" width="168" height="52"></a>
+  <nav class="nav__links" aria-label="Main">
+    <a class="link" href="/features/">Features</a>
+    <a class="link" href="/features/scheduling/">Scheduling</a>
+    <a class="link" href="/features/payroll/">Payroll</a>
+    <a class="link" href="/solutions/">Solutions</a>
+    <a class="link" href="/pricing/">Pricing</a>
+    <a class="link" href="/blog/" aria-current="page">Resources</a>
+  </nav>
+  <a class="button button--small" href="/#start">Book a demo</a>
+</header>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="/">Home</a></li>
+    <li><a href="/employee-monitoring/">Employee monitoring</a></li>
+    <li><a href="/employee-monitoring/employee-monitoring-features/">Employee monitoring features</a></li>
+    <li aria-current="page">Monitoring internet activity</li>
+  </ol>
+</nav>
+
+<main>
+  <header class="post-head">
+    <div class="post-head__text">
+      <h1>Monitoring internet activity at work: how it works and what it sees</h1>
+      <p class="post-head__lead">The four places web data is collected, what each one can and cannot see once traffic is encrypted, and the US laws that decide whether you need to tell people first.</p>
+      <p class="post-meta"><span>By <b>Workzenly team</b></span><span>Updated November 26, 2026</span><span>9 min read</span></p>
+    </div>
+    <aside class="post-head__aside">
+      <strong>Hours, not browsing history</strong>
+      <p>Workzenly records clock-ins on a phone or shared tablet, checks location at the punch and builds the timesheet. It does not track websites.</p>
+      <a class="button button--small" href="/features/time-clock/">See the time clock</a>
+    </aside>
+  </header>
+
+  <div class="post">
+    <nav class="toc" aria-label="On this page">
+      <p class="toc__title">On this page</p>
+      <ol>
+        <li><a href="#how-it-works">Four ways web activity is collected</a></li>
+        <li><a href="#https">What encryption hides</a></li>
+        <li><a href="#reports">What the reports show</a></li>
+        <li><a href="#limits">What it cannot tell you</a></li>
+        <li><a href="#law">US laws on internet monitoring</a></li>
+        <li><a href="#settings">Settings that keep it proportionate</a></li>
+        <li><a href="#faq">Frequently asked questions</a></li>
+      </ol>
+    </nav>
+
+    <article class="prose">
+      <div class="summary">
+        <p class="summary__title">Quick answer</p>
+        <ul>
+          <li>Monitoring internet activity means logging which websites and online services people reach on company devices or networks, usually through a DNS filter, a firewall or web gateway, a browser extension or a software agent.</li>
+          <li>Network tools mostly see domain names over HTTPS; full page addresses and content need software on the device or TLS inspection.</li>
+          <li>New York and Delaware require notice and acknowledgment before monitoring internet use, Connecticut requires written notice, and federal law favors employers who get consent on company systems.</li>
+        </ul>
+      </div>
+
+      <p><strong>Monitoring internet activity</strong> at work means recording which websites, web apps and online services employees reach from company devices or the company network, and when. Depending on the tool, the record can be as light as a list of domains blocked by a security filter or as detailed as every page address, search term and minute spent on each site, tied to a named person. Most US employers who do it start for security reasons (phishing, malware, data leaks) and then discover the same logs can be read as a productivity report, which is where most of the trouble begins.</p>
+      <p>This article belongs to our hub on <a href="/employee-monitoring/employee-monitoring-features/">employee monitoring features</a>, part of the full <a href="/employee-monitoring/">employee monitoring guide</a>. It explains the feature itself: how the data is gathered and what it really shows. If you have already decided to monitor and want a rollout plan, read our step-by-step guide to <a href="/employee-monitoring/monitoring-employees-internet-usage/">monitoring employees internet usage</a> instead.</p>
+
+      <h2 id="how-it-works">Four ways web activity is collected</h2>
+      <p>Every internet monitoring product, whatever it is called, gathers data at one or more of four points. Where it sits decides what it sees.</p>
+      <ol>
+        <li><strong>DNS filtering.</strong> Before a browser loads a site, the device asks a DNS resolver to turn the name (say, a shopping site) into an IP address. If the company points its devices or office network at a filtering resolver, every lookup is logged and can be blocked by category. It is cheap, light and works for every app on the device, but it records names, not pages.</li>
+        <li><strong>Firewall or secure web gateway.</strong> Office firewalls and cloud “secure web gateway” services sit between users and the internet. They log connections, bandwidth and destination, apply category rules and, if configured for TLS inspection, can decrypt traffic to read full addresses and scan downloads.</li>
+        <li><strong>Managed browser extension.</strong> IT can push an extension to Chrome or Edge on company accounts. Because it runs inside the browser, it sees the exact page address, tab titles and how long a tab was in focus, but only in that browser.</li>
+        <li><strong>Endpoint agent.</strong> Full employee monitoring suites install software on the computer itself. An agent can record every site and application, active and idle minutes, and often screenshots alongside the browsing log. It sees the most and works on any network, including home Wi-Fi.</li>
+      </ol>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Method</th><th>Sees</th><th>Misses</th><th>Typical use</th></tr></thead>
+          <tbody>
+            <tr><td>DNS filtering</td><td>Domain names, time of lookup, device</td><td>Pages, content, time on site</td><td>Blocking malware and phishing domains</td></tr>
+            <tr><td>Firewall or web gateway</td><td>Domains, bandwidth, downloads; full URLs with TLS inspection</td><td>Off-network traffic unless routed through the gateway</td><td>Security policy, data loss rules</td></tr>
+            <tr><td>Browser extension</td><td>Full URLs, tab titles, focus time</td><td>Other browsers and desktop apps</td><td>Web usage reports for managed browsers</td></tr>
+            <tr><td>Endpoint agent</td><td>Sites, apps, active and idle time, often screenshots</td><td>Personal devices it is not installed on</td><td>Productivity monitoring, investigations</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="https">What encryption hides from web activity monitoring</h2>
+      <p>Almost all web traffic now travels over HTTPS, which changes what network-level tools can read. On an encrypted connection, the office network normally learns the domain name (from the DNS lookup and from the server name the browser announces when it connects), the IP address, the time and the amount of data. It does not see the rest of the address, the search terms, the page content or anything typed into a form.</p>
+      <p>Seeing more requires one of two things. The first is <strong>TLS inspection</strong>: the gateway decrypts and re-encrypts traffic, which only works because IT has installed the company’s own certificate on managed devices. Most organizations exempt banking, health and similar categories from decryption because reading that traffic adds privacy and liability risk with little security gain. The second is <strong>software on the device</strong>, such as an extension or agent, which reads activity before it is encrypted.</p>
+      <p>Two practical consequences follow. An employee on a personal phone using cellular data is invisible to the company network. And an employee on a company laptop with an agent installed is visible on every network, including their kitchen table. Our guide to <a href="/employee-monitoring/how-to-tell-if-your-work-computer-is-being-monitored/">how to tell if your work computer is being monitored</a> walks employees through checking which of these is in place.</p>
+
+      <h2 id="reports">What internet monitoring reports show</h2>
+      <p>Once the data is collected, products roll it up into a few standard views:</p>
+      <ul>
+        <li><strong>Top sites and categories.</strong> The most visited domains, grouped into vendor categories such as “social media”, “news”, “streaming” or “business”.</li>
+        <li><strong>Time on site.</strong> Minutes per site per person per day. Only browser extensions and agents can measure this; DNS logs count lookups, not minutes.</li>
+        <li><strong>Productive and unproductive labels.</strong> Many suites let managers tag sites as productive or not and then score each person. The tags are a manager’s opinion turned into a number.</li>
+        <li><strong>Blocked attempts and alerts.</strong> Visits stopped by policy, and alerts for uploads to personal cloud storage or known risky destinations, which is where internet monitoring overlaps with <a href="/employee-monitoring/what-is-data-loss-prevention/">data loss prevention</a>.</li>
+        <li><strong>Bandwidth.</strong> Who or what is using the most data, which is mostly useful for troubleshooting a slow office connection.</li>
+      </ul>
+      <p>Here is how the same event looks at each level. An office manager at a dental practice spends six minutes reading about a prescription on a pharmacy site during lunch. The DNS filter logs one lookup of the pharmacy’s domain at 12:14 p.m. The gateway without inspection logs the same domain and a few megabytes. The browser extension logs the full page address, which names the medication, and six minutes of focus time. The agent logs all of that, flags the site as “unproductive” and may keep a screenshot. Only the first record was needed to keep the network safe.</p>
+
+      <aside class="cta-inline" aria-label="See the Workzenly time clock">
+        <div>
+          <p class="cta-inline__title">Most hourly teams need accurate hours, not a list of websites</p>
+          <p>Workzenly records each clock-in on a phone or shared tablet, checks it against the job site’s geofence and turns punches into timesheets with breaks and overtime already calculated.</p>
+        </div>
+        <a class="cta-inline__btn" href="/features/time-clock/">See the time clock</a>
+      </aside>
+
+      <h2 id="limits">What monitoring internet activity cannot tell you</h2>
+      <p>Browsing logs feel precise, which is why they are easy to over-read. Keep these limits in mind before acting on one:</p>
+      <ul>
+        <li><strong>An open tab is not attention.</strong> A video site playing in a background tab and a spreadsheet in front of the person look the same to many tools. Agents try to fix this with “active window” data, which is better but still guesses.</li>
+        <li><strong>Categories are blunt.</strong> A marketing coordinator on a social network, a buyer on a retail site and a nurse reading a health news site are usually doing their jobs.</li>
+        <li><strong>Background traffic inflates the numbers.</strong> Apps, updates and ad networks generate lookups nobody clicked. DNS reports routinely show domains the employee never visited on purpose.</li>
+        <li><strong>Output is invisible.</strong> A web log says nothing about whether the work got done. For that you need goals, finished tasks and accurate hours. Our comparison of <a href="/employee-monitoring/productivity-monitoring-vs-time-tracking/">productivity monitoring vs time tracking</a> covers the difference.</li>
+      </ul>
+      <p>The same caution applies to the neighboring features in this cluster. <a href="/employee-monitoring/idle-time-tracking/">Idle time tracking</a> measures input gaps, not effort, and <a href="/employee-monitoring/keystroke-logging/">keystroke logging</a> collects far more than a browsing log, including passwords if it is set up carelessly.</p>
+
+      <h2 id="law">US laws on monitoring internet activity</h2>
+      <p>No federal statute forbids a private employer from monitoring internet use on equipment and networks it owns. The limits come from state notice laws, federal communications law, data privacy rules and labor law.</p>
+      <ul>
+        <li><strong>New York.</strong> <a href="https://www.nysenate.gov/legislation/laws/CVR/52-C*2" target="_blank" rel="noopener">Civil Rights Law § 52-c</a> names “internet access or usage” directly. Employers must give prior written notice at hiring to employees subject to monitoring, get a written or electronic acknowledgment and post the notice where employees can see it. The attorney general enforces it, with civil penalties of up to $500 for a first offense, $1,000 for a second and $3,000 for each later one.</li>
+        <li><strong>Delaware.</strong> <a href="https://delcode.delaware.gov/title19/c007/sc01/index.html" target="_blank" rel="noopener">19 Del. C. § 705</a> bars monitoring an employee’s phone, email or internet use unless the employer gives an electronic notice each day the employee uses the service, or a one-time notice the employee acknowledges. Each violation carries a $100 civil penalty.</li>
+        <li><strong>Connecticut.</strong> General Statutes § 31-48d requires prior written notice of the types of electronic monitoring an employer may use. The legislature revised its notice rules in <a href="https://prdext3.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00073-R00SB-00472-PA.PDF" target="_blank" rel="noopener">Public Act 26-73</a>, effective October 1, 2026, so read the current text on the Connecticut General Assembly site before you write your notice.</li>
+        <li><strong>A useful exception.</strong> Both the New York and Delaware laws exclude processes that manage email or internet traffic for system maintenance or protection, as long as they are not aimed at a particular person. A company-wide malware filter is treated differently from a report on one employee’s browsing.</li>
+        <li><strong>Federal communications law.</strong> The Electronic Communications Privacy Act limits intercepting communications and accessing stored ones, but it allows interception with one party’s consent, which is why a signed policy matters. Logging into an employee’s personal accounts with captured credentials is a different matter; see our guide on whether <a href="/employee-monitoring/can-employers-read-personal-email-on-work-computer/">employers can read personal email on a work computer</a>.</li>
+        <li><strong>California.</strong> Covered businesses must treat browsing logs as personal information under the CCPA, which has applied to employee data since January 1, 2023: disclose the collection, limit its use and respond to access and deletion requests.</li>
+        <li><strong>Labor law.</strong> Using web logs to identify employees who visit union sites or discuss pay can violate the National Labor Relations Act, which bars employers from surveilling protected concerted activity.</li>
+      </ul>
+      <p>For every state’s rules in one place, see <a href="/employee-monitoring/employee-monitoring-laws-by-state/">employee monitoring laws by state</a>.</p>
+
+      <h2 id="settings">Settings that keep internet monitoring proportionate</h2>
+      <p>Most tools ship with more logging switched on than you need. These choices keep the security benefit and drop most of the privacy cost:</p>
+      <ol>
+        <li><strong>Block first, log second.</strong> Turn on category blocking for malware, phishing and newly registered domains. Keep per-person logs off, or anonymized, unless there is a specific reason.</li>
+        <li><strong>Log domains, not full addresses.</strong> Full URLs reveal medical, legal and financial details. Domain-level logs answer nearly every security question.</li>
+        <li><strong>Exempt sensitive categories from TLS inspection.</strong> Banking, health care and government benefit sites are the usual exemptions.</li>
+        <li><strong>Limit who can read the logs.</strong> Give access to IT security, not line managers, and record every look-up of an individual’s history.</li>
+        <li><strong>Set a short retention period.</strong> Thirty to ninety days covers most incident investigations; keep longer only under a legal hold.</li>
+        <li><strong>Put it in writing.</strong> Your <a href="/employee-monitoring/acceptable-use-policy/">acceptable use policy</a> should say what is allowed on company devices, what is logged and who can see it, and every employee should sign it.</li>
+      </ol>
+      <p>For shift workers who are rarely at a computer, internet monitoring answers questions nobody is asking. What owners of restaurants, clinics, stores and crews actually need to know is when people started, took breaks and finished. That is what Workzenly records: clock-ins on a phone or shared kiosk, location at the punch, timesheets, breaks, overtime alerts and attendance reports. It does not track websites or apps, take screenshots, log keystrokes or run hidden.</p>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq-list">
+        <details><summary>Can my employer see what websites I visit on work Wi-Fi?</summary><p>Usually they can see which domains you reach, such as a news site or a shopping site, because DNS lookups and connection logs pass through company equipment. Without software on your device or TLS inspection, they normally cannot see the exact pages, what you typed or the content of encrypted sites. On a personal phone using cellular data, the company network sees nothing.</p></details>
+        <details><summary>Does incognito or private browsing hide activity from an employer?</summary><p>No. Private browsing only stops your own browser from saving history, cookies and form data on that device. DNS filters, firewalls and web gateways still log the connection, and an endpoint agent or managed browser extension on a company laptop can record the visit as it happens. Treat private mode as hiding history from the next person on the computer, not from IT.</p></details>
+        <details><summary>Do employers have to tell employees they monitor internet use?</summary><p>In some states, yes. New York and Delaware require notice and an employee acknowledgment before monitoring internet access or usage, and Connecticut requires prior written notice of electronic monitoring. Elsewhere notice is not always mandatory, but a written policy and signed acknowledgment remain the safest practice and support the consent defenses under federal communications law.</p></details>
+        <details><summary>Can a VPN stop my employer from monitoring internet activity?</summary><p>A personal VPN can hide domain names from the office network, but it does not hide anything from software installed on the device, and most companies block or forbid personal VPNs on work machines. Using one may break the acceptable use policy and draw more attention than the browsing itself. On a work laptop, assume the employer can see what you do.</p></details>
+        <details><summary>Is web filtering the same as monitoring internet activity?</summary><p>Not quite. Filtering blocks categories such as malware, phishing or adult sites before a page loads, and can run without tying traffic to a named person. Monitoring keeps a log of who visited what and when, so someone can review it later. Many tools do both, but you can switch on blocking while keeping per-person logs off or tightly limited.</p></details>
+      </div>
+
+      <aside class="cta-inline cta-inline--quiet" aria-label="Book a demo">
+        <div>
+          <p class="cta-inline__title">Track hours, not browsing</p>
+          <p>Book a 20-minute demo and see how Workzenly handles clock-ins, geofenced punches, breaks, overtime and attendance reports for hourly teams.</p>
+        </div>
+        <a class="cta-inline__btn" href="/#start">Book a demo</a>
+      </aside>
+
+      <div class="byline">
+        <span class="byline__mark" aria-hidden="true">W</span>
+        <p>Written by the Workzenly team, who build time clock, scheduling, PTO and payroll software for US businesses. This guide is general information, not legal advice. Federal, state and local monitoring and privacy rules change; confirm current requirements with your state labor department, your state attorney general or an employment attorney.</p>
+      </div>
+    </article>
+  </div>
+
+  <section class="related" aria-labelledby="related-title">
+    <h2 id="related-title">Keep reading</h2>
+    <div class="related__list">
+      <a class="related__item" href="/employee-monitoring/employee-monitoring-features/"><b>Employee monitoring features</b><span>Monitoring features</span></a>
+      <a class="related__item" href="/employee-monitoring/user-activity-monitoring/"><b>User activity monitoring</b><span>Monitoring features</span></a>
+      <a class="related__item" href="/employee-monitoring/suspicious-activity-monitoring/"><b>Suspicious activity monitoring</b><span>Monitoring features</span></a>
+    </div>
+  </section>
+
+  <section class="close-cta" aria-labelledby="close-title">
+    <h2 id="close-title">Know when work started, not which tabs were open</h2>
+    <div class="close-cta__side">
+      <p>Workzenly records clock-ins on a phone or shared tablet, checks location at the punch, builds timesheets and sends approved hours to payroll. Employees see the same record you do.</p>
+      <a class="button" href="/#start">Book a demo</a>
+    </div>
+  </section>
+</main>
+
+<footer class="simple-foot">
+  <div class="simple-foot__brand"><a class="logo" href="/" aria-label="Workzenly home"><img src="/assets/workzenly-logo-sm.png" alt="Workzenly" class="logo__img" width="168" height="52" loading="lazy"></a><p>© <span id="year">2026</span> Workzenly</p></div>
+  <nav aria-label="Footer">
+    <a href="/features/time-clock/">Time clock</a>
+    <a href="/features/scheduling/">Scheduling</a>
+    <a href="/features/payroll/">Payroll</a>
+    <a href="/features/pto/">PTO</a>
+    <a href="/solutions/">Solutions</a>
+    <a href="/tools/">Best tools</a>
+    <a href="/templates/">Free templates</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/blog/">Guides</a>
+  </nav>
+  <p><a href="mailto:info@workzenly.com">info@workzenly.com</a> · <a href="https://www.linkedin.com/company/workzenly" target="_blank" rel="noopener">LinkedIn</a></p>
+</footer>
+
+<script src="/blog.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Suspicious Activity Monitoring: Alert Rules That Work</title>
+  <meta name="description" content="Suspicious activity monitoring for US employers: 10 example alert rules, rules vs baselines, how to cut false positives and a fair review process.">
+  <meta name="theme-color" content="#0b0b0b">
+  <link rel="canonical" href="https://workzenly.com/employee-monitoring/suspicious-activity-monitoring/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Workzenly">
+  <meta property="og:url" content="https://workzenly.com/employee-monitoring/suspicious-activity-monitoring/">
+  <meta property="og:title" content="Suspicious Activity Monitoring: Alert Rules That Work">
+  <meta property="og:description" content="Suspicious activity monitoring for US employers: 10 example alert rules, rules vs baselines, how to cut false positives and a fair review process.">
+  <meta property="og:image" content="https://workzenly.com/og-image.png">
+  <meta property="article:published_time" content="2026-11-26">
+  <meta property="article:section" content="Employee monitoring">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/blog.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Suspicious activity monitoring: alert rules that catch real problems",
+      "description": "Suspicious activity monitoring for US employers: 10 example alert rules, rules vs baselines, how to cut false positives and a fair review process.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@type": "Organization",
+        "sameAs": [
+          "https://www.linkedin.com/company/workzenly"
+        ],
+        "name": "Workzenly",
+        "url": "https://workzenly.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Workzenly",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://workzenly.com/apple-touch-icon.png"
+        }
+      },
+      "mainEntityOfPage": "https://workzenly.com/employee-monitoring/suspicious-activity-monitoring/",
+      "image": "https://workzenly.com/og-image.png",
+      "keywords": "suspicious activity monitoring, suspicious activity alerts, anomaly detection, alert fatigue, false positives, time clock anomalies"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://workzenly.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Employee monitoring",
+          "item": "https://workzenly.com/employee-monitoring/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Employee monitoring features",
+          "item": "https://workzenly.com/employee-monitoring/employee-monitoring-features/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Suspicious activity monitoring",
+          "item": "https://workzenly.com/employee-monitoring/suspicious-activity-monitoring/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What counts as suspicious activity at work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Suspicious activity is an event that breaks a written rule or departs sharply from a person's normal pattern in a way that could signal harm: a bulk download of customer records, repeated failed sign-ins, access to a system outside someone's role, or a punch made far from the job site. It is a reason to look closer, not proof of wrongdoing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is suspicious activity monitoring the same as filing a SAR?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A Suspicious Activity Report, or SAR, is a filing that banks, credit unions, money services businesses and other covered financial institutions send to FinCEN under the Bank Secrecy Act. Workplace suspicious activity monitoring is an internal security and HR practice. A bank may do both, but an ordinary employer has no SAR filing duty."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should employees be told when an alert fires on them?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not automatically, but they should know in advance that alerts exist and what they cover, and they should hear about any alert that leads to discipline. Most alerts close quietly after a quick check. When one does not, ask the employee for their explanation before deciding anything, and record both the question and the answer in the case notes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a time clock flag suspicious activity?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, for attendance. A time clock with GPS or geofencing can flag punches made outside the job site, shifts clocked far beyond the schedule, missed breaks and repeated manual edits to timesheets. Those are the anomalies that matter most for hourly payroll, and they can be caught without screenshots, keystroke logging or website tracking."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does any law require employers to monitor for suspicious activity?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most private employers have no general duty, but some industries do. The FTC Safeguards Rule requires covered non-bank financial businesses to monitor and log authorized users' activity and detect unauthorized access to customer information. Banks face their own regulators' rules, and health care entities have HIPAA audit control requirements. Check the rules for your industry."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body data-keyword="suspicious activity monitoring" data-intent="informational" data-topic="Employee monitoring">
+
+<header class="nav">
+  <a class="logo" href="/" aria-label="Workzenly home"><img src="/assets/workzenly-logo-sm.png" alt="Workzenly" class="logo__img" width="168" height="52"></a>
+  <nav class="nav__links" aria-label="Main">
+    <a class="link" href="/features/">Features</a>
+    <a class="link" href="/features/scheduling/">Scheduling</a>
+    <a class="link" href="/features/payroll/">Payroll</a>
+    <a class="link" href="/solutions/">Solutions</a>
+    <a class="link" href="/pricing/">Pricing</a>
+    <a class="link" href="/blog/" aria-current="page">Resources</a>
+  </nav>
+  <a class="button button--small" href="/#start">Book a demo</a>
+</header>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="/">Home</a></li>
+    <li><a href="/employee-monitoring/">Employee monitoring</a></li>
+    <li><a href="/employee-monitoring/employee-monitoring-features/">Employee monitoring features</a></li>
+    <li aria-current="page">Suspicious activity monitoring</li>
+  </ol>
+</nav>
+
+<main>
+  <header class="post-head">
+    <div class="post-head__text">
+      <h1>Suspicious activity monitoring: alert rules that catch real problems</h1>
+      <p class="post-head__lead">Ten example alert rules, when to use fixed rules or behavior baselines, how to keep false positives down, and a review process that is fair to the person who tripped the alert.</p>
+      <p class="post-meta"><span>By <b>Workzenly team</b></span><span>Updated November 26, 2026</span><span>9 min read</span></p>
+    </div>
+    <aside class="post-head__aside">
+      <strong>Flag odd punches, not people</strong>
+      <p>Workzenly checks each clock-in against the job site geofence and the schedule, so off-site punches and unplanned overtime stand out before payroll.</p>
+      <a class="button button--small" href="/features/time-clock/">See the time clock</a>
+    </aside>
+  </header>
+
+  <div class="post">
+    <nav class="toc" aria-label="On this page">
+      <p class="toc__title">On this page</p>
+      <ol>
+        <li><a href="#what-it-is">What it is (and is not)</a></li>
+        <li><a href="#alert-rules">Ten example alert rules</a></li>
+        <li><a href="#rules-vs-baselines">Rules vs behavior baselines</a></li>
+        <li><a href="#false-positives">Keeping false positives down</a></li>
+        <li><a href="#review">A fair review process</a></li>
+        <li><a href="#law">Where the law draws lines</a></li>
+        <li><a href="#faq">Frequently asked questions</a></li>
+      </ol>
+    </nav>
+
+    <article class="prose">
+      <div class="summary">
+        <p class="summary__title">Quick answer</p>
+        <ul>
+          <li>Suspicious activity monitoring turns raw activity data into alerts when something breaks a rule or departs from a normal pattern.</li>
+          <li>Good programs use a short list of specific rules tied to real risks (data, money, access, time records) and tune them until most alerts are worth opening.</li>
+          <li>An alert is a question, not a verdict: a person checks the context, asks the employee, and documents the outcome before anything happens.</li>
+        </ul>
+      </div>
+
+      <p><strong>Suspicious activity monitoring</strong> is the part of an employee monitoring system that decides when something deserves a human look. Instead of asking a manager to read logs, it watches for specific events, such as a bulk export of customer records, a sign-in from an unfamiliar country or a clock-in made two miles from the job site, and raises an alert. For a US employer the hard part is not collecting data. It is choosing alerts that catch real problems without burying reviewers in noise or treating ordinary employees as suspects.</p>
+      <p>This guide belongs to our hub on <a href="/employee-monitoring/employee-monitoring-features/">employee monitoring features</a> and the wider <a href="/employee-monitoring/">employee monitoring guide</a>. Where the hub explains what each feature records, this page is about alert design: what to flag, how to tune it and what to do when an alert fires.</p>
+
+      <h2 id="what-it-is">What suspicious activity monitoring is (and is not)</h2>
+      <p>Every alert has three parts: a <strong>signal</strong> (the data it watches, such as sign-ins, file transfers or punches), a <strong>condition</strong> (the rule or threshold that fires it) and a <strong>response</strong> (who gets notified and what they do next). If any of the three is vague, the alert will either never fire or fire all day.</p>
+      <p>Security frameworks use the word “indicator” for the same idea. <a href="https://csrc.nist.gov/glossary/term/indicator" target="_blank" rel="noopener">NIST’s glossary</a>, quoting SP 800-150, defines an indicator as “a technical artifact or observable that suggests an attack is imminent or is currently underway” or that a compromise has already happened. Note the verb: <em>suggests</em>. An alert raises a question; it does not answer one.</p>
+      <p>Two things often get confused with it:</p>
+      <ul>
+        <li><strong>Bank Suspicious Activity Reports.</strong> A SAR is a filing that banks, credit unions, money services businesses and other covered financial institutions send to FinCEN under the Bank Secrecy Act (see the <a href="https://www.fincen.gov/frequently-asked-questions-regarding-fincen-suspicious-activity-report-sar" target="_blank" rel="noopener">FinCEN SAR FAQs</a>). It is a regulatory report about customer transactions, not a workplace monitoring feature.</li>
+        <li><strong>Full activity recording.</strong> <a href="/employee-monitoring/user-activity-monitoring/">User activity monitoring</a> records what someone did, often in great detail. Suspicious activity monitoring sits on top of data like that and decides which moments matter. You can run useful alerts on fairly light data, such as sign-in logs and time punches.</li>
+      </ul>
+      <p>For the human side of warning signs, such as a sudden grievance or an upcoming resignation, see our list of <a href="/employee-monitoring/insider-threat-indicators/">insider threat indicators</a>. This page stays with the technical alerts.</p>
+
+      <h2 id="alert-rules">Ten example suspicious activity alert rules</h2>
+      <p>Start with rules tied to a harm you can name. The table gives ten common ones, with an example threshold, the innocent explanation reviewers see most often and a proportionate first response. The thresholds are starting points to tune, not standards.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Alert</th><th>Example condition</th><th>Common innocent cause</th><th>First response</th></tr></thead>
+          <tbody>
+            <tr><td>Repeated failed sign-ins</td><td>5 or more failures on one account in 10 minutes</td><td>Forgotten password after a reset</td><td>Lock the account, confirm with the user by phone</td></tr>
+            <tr><td>Sign-in from a new country</td><td>First sign-in from a country never seen for that user</td><td>Travel, VPN</td><td>Require a second factor; ask the user</td></tr>
+            <tr><td>Bulk export of customer data</td><td>More than 10 times the user’s normal daily record count</td><td>Quarter-end report, data cleanup project</td><td>Check with the user’s manager the same day</td></tr>
+            <tr><td>Files copied to USB or personal cloud</td><td>Any copy of files tagged confidential</td><td>Presentation for an offsite meeting</td><td>Ask the user; consider a block rule instead</td></tr>
+            <tr><td>Access outside role</td><td>A warehouse lead opens payroll records</td><td>Permission granted for a one-off task</td><td>Review and fix the permission</td></tr>
+            <tr><td>New admin account or permission change</td><td>Any change outside a ticketed request</td><td>IT fixing something urgently</td><td>Confirm with IT within the hour</td></tr>
+            <tr><td>Activity after access should have ended</td><td>Any sign-in after a termination date</td><td>Offboarding step missed</td><td>Disable the account immediately</td></tr>
+            <tr><td>Clock-in outside the geofence</td><td>Punch more than a set distance from the job site</td><td>Weak GPS, parking lot, client site</td><td>Manager confirms before approving the timesheet</td></tr>
+            <tr><td>Hours far beyond the schedule</td><td>Shift 2 or more hours longer than scheduled</td><td>Covered for a coworker, forgot to clock out</td><td>Confirm and correct before payroll</td></tr>
+            <tr><td>Repeated manual timesheet edits</td><td>Same timesheet edited several times after approval</td><td>Fixing genuine mistakes</td><td>Review the edit history with the editor</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The first seven protect data and systems and usually come from identity, endpoint or <a href="/employee-monitoring/what-is-data-loss-prevention/">data loss prevention</a> tools. The last three protect payroll and come from the time clock. For a 25-person restaurant or a home care agency, those last three are often the only alerts worth running: they catch <a href="/employee-monitoring/buddy-punching/">buddy punching</a>, padded shifts and quiet timesheet changes, which are the money problems hourly teams actually have. Our guide to <a href="/blog/time-theft/">time theft</a> covers those patterns in more depth.</p>
+      <p>Notice what is missing: “employee visited a news site,” “keyboard idle for 10 minutes,” “typed the word resume.” Rules like these generate huge volume, rarely point to harm and feel like surveillance to the people on the other end. If you are weighing them, read our guides to <a href="/employee-monitoring/idle-time-tracking/">idle time tracking</a> and <a href="/employee-monitoring/keystroke-logging/">keystroke logging</a> first; both explain why that data misleads more often than it helps.</p>
+
+      <aside class="cta-inline" aria-label="See the Workzenly time clock">
+        <div>
+          <p class="cta-inline__title">Catch off-site punches and surprise overtime before payroll</p>
+          <p>Workzenly records each clock-in on a phone or shared tablet, checks it against the job site geofence and the schedule, and shows managers which punches need a second look before they approve hours.</p>
+        </div>
+        <a class="cta-inline__btn" href="/features/time-clock/">See the time clock</a>
+      </aside>
+
+      <h2 id="rules-vs-baselines">Fixed rules vs behavior baselines</h2>
+      <p>There are two ways to decide that something is unusual.</p>
+      <p><strong>Fixed rules</strong> fire on a condition you write: “any sign-in after the termination date,” “any punch outside the geofence.” They are easy to explain to employees, easy to audit and predictable. Their weakness is that a careful person can stay just under the threshold, and a rule written for one team may not fit another.</p>
+      <p><strong>Behavior baselines</strong>, the approach behind user and entity behavior analytics (UEBA), learn what is normal for each person or role and flag departures from it. A baseline notices that an accountant who usually opens 40 files a day opened 4,000, without you having written a rule for that number. The trade-offs are real: baselines need weeks of history, they flag every legitimate change in someone’s job, and the reason an alert fired can be hard to explain to the employee or to a court.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Question</th><th>Fixed rules</th><th>Behavior baselines</th></tr></thead>
+          <tbody>
+            <tr><td>Setup effort</td><td>Low: write the condition</td><td>Higher: needs weeks of history per user</td></tr>
+            <tr><td>Explainable to employees</td><td>Yes, in one sentence</td><td>Often only as a risk score</td></tr>
+            <tr><td>Catches new patterns</td><td>No, only what you wrote</td><td>Yes, anything far from normal</td></tr>
+            <tr><td>Typical false positives</td><td>Thresholds set too tight</td><td>Role changes, busy seasons, new projects</td></tr>
+            <tr><td>Best fit</td><td>Small teams, time records, clear policy breaches</td><td>Larger security teams with analysts to triage</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Most small and mid-sized businesses should start with fixed rules. If you later add a baseline tool, keep a fixed rule alongside it for the few events that are always serious, such as access after termination.</p>
+
+      <h2 id="false-positives">Keeping false positives down</h2>
+      <p>An alert that is usually wrong teaches reviewers to ignore it, and then the one real case is missed too. Security teams call this alert fatigue. A few habits keep it in check:</p>
+      <ol>
+        <li><strong>Measure every rule.</strong> For each alert, track how many fired in a month and how many led to any action. A rule that fired 300 times and led to nothing needs a new threshold, a narrower scope or deletion.</li>
+        <li><strong>Add context before the alert, not after.</strong> Feed the rule what a reviewer would check anyway: approved travel, the schedule, the client site list. A geofence alert that already knows the employee was scheduled at a client address will not fire.</li>
+        <li><strong>Scope by role.</strong> A bulk-export rule makes sense for people who can reach customer data. Applying it to everyone just adds noise.</li>
+        <li><strong>Prefer prevention where you can.</strong> If no one should copy confidential files to USB drives, block it. A block creates no alert to review and no suspect.</li>
+        <li><strong>Retire rules on a schedule.</strong> Review the full list twice a year and drop anything that has not produced a real finding.</li>
+      </ol>
+      <p><strong>A worked example.</strong> A landscaping company with 40 crew members turns on a geofence alert at 150 feet around each job site. In the first two weeks it fires about 60 times. The manager checks a sample and finds that most come from crews clocking in at the supply yard before driving to the site, and from large properties where the truck parks beyond the line. The company adds the supply yard as an approved location and widens the geofence on the three largest sites. The next two weeks bring a handful of alerts, and one of them turns out to be a crew lead clocking in two teammates who arrived an hour later. That single real finding was always in the data; tuning made it visible.</p>
+
+      <h2 id="review">A fair review process when an alert fires</h2>
+      <p>The <a href="https://www.cisa.gov/topics/physical-security/insider-threat-mitigation/detecting-and-identifying-insider-threats" target="_blank" rel="noopener">Cybersecurity and Infrastructure Security Agency (CISA)</a> says detecting insider threats “requires both human and technological elements,” and notes that most people go through stressful events without doing anything harmful. A review process should reflect both points: software finds the event, and a person decides what it means.</p>
+      <ol>
+        <li><strong>Triage within a set time.</strong> Decide in advance who reviews each alert type and how fast. Access-after-termination alerts need minutes; a timesheet edit can wait until the payroll review.</li>
+        <li><strong>Check context first.</strong> Schedule, approved travel, tickets, recent permission changes. Most alerts close here, and nobody needs to hear about them.</li>
+        <li><strong>Ask before you conclude.</strong> If the context does not explain it, ask the employee in a neutral way: “The system flagged a punch from about a mile away on Tuesday. What happened?”</li>
+        <li><strong>Separate the reviewer from the decision-maker.</strong> The person who reviews alerts should not also decide discipline alone. Bring in HR for anything that may lead to action.</li>
+        <li><strong>Document the outcome.</strong> Record what fired, what was checked, what the employee said and what was decided. Closed-as-innocent records protect the employee as much as the business.</li>
+        <li><strong>Pay for time worked.</strong> If an alert shows an employee worked unscheduled time, it still counts. The Department of Labor’s <a href="https://www.dol.gov/agencies/whd/fact-sheets/22-flsa-hours-worked" target="_blank" rel="noopener">hours worked fact sheet</a> says work “suffered or permitted” must be paid. Discipline for breaking a rule is separate from the duty to pay for the hours.</li>
+      </ol>
+
+      <h2 id="law">Where the law draws lines</h2>
+      <p>Alerts sit on top of monitoring data, so they inherit every rule that applies to that data. Our overview of <a href="/employee-monitoring/employee-monitoring-laws/">employee monitoring laws</a> covers the full picture; the points that matter most for alert design are these:</p>
+      <ul>
+        <li><strong>Some businesses must monitor.</strong> The <a href="https://www.law.cornell.edu/cfr/text/16/314.4" target="_blank" rel="noopener">FTC Safeguards Rule, 16 CFR 314.4(c)(8)</a>, requires covered non-bank financial businesses to “monitor and log the activity of authorized users and detect unauthorized access or use of, or tampering with, customer information by such users.” Health care organizations have HIPAA audit control requirements, and banks follow their own regulators.</li>
+        <li><strong>Notice comes first.</strong> New York, Connecticut and Delaware require written notice of electronic monitoring before it starts. Our guide to the <a href="/employee-monitoring/electronic-monitoring-notice/">electronic monitoring notice</a> explains what to include. Telling employees which events trigger review is good practice everywhere.</li>
+        <li><strong>Do not alert on protected activity.</strong> Rules that flag messages about pay, unions or working conditions risk interfering with rights under the National Labor Relations Act, whatever the current NLRB guidance says.</li>
+        <li><strong>Watch for bias.</strong> If an alert fires far more often for one group, such as older workers or employees on medical leave, the rule may produce discriminatory outcomes. Review alert volumes by group when you review false positives.</li>
+      </ul>
+      <p>Workzenly’s role is narrow by design. It records clock-ins on a phone or shared kiosk, checks location at the punch against the geofence, tracks breaks and overtime and builds attendance reports. It does not take screenshots, record screens, log keystrokes, track websites or apps, read email or run hidden. For hourly teams, that is usually where the suspicious activity that costs money actually shows up.</p>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq-list">
+        <details><summary>What counts as suspicious activity at work?</summary><p>Suspicious activity is an event that breaks a written rule or departs sharply from a person's normal pattern in a way that could signal harm: a bulk download of customer records, repeated failed sign-ins, access to a system outside someone's role, or a punch made far from the job site. It is a reason to look closer, not proof of wrongdoing.</p></details>
+        <details><summary>Is suspicious activity monitoring the same as filing a SAR?</summary><p>No. A Suspicious Activity Report, or SAR, is a filing that banks, credit unions, money services businesses and other covered financial institutions send to FinCEN under the Bank Secrecy Act. Workplace suspicious activity monitoring is an internal security and HR practice. A bank may do both, but an ordinary employer has no SAR filing duty.</p></details>
+        <details><summary>Should employees be told when an alert fires on them?</summary><p>Not automatically, but they should know in advance that alerts exist and what they cover, and they should hear about any alert that leads to discipline. Most alerts close quietly after a quick check. When one does not, ask the employee for their explanation before deciding anything, and record both the question and the answer in the case notes.</p></details>
+        <details><summary>Can a time clock flag suspicious activity?</summary><p>Yes, for attendance. A time clock with GPS or geofencing can flag punches made outside the job site, shifts clocked far beyond the schedule, missed breaks and repeated manual edits to timesheets. Those are the anomalies that matter most for hourly payroll, and they can be caught without screenshots, keystroke logging or website tracking.</p></details>
+        <details><summary>Does any law require employers to monitor for suspicious activity?</summary><p>Most private employers have no general duty, but some industries do. The FTC Safeguards Rule requires covered non-bank financial businesses to monitor and log authorized users' activity and detect unauthorized access to customer information. Banks face their own regulators' rules, and health care entities have HIPAA audit control requirements. Check the rules for your industry.</p></details>
+      </div>
+
+      <aside class="cta-inline cta-inline--quiet" aria-label="Book a demo">
+        <div>
+          <p class="cta-inline__title">See which punches need a second look</p>
+          <p>Book a 20-minute demo and see how Workzenly handles geofenced clock-ins, breaks, overtime alerts and attendance reports for hourly teams.</p>
+        </div>
+        <a class="cta-inline__btn" href="/#start">Book a demo</a>
+      </aside>
+
+      <div class="byline">
+        <span class="byline__mark" aria-hidden="true">W</span>
+        <p>Written by the Workzenly team, who build time clock, scheduling, PTO and payroll software for US businesses. This guide is general information, not legal advice. Federal, state and local monitoring and privacy rules change; confirm current requirements with your state labor department, your state attorney general or an employment attorney.</p>
+      </div>
+    </article>
+  </div>
+
+  <section class="related" aria-labelledby="related-title">
+    <h2 id="related-title">Keep reading</h2>
+    <div class="related__list">
+      <a class="related__item" href="/employee-monitoring/employee-monitoring-features/"><b>Employee monitoring features</b><span>Monitoring features</span></a>
+      <a class="related__item" href="/employee-monitoring/user-activity-monitoring/"><b>User activity monitoring</b><span>Monitoring features</span></a>
+      <a class="related__item" href="/employee-monitoring/insider-threat-indicators/"><b>Insider threat indicators</b><span>Insider threats</span></a>
+    </div>
+  </section>
+
+  <section class="close-cta" aria-labelledby="close-title">
+    <h2 id="close-title">Flag the punches that matter</h2>
+    <div class="close-cta__side">
+      <p>Workzenly records clock-ins on a phone or shared tablet, checks location at the punch, builds timesheets and sends approved hours to payroll. Employees see the same record you do.</p>
+      <a class="button" href="/#start">Book a demo</a>
+    </div>
+  </section>
+</main>
+
+<footer class="simple-foot">
+  <div class="simple-foot__brand"><a class="logo" href="/" aria-label="Workzenly home"><img src="/assets/workzenly-logo-sm.png" alt="Workzenly" class="logo__img" width="168" height="52" loading="lazy"></a><p>© <span id="year">2026</span> Workzenly</p></div>
+  <nav aria-label="Footer">
+    <a href="/features/time-clock/">Time clock</a>
+    <a href="/features/scheduling/">Scheduling</a>
+    <a href="/features/payroll/">Payroll</a>
+    <a href="/features/pto/">PTO</a>
+    <a href="/solutions/">Solutions</a>
+    <a href="/tools/">Best tools</a>
+    <a href="/templates/">Free templates</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/blog/">Guides</a>
+  </nav>
+  <p><a href="mailto:info@workzenly.com">info@workzenly.com</a> · <a href="https://www.linkedin.com/company/workzenly" target="_blank" rel="noopener">LinkedIn</a></p>
+</footer>
+
+<script src="/blog.js" defer></script>
+</body>
+</html>

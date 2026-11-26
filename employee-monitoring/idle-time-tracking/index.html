@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Idle Time Tracking: How It Works and Where It Fails</title>
+  <meta name="description" content="Idle time tracking explained: how idle thresholds work, why they misread real work, the FLSA pay rules for hourly staff, and how to use idle data fairly.">
+  <meta name="theme-color" content="#0b0b0b">
+  <link rel="canonical" href="https://workzenly.com/employee-monitoring/idle-time-tracking/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Workzenly">
+  <meta property="og:url" content="https://workzenly.com/employee-monitoring/idle-time-tracking/">
+  <meta property="og:title" content="Idle Time Tracking: How It Works and Where It Fails">
+  <meta property="og:description" content="Idle time tracking explained: how idle thresholds work, why they misread real work, the FLSA pay rules for hourly staff, and how to use idle data fairly.">
+  <meta property="og:image" content="https://workzenly.com/og-image.png">
+  <meta property="article:published_time" content="2026-11-26">
+  <meta property="article:section" content="Employee monitoring">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/blog.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Idle time tracking: how it works, where it misfires and the pay rules",
+      "description": "Idle time tracking explained: how idle thresholds work, why they misread real work, the FLSA pay rules for hourly staff, and how to use idle data fairly.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@type": "Organization",
+        "sameAs": [
+          "https://www.linkedin.com/company/workzenly"
+        ],
+        "name": "Workzenly",
+        "url": "https://workzenly.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Workzenly",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://workzenly.com/apple-touch-icon.png"
+        }
+      },
+      "mainEntityOfPage": "https://workzenly.com/employee-monitoring/idle-time-tracking/",
+      "image": "https://workzenly.com/og-image.png",
+      "keywords": "idle time tracking, idle time, active vs idle time, idle threshold, mouse jiggler, FLSA hours worked"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://workzenly.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Employee monitoring",
+          "item": "https://workzenly.com/employee-monitoring/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Employee monitoring features",
+          "item": "https://workzenly.com/employee-monitoring/employee-monitoring-features/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Idle time tracking",
+          "item": "https://workzenly.com/employee-monitoring/idle-time-tracking/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How does idle time tracking detect that someone is idle?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The monitoring agent watches for keyboard and mouse input on the computer. When no input arrives for a set threshold, often a few minutes and usually adjustable by the administrator, the tool marks the period idle until input resumes. Some tools also pop up a prompt asking the employee to classify the gap, such as a meeting, a call or a break."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can an employer dock pay for idle time?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not for non-exempt employees when the idle minutes were work. The FLSA requires pay for all hours worked, including short rest breaks of about 20 minutes or less and time spent waiting on the job. A quiet keyboard during a customer call is still paid time. Pay should follow the clock-in and clock-out record, with corrections handled openly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a good idle time threshold?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no legal standard. Short thresholds of one or two minutes flag normal reading and phone time as idle and create noise; longer thresholds of 10 to 15 minutes catch real absences with fewer false alarms. Whatever you choose, treat idle data as a prompt for a conversation, not as proof, and tell employees what the threshold is."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do mouse jigglers fool idle time tracking?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Simple idle counters can be fooled by mouse jigglers, which move the cursor automatically. Some tools try to detect them, and employers have disciplined staff for using them; in 2024 Wells Fargo reported firing employees over simulated keyboard activity. The bigger lesson is that input-based measures are easy to game, so output measures are more reliable."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is idle time tracking the same as tracking downtime on a job site?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Computer idle tracking measures input on a device. Downtime on a shop floor or job site means paid employees waiting for materials, a machine repair or the next task. Under the FLSA, employees who are engaged to wait are working and must be paid, so downtime is a scheduling cost to reduce, not hours to remove."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body data-keyword="idle time tracking" data-intent="informational" data-topic="Employee monitoring">
+
+<header class="nav">
+  <a class="logo" href="/" aria-label="Workzenly home"><img src="/assets/workzenly-logo-sm.png" alt="Workzenly" class="logo__img" width="168" height="52"></a>
+  <nav class="nav__links" aria-label="Main">
+    <a class="link" href="/features/">Features</a>
+    <a class="link" href="/features/scheduling/">Scheduling</a>
+    <a class="link" href="/features/payroll/">Payroll</a>
+    <a class="link" href="/solutions/">Solutions</a>
+    <a class="link" href="/pricing/">Pricing</a>
+    <a class="link" href="/blog/" aria-current="page">Resources</a>
+  </nav>
+  <a class="button button--small" href="/#start">Book a demo</a>
+</header>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="/">Home</a></li>
+    <li><a href="/employee-monitoring/">Employee monitoring</a></li>
+    <li><a href="/employee-monitoring/employee-monitoring-features/">Employee monitoring features</a></li>
+    <li aria-current="page">Idle time tracking</li>
+  </ol>
+</nav>
+
+<main>
+  <header class="post-head">
+    <div class="post-head__text">
+      <h1>Idle time tracking: how it works, where it misfires and the pay rules</h1>
+      <p class="post-head__lead">What an idle counter actually measures, a worked example of a support agent’s day, and why idle minutes should never decide an hourly paycheck.</p>
+      <p class="post-meta"><span>By <b>Workzenly team</b></span><span>Updated November 26, 2026</span><span>9 min read</span></p>
+    </div>
+    <aside class="post-head__aside">
+      <strong>Pay from the punch, not the mouse</strong>
+      <p>Workzenly records clock-in, breaks and clock-out on a phone or shared tablet, so hours come from a record employees can see.</p>
+      <a class="button button--small" href="/features/time-clock/">See the time clock</a>
+    </aside>
+  </header>
+
+  <div class="post">
+    <nav class="toc" aria-label="On this page">
+      <p class="toc__title">On this page</p>
+      <ol>
+        <li><a href="#how-it-works">How idle time tracking works</a></li>
+        <li><a href="#worked-example">A worked example</a></li>
+        <li><a href="#misfires">Why idle data misfires</a></li>
+        <li><a href="#pay-rules">Idle time and pay rules</a></li>
+        <li><a href="#fair-use">Using it fairly</a></li>
+        <li><a href="#alternatives">Better signals</a></li>
+        <li><a href="#faq">Frequently asked questions</a></li>
+      </ol>
+    </nav>
+
+    <article class="prose">
+      <div class="summary">
+        <p class="summary__title">Quick answer</p>
+        <ul>
+          <li>Idle time tracking marks a computer idle after a set number of minutes with no keyboard or mouse input; it measures input, not work.</li>
+          <li>Phone calls, reading, meetings and thinking all look idle, while a mouse jiggler looks busy, so idle data needs context before anyone acts on it.</li>
+          <li>For non-exempt employees, short rest breaks and time spent waiting on the job are paid under the FLSA, so never deduct idle minutes from hours worked.</li>
+        </ul>
+      </div>
+
+<p><strong>Idle time tracking</strong> is a monitoring feature that records periods when a computer gets no keyboard or mouse input for longer than a set threshold. The software counts those minutes as “idle” and the rest as “active,” then reports a ratio for each person and day. It is one of the most common features in employee monitoring software, and one of the easiest to misread, because it measures whether someone touched the computer, not whether they were working.</p>
+      <p>This guide belongs to our hub on <a href="/employee-monitoring/employee-monitoring-features/">employee monitoring features</a>, part of the larger <a href="/employee-monitoring/">employee monitoring guide</a>. It explains the mechanics, walks through a worked example, and sets out the US pay rules that make idle minutes a poor basis for wages.</p>
+
+      <h2 id="how-it-works">How idle time tracking works</h2>
+      <p>A monitoring agent on the computer listens for input events. Each keystroke or mouse movement resets a timer. When the timer passes the idle threshold, the tool marks the computer idle, usually backdating the idle period to the last input. When input resumes, the period ends.</p>
+      <ul>
+        <li><strong>Threshold.</strong> Set by an administrator. Short thresholds catch more idle minutes and more false alarms; long thresholds catch only real absences.</li>
+        <li><strong>Prompts.</strong> Many tools ask the employee, on return, to label the gap: meeting, phone call, break, other. Some discard unlabeled idle time from “tracked” hours, which is where pay problems begin.</li>
+        <li><strong>Exclusions.</strong> Better tools let you treat video calls or specific apps as active even without input.</li>
+        <li><strong>Reports.</strong> Daily active percentage, longest idle stretch, idle time by hour, and comparisons across a team.</li>
+      </ul>
+      <p>Idle detection is usually bundled with app and website tracking. On its own it is a crude signal: a binary “input or no input” per minute.</p>
+
+      <h2 id="worked-example">A worked example: one support agent’s day</h2>
+      <p>Take an hourly customer support agent paid $20.00 an hour who clocks in at 8:00 a.m., takes a 30-minute unpaid lunch and clocks out at 4:30 p.m. Her timesheet shows 8 paid hours. The monitoring tool, set to a 5-minute idle threshold, reports 74 idle minutes. Here is what those minutes actually were:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>What happened</th><th>Minutes flagged idle</th><th>Is it paid time?</th></tr></thead>
+          <tbody>
+            <tr><td>Two 10-minute rest breaks</td><td>20</td><td>Yes. Short rest breaks count as hours worked under the FLSA.</td></tr>
+            <tr><td>Long phone calls with customers, little typing</td><td>35</td><td>Yes. This is the job.</td></tr>
+            <tr><td>Team huddle at the supervisor’s desk</td><td>12</td><td>Yes. Required meetings are work.</td></tr>
+            <tr><td>Reading a printed product update</td><td>7</td><td>Yes.</td></tr>
+            <tr><td><strong>Total</strong></td><td><strong>74</strong></td><td><strong>All 74 minutes are paid</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>If a manager deducted those 74 minutes, the agent would lose $24.67 that day (74 ÷ 60 × $20.00), or $123.33 over a five-day week. Every one of those minutes was compensable. Multiply that by a team of 30 and a few months, and an idle-time deduction policy becomes a wage claim with liquidated damages attached.</p>
+      <p>Notice also what the report missed. A colleague who left a mouse jiggler running during a two-hour absence would have shown close to zero idle time.</p>
+
+      <h2 id="misfires">Why idle data misfires</h2>
+      <p>Idle time tracking fails in both directions.</p>
+      <h3>False idle: real work with no input</h3>
+      <ul>
+        <li>Phone and video calls, especially on a separate handset.</li>
+        <li>Reading, reviewing printed drawings, thinking through a problem, sketching on paper.</li>
+        <li>Helping a colleague in person, training a new hire, walking to the stockroom.</li>
+        <li>Waiting for a slow system, a long report to run or a file to download.</li>
+      </ul>
+      <h3>False active: input with no work</h3>
+      <ul>
+        <li>Mouse jigglers and auto-clicker scripts. In 2024, Wells Fargo disclosed in regulatory filings that it had fired more than a dozen employees “after review of allegations involving simulation of keyboard activity creating impression of active work,” as <a href="https://www.bankingdive.com/news/wells-fires-employees-faking-productivity-finra/719033/" target="_blank" rel="noopener">Banking Dive reported</a>.</li>
+        <li>Scrolling through personal content on the work machine, which registers as input.</li>
+      </ul>
+      <p>Because the signal is so easy to fake and so easy to misread, idle ratios tell you little about output. For an overview of better measures, see <a href="/employee-monitoring/how-to-measure-employee-productivity/">how to measure employee productivity</a>.</p>
+      <aside class="cta-inline" aria-label="See the Workzenly time clock">
+        <div>
+          <p class="cta-inline__title">Let pay follow the punch</p>
+          <p>Workzenly records clock-in, breaks and clock-out on a phone or shared tablet. Rest breaks stay paid, meal breaks come off the day, and employees see the same hours you approve.</p>
+        </div>
+        <a class="cta-inline__btn" href="/features/time-clock/">See the time clock</a>
+      </aside>
+
+      <h2 id="pay-rules">Idle time and the pay rules for hourly staff</h2>
+      <p>For exempt salaried employees, idle data is a management choice with no direct wage effect. For non-exempt hourly employees, the Fair Labor Standards Act sets firm limits on what idle data can do.</p>
+      <ul>
+        <li><strong>Short rest breaks are paid.</strong> The Department of Labor’s <a href="https://www.dol.gov/agencies/whd/fact-sheets/22-flsa-hours-worked" target="_blank" rel="noopener">Fact Sheet #22 on hours worked</a> says rest periods of short duration, usually 20 minutes or less, “must be counted as hours worked.” Only bona fide meal periods, typically 30 minutes or more, can be unpaid.</li>
+        <li><strong>Waiting on the job is paid.</strong> The same fact sheet explains that an employee who is “engaged to wait” is working. Waiting for a system, a part or an instruction is not idle time in the wage sense.</li>
+        <li><strong>Work you know about must be paid.</strong> Work “suffered or permitted” is work time, even if nobody asked for it. Under the DOL’s Field Assistance Bulletin 2020-5 on telework, employers must pay for work they know or should know about through reasonable diligence, and a reporting system does not help if employees are discouraged from using it.</li>
+        <li><strong>State break rules stack on top.</strong> Several states, including California, require paid rest breaks. Our guide to <a href="/blog/lunch-break-laws-by-state/">lunch and break laws by state</a> lists them.</li>
+      </ul>
+      <p>The safe rule: hours come from a clock-in and clock-out record the employee can see and correct. Idle data can prompt a conversation; it should never edit a timesheet. Our comparison of <a href="/employee-monitoring/productivity-monitoring-vs-time-tracking/">productivity monitoring vs time tracking</a> covers how to keep activity data out of payroll.</p>
+
+      <h2 id="fair-use">Using idle time tracking fairly</h2>
+      <p>If you do switch idle tracking on, these steps keep it useful and lawful:</p>
+      <ol>
+        <li><strong>Say why.</strong> Write down the decision the data will support, such as spotting understaffed hours or broken workflows, not catching individuals.</li>
+        <li><strong>Choose a realistic threshold.</strong> Ten minutes or more avoids flagging normal reading and calls. Tell employees the number.</li>
+        <li><strong>Exclude calls and meetings.</strong> Mark calling and video apps as active, or turn idle tracking off for phone-heavy roles.</li>
+        <li><strong>Look at patterns, not minutes.</strong> A team-wide idle spike at 2 p.m. may reveal a system outage. One person’s idle stretch on one day reveals almost nothing.</li>
+        <li><strong>Never auto-deduct.</strong> Keep idle reports out of payroll entirely for non-exempt staff.</li>
+        <li><strong>Put it in the policy.</strong> New York, Connecticut and Delaware require written notice of electronic monitoring. Name idle tracking specifically, along with any <a href="/employee-monitoring/user-activity-monitoring/">user activity monitoring</a> or <a href="/employee-monitoring/monitoring-internet-activity/">internet activity monitoring</a> you run.</li>
+      </ol>
+
+      <h2 id="alternatives">Better signals than idle minutes</h2>
+      <p>Most managers turn on idle tracking because they want to know two things: are people working their hours, and is the work getting done? There are more direct ways to answer both.</p>
+      <ul>
+        <li><strong>For hours:</strong> a time clock employees use themselves, with breaks recorded and location checked at clock-in for off-site work. Late starts, missed punches and early departures show up without watching a screen. This is also the honest fix for <a href="/blog/time-theft/">time theft</a>.</li>
+        <li><strong>For output:</strong> measures that match the job, such as tickets resolved and customer satisfaction for support, orders picked for a warehouse, visits completed for home care.</li>
+        <li><strong>For workload:</strong> schedules compared with actual hours, so you can see where people are stretched or underused.</li>
+      </ul>
+      <p>That is the approach Workzenly takes. It tracks clock-ins, breaks, overtime and attendance on a phone or shared tablet, with GPS and geofencing at the punch. It does not measure idle time, take screenshots, log keystrokes, track websites or apps, or run hidden.</p>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq-list">
+        <details><summary>How does idle time tracking detect that someone is idle?</summary><p>The monitoring agent watches for keyboard and mouse input on the computer. When no input arrives for a set threshold, often a few minutes and usually adjustable by the administrator, the tool marks the period idle until input resumes. Some tools also pop up a prompt asking the employee to classify the gap, such as a meeting, a call or a break.</p></details>
+        <details><summary>Can an employer dock pay for idle time?</summary><p>Not for non-exempt employees when the idle minutes were work. The FLSA requires pay for all hours worked, including short rest breaks of about 20 minutes or less and time spent waiting on the job. A quiet keyboard during a customer call is still paid time. Pay should follow the clock-in and clock-out record, with corrections handled openly.</p></details>
+        <details><summary>What is a good idle time threshold?</summary><p>There is no legal standard. Short thresholds of one or two minutes flag normal reading and phone time as idle and create noise; longer thresholds of 10 to 15 minutes catch real absences with fewer false alarms. Whatever you choose, treat idle data as a prompt for a conversation, not as proof, and tell employees what the threshold is.</p></details>
+        <details><summary>Do mouse jigglers fool idle time tracking?</summary><p>Simple idle counters can be fooled by mouse jigglers, which move the cursor automatically. Some tools try to detect them, and employers have disciplined staff for using them; in 2024 Wells Fargo reported firing employees over simulated keyboard activity. The bigger lesson is that input-based measures are easy to game, so output measures are more reliable.</p></details>
+        <details><summary>Is idle time tracking the same as tracking downtime on a job site?</summary><p>No. Computer idle tracking measures input on a device. Downtime on a shop floor or job site means paid employees waiting for materials, a machine repair or the next task. Under the FLSA, employees who are engaged to wait are working and must be paid, so downtime is a scheduling cost to reduce, not hours to remove.</p></details>
+      </div>
+
+      <aside class="cta-inline cta-inline--quiet" aria-label="Book a demo">
+        <div>
+          <p class="cta-inline__title">Hours employees can check themselves</p>
+          <p>Book a 20-minute demo and see clock-ins, break tracking, overtime alerts and timesheets that build from real punches.</p>
+        </div>
+        <a class="cta-inline__btn" href="/#start">Book a demo</a>
+      </aside>
+
+      <div class="byline">
+        <span class="byline__mark" aria-hidden="true">W</span>
+        <p>Written by the Workzenly team, who build time clock, scheduling, PTO and payroll software for US businesses. This guide is general information, not legal advice. Federal, state and local monitoring and privacy rules change; confirm current requirements with your state labor department, your state attorney general or an employment attorney.</p>
+      </div>
+    </article>
+  </div>
+
+  <section class="related" aria-labelledby="related-title">
+    <h2 id="related-title">Keep reading</h2>
+    <div class="related__list">
+      <a class="related__item" href="/employee-monitoring/employee-monitoring-features/"><b>Employee monitoring features</b><span>Monitoring features</span></a>
+      <a class="related__item" href="/employee-monitoring/productivity-monitoring-vs-time-tracking/"><b>Productivity monitoring vs time tracking</b><span>Monitoring types</span></a>
+      <a class="related__item" href="/blog/time-theft/"><b>Time theft: what it is and how to prevent it</b><span>Time tracking</span></a>
+    </div>
+  </section>
+
+  <section class="close-cta" aria-labelledby="close-title">
+    <h2 id="close-title">Track time, not keystrokes</h2>
+    <div class="close-cta__side">
+      <p>Workzenly records clock-ins on a phone or shared tablet, checks location at the punch, builds timesheets and sends approved hours to payroll. Employees see the same record you do.</p>
+      <a class="button" href="/#start">Book a demo</a>
+    </div>
+  </section>
+</main>
+
+<footer class="simple-foot">
+  <div class="simple-foot__brand"><a class="logo" href="/" aria-label="Workzenly home"><img src="/assets/workzenly-logo-sm.png" alt="Workzenly" class="logo__img" width="168" height="52" loading="lazy"></a><p>© <span id="year">2026</span> Workzenly</p></div>
+  <nav aria-label="Footer">
+    <a href="/features/time-clock/">Time clock</a>
+    <a href="/features/scheduling/">Scheduling</a>
+    <a href="/features/payroll/">Payroll</a>
+    <a href="/features/pto/">PTO</a>
+    <a href="/solutions/">Solutions</a>
+    <a href="/tools/">Best tools</a>
+    <a href="/templates/">Free templates</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/blog/">Guides</a>
+  </nav>
+  <p><a href="mailto:info@workzenly.com">info@workzenly.com</a> · <a href="https://www.linkedin.com/company/workzenly" target="_blank" rel="noopener">LinkedIn</a></p>
+</footer>
+
+<script src="/blog.js" defer></script>
+</body>
+</html>

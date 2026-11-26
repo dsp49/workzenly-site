@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Keystroke Logging at Work: What It Captures and the Law</title>
+  <meta name="description" content="Keystroke logging explained for US employers: what a keylogger records, how courts treat it under the Wiretap Act, state notice laws and safer options.">
+  <meta name="theme-color" content="#0b0b0b">
+  <link rel="canonical" href="https://workzenly.com/employee-monitoring/keystroke-logging/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Workzenly">
+  <meta property="og:url" content="https://workzenly.com/employee-monitoring/keystroke-logging/">
+  <meta property="og:title" content="Keystroke Logging at Work: What It Captures and the Law">
+  <meta property="og:description" content="Keystroke logging explained for US employers: what a keylogger records, how courts treat it under the Wiretap Act, state notice laws and safer options.">
+  <meta property="og:image" content="https://workzenly.com/og-image.png">
+  <meta property="article:published_time" content="2026-11-26">
+  <meta property="article:section" content="Employee monitoring">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/blog.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Keystroke logging at work: what it records and what the law says",
+      "description": "Keystroke logging explained for US employers: what a keylogger records, how courts treat it under the Wiretap Act, state notice laws and safer options.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": { "@type": "Organization", "sameAs": ["https://www.linkedin.com/company/workzenly"], "name": "Workzenly", "url": "https://workzenly.com/" },
+      "publisher": { "@type": "Organization", "name": "Workzenly", "logo": { "@type": "ImageObject", "url": "https://workzenly.com/apple-touch-icon.png" } },
+      "mainEntityOfPage": "https://workzenly.com/employee-monitoring/keystroke-logging/",
+      "image": "https://workzenly.com/og-image.png",
+      "keywords": "keystroke logging, keylogger, keystroke monitoring, keystroke counting, Wiretap Act, Stored Communications Act, electronic monitoring notice"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://workzenly.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Employee monitoring", "item": "https://workzenly.com/employee-monitoring/" },
+        { "@type": "ListItem", "position": 3, "name": "Employee monitoring features", "item": "https://workzenly.com/employee-monitoring/employee-monitoring-features/" },
+        { "@type": "ListItem", "position": 4, "name": "Keystroke logging", "item": "https://workzenly.com/employee-monitoring/keystroke-logging/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Is keystroke logging legal for employers in the US?", "acceptedAnswer": { "@type": "Answer", "text": "On a company-owned device with a written policy, keystroke logging is generally allowed, and no federal law bans it outright. The risk sits in the details: New York, Connecticut and Delaware require advance notice, state wiretap laws can be stricter than federal law, and using a captured password to open an employee's personal account can violate the Stored Communications Act." } },
+        { "@type": "Question", "name": "What is the difference between keystroke logging and keystroke counting?", "acceptedAnswer": { "@type": "Answer", "text": "Keystroke counting records how many keys were pressed in a period, without the characters, and feeds activity or idle scores. Keystroke logging records the actual characters typed, often with the app, window and time. Content logging captures passwords, messages and personal details, so it carries far more legal and security risk than a simple count." } },
+        { "@type": "Question", "name": "Can an employer see my passwords with a keylogger?", "acceptedAnswer": { "@type": "Answer", "text": "A content keylogger records whatever is typed, so passwords entered on the monitored computer can end up in the log unless the tool masks password fields. Many business tools say they skip password fields, but check the policy. Logging into personal email or banking on a work computer is the main way personal credentials end up in an employer's records." } },
+        { "@type": "Question", "name": "Does keystroke logging work on personal phones or BYOD devices?", "acceptedAnswer": { "@type": "Answer", "text": "Business keystroke loggers are installed on computers the company manages. On a personal phone, an employer usually controls only a work profile or managed apps through mobile device management, not the keyboard of the whole device. Installing a keylogger on a personal device without clear consent is a serious legal risk and should be avoided." } },
+        { "@type": "Question", "name": "How can I tell if a keylogger is installed on my work computer?", "acceptedAnswer": { "@type": "Answer", "text": "Start with your employee handbook or monitoring notice, which should name the tools in states that require notice. You can also look for monitoring agents in the list of installed programs or running processes, and for a small device between the keyboard cable and the computer. When unsure, ask IT or HR directly what is recorded." } }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body data-keyword="keystroke logging" data-intent="informational" data-topic="Employee monitoring">
+
+<header class="nav">
+  <a class="logo" href="/" aria-label="Workzenly home"><img src="/assets/workzenly-logo-sm.png" alt="Workzenly" class="logo__img" width="168" height="52"></a>
+  <nav class="nav__links" aria-label="Main">
+    <a class="link" href="/features/">Features</a>
+    <a class="link" href="/features/scheduling/">Scheduling</a>
+    <a class="link" href="/features/payroll/">Payroll</a>
+    <a class="link" href="/solutions/">Solutions</a>
+    <a class="link" href="/pricing/">Pricing</a>
+    <a class="link" href="/blog/" aria-current="page">Resources</a>
+  </nav>
+  <a class="button button--small" href="/#start">Book a demo</a>
+</header>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="/">Home</a></li>
+    <li><a href="/employee-monitoring/">Employee monitoring</a></li>
+    <li><a href="/employee-monitoring/employee-monitoring-features/">Employee monitoring features</a></li>
+    <li aria-current="page">Keystroke logging</li>
+  </ol>
+</nav>
+
+<main>
+  <header class="post-head">
+    <div class="post-head__text">
+      <h1>Keystroke logging at work: what it records and what the law says</h1>
+      <p class="post-head__lead">How keyloggers work, what one hour of a log really contains, the US court cases that shape the rules, and why most small businesses do not need one.</p>
+      <p class="post-meta"><span>By <b>Workzenly team</b></span><span>Updated November 26, 2026</span><span>9 min read</span></p>
+    </div>
+    <aside class="post-head__aside">
+      <strong>Hours without the keyboard</strong>
+      <p>Workzenly records clock-in, breaks and clock-out on a phone or shared tablet. It never logs keystrokes.</p>
+      <a class="button button--small" href="/features/time-clock/">See the time clock</a>
+    </aside>
+  </header>
+
+  <div class="post">
+    <nav class="toc" aria-label="On this page">
+      <p class="toc__title">On this page</p>
+      <ol>
+        <li><a href="#what-it-is">What keystroke logging is</a></li>
+        <li><a href="#types">Logging, counting and hardware keyloggers</a></li>
+        <li><a href="#what-a-log-holds">What one hour of a log holds</a></li>
+        <li><a href="#law">What US law says</a></li>
+        <li><a href="#risks">The data risk you take on</a></li>
+        <li><a href="#if-you-use-it">If you decide to use it</a></li>
+        <li><a href="#alternatives">What most employers need instead</a></li>
+        <li><a href="#faq">Frequently asked questions</a></li>
+      </ol>
+    </nav>
+
+    <article class="prose">
+      <div class="summary">
+        <p class="summary__title">Quick answer</p>
+        <ul>
+          <li>Keystroke logging records what a person types on a computer: messages, search terms, documents and, unless masked, passwords. Keystroke counting only tallies key presses.</li>
+          <li>No federal law bans it on company devices, but New York, Connecticut and Delaware require advance notice, and reading a personal account with a captured password can break the Stored Communications Act.</li>
+          <li>A keystroke log is one of the most sensitive data sets a company can hold. For hours and attendance, a time clock gives you the answer with far less risk.</li>
+        </ul>
+      </div>
+
+      <p><strong>Keystroke logging</strong> is the recording of every key a person presses on a computer, usually by software installed on a company-managed device, sometimes by a small hardware device. The log shows what was typed, in which app or window, and when. Employers use it for security investigations, regulated-industry compliance and, more controversially, productivity scoring. It is the most invasive common feature in employee monitoring software, because typing includes everything from customer notes to a message to a doctor.</p>
+      <p>This article is part of our hub on <a href="/employee-monitoring/employee-monitoring-features/">employee monitoring features</a>, inside the wider <a href="/employee-monitoring/">employee monitoring guide</a>. It covers how keyloggers work, what a real log contains, the US law that applies and the safer options most businesses should choose first.</p>
+
+      <h2 id="what-it-is">What keystroke logging is and why employers use it</h2>
+      <p>A keylogger sits between the keyboard and the programs that receive input. Software keyloggers hook into the operating system and copy each keystroke as it passes, then send batches to a dashboard. The better business tools tag each entry with the user, application, window title and timestamp, so an administrator can search for a word or a customer number.</p>
+      <p>Employers who switch it on usually give one of four reasons:</p>
+      <ul>
+        <li><strong>Security investigations.</strong> Reconstructing what happened after a suspected data leak or fraud. Security teams often pair it with <a href="/employee-monitoring/suspicious-activity-monitoring/">suspicious activity monitoring</a> that flags keywords such as “confidential” or a client list file name.</li>
+        <li><strong>Regulated record-keeping.</strong> Some financial and healthcare roles must keep records of communications, though most firms meet those duties by archiving email and chat directly, not by logging keystrokes.</li>
+        <li><strong>Insider threat programs.</strong> Larger organizations sometimes log typing on privileged accounts, such as database administrators, rather than on everyone.</li>
+        <li><strong>Productivity scoring.</strong> Typing volume feeds “active time” and idle scores. This is the weakest reason, because typing is a poor stand-in for work.</li>
+      </ul>
+
+      <h2 id="types">Keystroke logging, keystroke counting and hardware keyloggers</h2>
+      <p>Vendors use “keystroke monitoring” for very different things. Ask which one a product does before you buy or install it.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Method</th><th>What it records</th><th>Typical use</th><th>Risk level</th></tr></thead>
+          <tbody>
+            <tr><td>Keystroke counting</td><td>Number of key presses per minute or hour, no characters</td><td>Activity and idle scores</td><td>Lower; still misreads calls and reading as inactivity</td></tr>
+            <tr><td>Content keystroke logging</td><td>Every character typed, with app, window and time</td><td>Investigations, keyword alerts</td><td>High; captures passwords, health and personal details</td></tr>
+            <tr><td>Keyword-triggered logging</td><td>Text around a flagged word or pattern, such as a card number</td><td>Data loss prevention</td><td>Medium to high, depending on the rules</td></tr>
+            <tr><td>Hardware keylogger</td><td>All keystrokes stored on a plug-in device between keyboard and computer</td><td>Mostly misuse and attacks</td><td>Very high; hard to govern and easy to abuse</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Counting is what most “productivity” dashboards actually use, and it is closely tied to <a href="/employee-monitoring/idle-time-tracking/">idle time tracking</a>. Content logging is a different category: it turns your monitoring tool into a store of everything employees write.</p>
+
+      <h2 id="what-a-log-holds">What one hour of a keystroke log holds</h2>
+      <p>Picture an office manager at a 25-person dental practice, typing on a company laptop from 9:00 to 10:00 a.m. A content keylogger would capture something like this:</p>
+      <ul>
+        <li>Patient names and appointment notes typed into the practice management system.</li>
+        <li>A reply to a vendor about an invoice, including the practice’s bank routing details.</li>
+        <li>A search for “FMLA leave for parent surgery” in the browser.</li>
+        <li>A short message to a spouse about a child’s pediatrician visit.</li>
+        <li>The login to the payroll portal, and, if she checks it on her break, her personal email password.</li>
+      </ul>
+      <p>None of that answers the question a practice owner usually cares about: did she work her scheduled hours, and was the front desk covered? What it does create is a file containing health information, financial account data, a hint about a family medical leave request and personal credentials. That file now has to be secured, access-controlled and eventually deleted. If a manager reads the FMLA search and treats her differently, the log becomes evidence in a leave interference claim.</p>
+      <p>Broader <a href="/employee-monitoring/user-activity-monitoring/">user activity monitoring</a> tools often bundle keystroke logging with app, website and screenshot capture, so the same problem multiplies across data types.</p>
+
+      <aside class="cta-inline" aria-label="See the Workzenly time clock">
+        <div>
+          <p class="cta-inline__title">Know who worked, without reading what they typed</p>
+          <p>Workzenly records clock-ins, breaks and overtime on a phone or shared tablet, with GPS and geofencing at the punch. Employees see the same timesheet you approve.</p>
+        </div>
+        <a class="cta-inline__btn" href="/features/time-clock/">See the time clock</a>
+      </aside>
+
+      <h2 id="law">What US law says about keystroke logging</h2>
+      <p>There is no federal statute written for keyloggers. Instead, courts apply older electronic privacy laws, mostly the Electronic Communications Privacy Act, and the results depend on how the logger works and what the employer did with the data. Our hub on <a href="/employee-monitoring/employee-monitoring-laws/">employee monitoring laws</a> covers the full framework; here is how it applies to typing.</p>
+      <h3>The federal Wiretap Act: usually not triggered</h3>
+      <p>The Wiretap Act prohibits intentionally intercepting an electronic communication. In <em>United States v. Ropp</em>, 347 F. Supp. 2d 831 (C.D. Cal. 2004), a federal court dismissed charges against a man who had attached a hardware keylogger to a coworker’s computer, holding that keystrokes traveling from keyboard to computer were not transmitted by a system affecting interstate commerce. In <em>Rene v. G.F. Fishers, Inc.</em>, 817 F. Supp. 2d 1090 (S.D. Ind. 2011), an employer’s software keylogger captured an employee’s personal email and bank passwords; the court dismissed the federal Wiretap Act claim, as summarized by the <a href="https://jolt.law.harvard.edu/digest/federal-and-state-wiretap-act-regulation-of-keyloggers-in-the-workplace" target="_blank" rel="noopener">Harvard Journal of Law &amp; Technology</a>. Not every court agrees: in <em>Potter v. Havlicek</em>, a federal district court in Ohio (S.D. Ohio) said <em>Ropp</em> read the interstate commerce element too narrowly, and that keystrokes on a networked computer may meet it. Treat “keyloggers are fine under federal law” as an unsettled position, not a safe harbor.</p>
+      <h3>The Stored Communications Act: where employers get caught</h3>
+      <p>The same <em>Rene</em> case shows the real exposure. Capturing the password was one thing; the court allowed the Stored Communications Act claim to go forward because the employer allegedly used the captured password to read the employee’s personal email. Logging into a personal account with credentials pulled from a keystroke log is the clearest way to turn monitoring into a federal claim.</p>
+      <h3>State wiretap laws can be stricter</h3>
+      <p>In <em>Rene</em>, the Indiana Wiretap Act claim also survived, because the court found the Indiana definitions were not identical to the federal ones. Courts in other states have gone both ways. If you operate in more than one state, assume the strictest one sets your rules and check our guide to <a href="/employee-monitoring/employee-monitoring-laws-by-state/">employee monitoring laws by state</a>.</p>
+      <h3>Notice laws: New York, Connecticut and Delaware</h3>
+      <ul>
+        <li><strong>New York</strong> Civil Rights Law § 52-c, in effect since May 7, 2022, requires employers that monitor phone, email or internet access or usage to give written notice at hiring, get an acknowledgment and post a notice. The Attorney General enforces it, with civil penalties of up to $500 for a first violation, $1,000 for a second and $3,000 for each one after that (<a href="https://www.nysenate.gov/legislation/laws/CVR/52-C*2" target="_blank" rel="noopener">New York State Senate</a>).</li>
+        <li><strong>Connecticut</strong> requires prior written notice of electronic monitoring, with a narrow exception for investigations based on reasonable grounds.</li>
+        <li><strong>Delaware</strong> requires notice before monitoring email, phone or internet use, either a one-time written or electronic notice the employee acknowledges, or an electronic notice at least once on each day the employee uses the employer’s email or internet service (<a href="https://delcode.delaware.gov/title19/c007/sc01/index.html" target="_blank" rel="noopener">19 Del. C. § 705</a>).</li>
+      </ul>
+      <p>Our <a href="/employee-monitoring/electronic-monitoring-notice/">electronic monitoring notice</a> guide includes language that names keystroke logging specifically.</p>
+      <h3>California and employee data</h3>
+      <p>Since January 1, 2023, the California Consumer Privacy Act covers employee personal information. Its definition of sensitive personal information includes account log-ins combined with a password, which is exactly what a content keylogger can collect. California employers need a notice at collection and a retention period for keystroke data.</p>
+      <h3>Labor law</h3>
+      <p>Logging that captures union organizing messages can raise issues under the National Labor Relations Act. The NLRB General Counsel’s 2022 memo on electronic monitoring (GC 23-02) was rescinded in February 2025 (<a href="https://www.nlrb.gov/news-outreach/news-story/gc-25-05-rescission-of-certain-general-counsel-memoranda" target="_blank" rel="noopener">NLRB, GC 25-05</a>), but the underlying rule against surveillance of protected concerted activity still applies.</p>
+
+      <h2 id="risks">The data risk you take on</h2>
+      <p>Legal claims are only half the cost. A keystroke log is a high-value target: it can hold passwords for payroll, banking and vendor portals in one searchable place. Questions to answer before switching it on:</p>
+      <ol>
+        <li><strong>Who can read the logs?</strong> If a supervisor can search a direct report’s typing, you have created a harassment and retaliation risk.</li>
+        <li><strong>Are password fields masked?</strong> Ask the vendor in writing and test it.</li>
+        <li><strong>Where is the data stored, and for how long?</strong> Every month of retained logs is more data to protect and disclose in litigation.</li>
+        <li><strong>What happens in a breach?</strong> State breach notification laws can apply when log-ins and account numbers are exposed.</li>
+      </ol>
+      <p>There is also a trust cost. Employees who know every word is recorded tend to move conversations to personal phones, which hides exactly what a security program wants to see.</p>
+
+      <h2 id="if-you-use-it">If you decide to use keystroke logging</h2>
+      <p>Some employers have a genuine need, usually tied to security. If you are one of them, narrow it as far as you can:</p>
+      <ul>
+        <li><strong>Limit the scope.</strong> Log privileged accounts or specific high-risk systems, not every employee on every app.</li>
+        <li><strong>Prefer counts or keyword triggers</strong> over full content capture where they meet the goal.</li>
+        <li><strong>Company devices only.</strong> Never install a keylogger on a personal phone or laptop.</li>
+        <li><strong>Write it down.</strong> Name keystroke logging in your monitoring policy, explain the purpose and get a signed acknowledgment.</li>
+        <li><strong>Never use captured credentials</strong> to access an employee’s personal accounts.</li>
+        <li><strong>Set a short retention period</strong> and restrict access to a small security team with an audit trail.</li>
+        <li><strong>Keep it out of pay decisions.</strong> Typing volume should never edit an hourly employee’s timesheet.</li>
+      </ul>
+      <p>For web activity, which raises a different set of questions, see our article on <a href="/employee-monitoring/monitoring-internet-activity/">monitoring internet activity</a>. For security-led programs, the hub on <a href="/employee-monitoring/insider-threat-detection/">insider threat detection</a> explains how keystroke data fits with access controls and data loss prevention.</p>
+
+      <h2 id="alternatives">What most employers need instead</h2>
+      <p>Most US small businesses look at keystroke logging because they want to know whether people are working their hours. That question has a simpler answer:</p>
+      <ul>
+        <li><strong>Hours:</strong> a time clock employees use themselves on a phone or a shared tablet, with breaks recorded and overtime flagged before it happens.</li>
+        <li><strong>Location for off-site work:</strong> GPS and geofencing at clock-in, not continuous tracking.</li>
+        <li><strong>Attendance patterns:</strong> late arrivals, missed punches and no-shows in a weekly report, which also addresses <a href="/blog/time-theft/">time theft</a> openly.</li>
+        <li><strong>Output:</strong> measures that fit the job, such as tickets closed, orders shipped or visits completed.</li>
+      </ul>
+      <p>That is the approach Workzenly takes. It tracks clock-ins, breaks, overtime and attendance, with location checked at the punch, and builds timesheets that flow into payroll. It does not log keystrokes, take screenshots, track websites or apps, read email or run hidden.</p>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq-list">
+        <details><summary>Is keystroke logging legal for employers in the US?</summary><p>On a company-owned device with a written policy, keystroke logging is generally allowed, and no federal law bans it outright. The risk sits in the details: New York, Connecticut and Delaware require advance notice, state wiretap laws can be stricter than federal law, and using a captured password to open an employee's personal account can violate the Stored Communications Act.</p></details>
+        <details><summary>What is the difference between keystroke logging and keystroke counting?</summary><p>Keystroke counting records how many keys were pressed in a period, without the characters, and feeds activity or idle scores. Keystroke logging records the actual characters typed, often with the app, window and time. Content logging captures passwords, messages and personal details, so it carries far more legal and security risk than a simple count.</p></details>
+        <details><summary>Can an employer see my passwords with a keylogger?</summary><p>A content keylogger records whatever is typed, so passwords entered on the monitored computer can end up in the log unless the tool masks password fields. Many business tools say they skip password fields, but check the policy. Logging into personal email or banking on a work computer is the main way personal credentials end up in an employer's records.</p></details>
+        <details><summary>Does keystroke logging work on personal phones or BYOD devices?</summary><p>Business keystroke loggers are installed on computers the company manages. On a personal phone, an employer usually controls only a work profile or managed apps through mobile device management, not the keyboard of the whole device. Installing a keylogger on a personal device without clear consent is a serious legal risk and should be avoided.</p></details>
+        <details><summary>How can I tell if a keylogger is installed on my work computer?</summary><p>Start with your employee handbook or monitoring notice, which should name the tools in states that require notice. You can also look for monitoring agents in the list of installed programs or running processes, and for a small device between the keyboard cable and the computer. When unsure, ask IT or HR directly what is recorded.</p></details>
+      </div>
+
+      <aside class="cta-inline cta-inline--quiet" aria-label="Book a demo">
+        <div>
+          <p class="cta-inline__title">Track time, not typing</p>
+          <p>Book a 20-minute demo and see clock-ins, break tracking, overtime alerts and timesheets built from real punches that employees can check.</p>
+        </div>
+        <a class="cta-inline__btn" href="/#start">Book a demo</a>
+      </aside>
+
+      <div class="byline">
+        <span class="byline__mark" aria-hidden="true">W</span>
+        <p>Written by the Workzenly team, who build time clock, scheduling, PTO and payroll software for US businesses. This guide is general information, not legal advice. Federal, state and local monitoring and privacy rules change; confirm current requirements with your state labor department, your state attorney general or an employment attorney.</p>
+      </div>
+    </article>
+  </div>
+
+  <section class="related" aria-labelledby="related-title">
+    <h2 id="related-title">Keep reading</h2>
+    <div class="related__list">
+      <a class="related__item" href="/employee-monitoring/employee-monitoring-features/"><b>Employee monitoring features</b><span>Monitoring features</span></a>
+      <a class="related__item" href="/employee-monitoring/how-to-tell-if-your-work-computer-is-being-monitored/"><b>How to tell if your work computer is being monitored</b><span>Stealth vs transparent</span></a>
+      <a class="related__item" href="/employee-monitoring/electronic-monitoring-notice/"><b>Electronic monitoring notice</b><span>Compliance</span></a>
+    </div>
+  </section>
+
+  <section class="close-cta" aria-labelledby="close-title">
+    <h2 id="close-title">Track time, not keystrokes</h2>
+    <div class="close-cta__side">
+      <p>Workzenly records clock-ins on a phone or shared tablet, checks location at the punch, builds timesheets and sends approved hours to payroll. Employees see the same record you do.</p>
+      <a class="button" href="/#start">Book a demo</a>
+    </div>
+  </section>
+</main>
+
+<footer class="simple-foot">
+  <div class="simple-foot__brand"><a class="logo" href="/" aria-label="Workzenly home"><img src="/assets/workzenly-logo-sm.png" alt="Workzenly" class="logo__img" width="168" height="52" loading="lazy"></a><p>© <span id="year">2026</span> Workzenly</p></div>
+  <nav aria-label="Footer">
+    <a href="/features/time-clock/">Time clock</a>
+    <a href="/features/scheduling/">Scheduling</a>
+    <a href="/features/payroll/">Payroll</a>
+    <a href="/features/pto/">PTO</a>
+    <a href="/solutions/">Solutions</a>
+    <a href="/tools/">Best tools</a>
+    <a href="/templates/">Free templates</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/blog/">Guides</a>
+  </nav>
+  <p><a href="mailto:info@workzenly.com">info@workzenly.com</a> · <a href="https://www.linkedin.com/company/workzenly" target="_blank" rel="noopener">LinkedIn</a></p>
+</footer>
+
+<script src="/blog.js" defer></script>
+</body>
+</html>
