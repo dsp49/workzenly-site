@@ -4084,7 +4084,8 @@
     "monitoring hybrid employees"
    ],
    "tool": false,
-   "feature": "gps-time-tracking"
+   "feature": "gps-time-tracking",
+   "published": true
   },
   {
    "section": "employee-monitoring",
@@ -4099,7 +4100,8 @@
    "country": "us",
    "secondary": [],
    "tool": false,
-   "feature": "gps-time-tracking"
+   "feature": "gps-time-tracking",
+   "published": true
   },
   {
    "section": "employee-monitoring",
@@ -4114,7 +4116,8 @@
    "country": "us",
    "secondary": [],
    "tool": false,
-   "feature": "gps-time-tracking"
+   "feature": "gps-time-tracking",
+   "published": true
   },
   {
    "section": "employee-monitoring",
@@ -4129,7 +4132,8 @@
    "country": "us",
    "secondary": [],
    "tool": false,
-   "feature": "gps-time-tracking"
+   "feature": "gps-time-tracking",
+   "published": true
   },
   {
    "section": "employee-monitoring",
@@ -4144,7 +4148,8 @@
    "country": "us",
    "secondary": [],
    "tool": false,
-   "feature": "gps-time-tracking"
+   "feature": "gps-time-tracking",
+   "published": true
   },
   {
    "section": "employee-monitoring",
@@ -4159,7 +4164,8 @@
    "country": "us",
    "secondary": [],
    "tool": false,
-   "feature": "gps-time-tracking"
+   "feature": "gps-time-tracking",
+   "published": true
   },
   {
    "section": "employee-monitoring",
@@ -4179,7 +4185,8 @@
     "employee privacy laws california"
    ],
    "tool": false,
-   "feature": "hr-documents"
+   "feature": "hr-documents",
+   "published": true
   },
   {
    "section": "employee-monitoring",
@@ -4194,7 +4201,8 @@
    "country": "us",
    "secondary": [],
    "tool": false,
-   "feature": "hr-documents"
+   "feature": "hr-documents",
+   "published": true
   },
   {
    "section": "employee-monitoring",
@@ -4209,7 +4217,8 @@
    "country": "us",
    "secondary": [],
    "tool": false,
-   "feature": "hr-documents"
+   "feature": "hr-documents",
+   "published": true
   },
   {
    "section": "employee-monitoring",
@@ -4224,7 +4233,8 @@
    "country": "us",
    "secondary": [],
    "tool": false,
-   "feature": "hr-documents"
+   "feature": "hr-documents",
+   "published": true
   },
   {
    "section": "employee-monitoring",
@@ -4239,7 +4249,8 @@
    "country": "us",
    "secondary": [],
    "tool": false,
-   "feature": "hr-documents"
+   "feature": "hr-documents",
+   "published": true
   },
   {
    "section": "employee-monitoring",
@@ -4254,7 +4265,8 @@
    "country": "us",
    "secondary": [],
    "tool": false,
-   "feature": "hr-documents"
+   "feature": "hr-documents",
+   "published": true
   },
   {
    "section": "employee-monitoring",
@@ -4274,7 +4286,8 @@
     "future of employee monitoring"
    ],
    "tool": false,
-   "feature": "time-and-attendance"
+   "feature": "time-and-attendance",
+   "published": true
   },
   {
    "section": "employee-monitoring",
@@ -4289,7 +4302,8 @@
    "country": "us",
    "secondary": [],
    "tool": false,
-   "feature": "time-and-attendance"
+   "feature": "time-and-attendance",
+   "published": true
   },
   {
    "section": "employee-monitoring",
@@ -4304,7 +4318,8 @@
    "country": "us",
    "secondary": [],
    "tool": false,
-   "feature": "time-and-attendance"
+   "feature": "time-and-attendance",
+   "published": true
   },
   {
    "section": "employee-monitoring",
@@ -4319,7 +4334,8 @@
    "country": "us",
    "secondary": [],
    "tool": false,
-   "feature": "time-and-attendance"
+   "feature": "time-and-attendance",
+   "published": true
   },
   {
    "section": "employee-monitoring",
@@ -4334,7 +4350,8 @@
    "country": "us",
    "secondary": [],
    "tool": false,
-   "feature": "time-and-attendance"
+   "feature": "time-and-attendance",
+   "published": true
   },
   {
    "section": "employee-monitoring",
@@ -4349,7 +4366,8 @@
    "country": "us",
    "secondary": [],
    "tool": false,
-   "feature": "time-and-attendance"
+   "feature": "time-and-attendance",
+   "published": true
   },
   {
    "section": "employee-monitoring",
@@ -4369,7 +4387,8 @@
     "hidden costs of employee monitoring"
    ],
    "tool": false,
-   "feature": "time-clock"
+   "feature": "time-clock",
+   "published": true
   },
   {
    "section": "employee-monitoring",
@@ -4384,7 +4403,8 @@
    "country": "us",
    "secondary": [],
    "tool": true,
-   "feature": "time-clock"
+   "feature": "time-clock",
+   "published": true
   },
   {
    "section": "employee-monitoring",
@@ -4399,7 +4419,8 @@
    "country": "us",
    "secondary": [],
    "tool": false,
-   "feature": "time-clock"
+   "feature": "time-clock",
+   "published": true
   },
   {
    "section": "employee-monitoring",
@@ -4414,7 +4435,8 @@
    "country": "us",
    "secondary": [],
    "tool": false,
-   "feature": "time-clock"
+   "feature": "time-clock",
+   "published": true
   },
   {
    "section": "employee-monitoring",
@@ -4429,7 +4451,8 @@
    "country": "us",
    "secondary": [],
    "tool": false,
-   "feature": "time-clock"
+   "feature": "time-clock",
+   "published": true
   },
   {
    "section": "employee-monitoring",
@@ -4444,7 +4467,8 @@
    "country": "us",
    "secondary": [],
    "tool": false,
-   "feature": "time-clock"
+   "feature": "time-clock",
+   "published": true
   },
   {
    "section": "employee-monitoring",
@@ -4464,7 +4488,8 @@
     "productivity monitoring vs time tracking"
    ],
    "tool": false,
-   "feature": "time-and-attendance"
+   "feature": "time-and-attendance",
+   "published": true
   },
   {
    "section": "employee-monitoring",
@@ -4479,7 +4504,8 @@
    "country": "us",
    "secondary": [],
    "tool": false,
-   "feature": "time-and-attendance"
+   "feature": "time-and-attendance",
+   "published": true
   },
   {
    "section": "employee-monitoring",
@@ -4494,7 +4520,8 @@
    "country": "us",
    "secondary": [],
    "tool": false,
-   "feature": "time-and-attendance"
+   "feature": "time-and-attendance",
+   "published": true
   },
   {
    "section": "employee-monitoring",
@@ -4509,7 +4536,8 @@
    "country": "us",
    "secondary": [],
    "tool": false,
-   "feature": "time-and-attendance"
+   "feature": "time-and-attendance",
+   "published": true
   },
   {
    "section": "employee-monitoring",
@@ -4524,7 +4552,8 @@
    "country": "us",
    "secondary": [],
    "tool": false,
-   "feature": "time-and-attendance"
+   "feature": "time-and-attendance",
+   "published": true
   },
   {
    "section": "employee-monitoring",
@@ -4539,7 +4568,8 @@
    "country": "us",
    "secondary": [],
    "tool": false,
-   "feature": "time-and-attendance"
+   "feature": "time-and-attendance",
+   "published": true
   },
   {
    "section": "employee-monitoring",

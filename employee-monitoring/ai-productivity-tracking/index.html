@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Productivity Tracking: How the Scores Work and Fail</title>
+  <meta name="description" content="AI productivity tracking turns clicks and app time into a score. See how the math works, why it misleads, and what to measure for hourly and office teams.">
+  <meta name="theme-color" content="#0b0b0b">
+  <link rel="canonical" href="https://workzenly.com/employee-monitoring/ai-productivity-tracking/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Workzenly">
+  <meta property="og:url" content="https://workzenly.com/employee-monitoring/ai-productivity-tracking/">
+  <meta property="og:title" content="AI Productivity Tracking: How the Scores Work and Fail">
+  <meta property="og:description" content="AI productivity tracking turns clicks and app time into a score. See how the math works, why it misleads, and what to measure for hourly and office teams.">
+  <meta property="og:image" content="https://workzenly.com/og-image.png">
+  <meta property="article:published_time" content="2026-11-26">
+  <meta property="article:section" content="Employee monitoring">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/blog.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "AI productivity tracking: how the scores work, and when they fail",
+        "description": "AI productivity tracking turns clicks and app time into a score. See how the math works, why it misleads, and what to measure for hourly and office teams.",
+        "datePublished": "2026-11-26",
+        "dateModified": "2026-11-26",
+        "author": {
+          "@type": "Organization",
+          "sameAs": [
+            "https://www.linkedin.com/company/workzenly"
+          ],
+          "name": "Workzenly",
+          "url": "https://workzenly.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Workzenly",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://workzenly.com/apple-touch-icon.png"
+          }
+        },
+        "mainEntityOfPage": "https://workzenly.com/employee-monitoring/ai-productivity-tracking/",
+        "image": "https://workzenly.com/og-image.png",
+        "keywords": "ai productivity tracking, productivity score, employee productivity tracking software, ai productivity monitoring"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://workzenly.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Employee monitoring",
+            "item": "https://workzenly.com/employee-monitoring/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "AI employee monitoring",
+            "item": "https://workzenly.com/employee-monitoring/ai-employee-monitoring/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "AI productivity tracking",
+            "item": "https://workzenly.com/employee-monitoring/ai-productivity-tracking/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is AI productivity tracking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "AI productivity tracking is software that records how employees use their computers, such as apps, websites, keyboard and mouse activity and idle time, then uses automated classification to label that time and produce a productivity score, ranking or alert for managers. It measures digital activity rather than the results of the work."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How accurate are AI productivity scores?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "They are accurate about activity and unreliable about productivity. Calls, reading, meetings, thinking and offline work often register as idle or neutral, and app labels are guesses. Employees can also inflate scores with mouse jigglers. Treat a score as a prompt for a conversation, never as a verdict."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can my employer see if I use a mouse jiggler?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Often, yes. Some monitoring tools look for repetitive, machine-like input patterns, and IT can spot unknown USB devices or software. In 2024, Wells Fargo fired more than a dozen employees after reviewing allegations of simulated keyboard activity, according to Bloomberg. Faking activity can be treated as misconduct."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is AI productivity tracking legal?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On employer-owned devices it is generally legal in the US, but New York, Connecticut and Delaware require notice. If scores feed decisions about pay, discipline or firing, California, Illinois and Colorado rules on automated decisions can apply, and the results must not discriminate against protected groups."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is better than a productivity score for hourly workers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Accurate hours plus a few job-specific outcomes. For hourly teams, a time clock showing actual start, break and end times, compared with the schedule, answers most questions. Add measures like sales per labor hour, orders picked accurately or jobs completed, depending on the role."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-keyword="ai productivity tracking" data-intent="informational" data-topic="Employee monitoring">
+
+<header class="nav">
+  <a class="logo" href="/" aria-label="Workzenly home"><img src="/assets/workzenly-logo-sm.png" alt="Workzenly" class="logo__img" width="168" height="52"></a>
+  <nav class="nav__links" aria-label="Main">
+    <a class="link" href="/features/">Features</a>
+    <a class="link" href="/features/scheduling/">Scheduling</a>
+    <a class="link" href="/features/payroll/">Payroll</a>
+    <a class="link" href="/solutions/">Solutions</a>
+    <a class="link" href="/pricing/">Pricing</a>
+    <a class="link" href="/blog/" aria-current="page">Resources</a>
+  </nav>
+  <a class="button button--small" href="/#start">Book a demo</a>
+</header>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="/">Home</a></li>
+    <li><a href="/employee-monitoring/">Employee monitoring</a></li>
+    <li><a href="/employee-monitoring/ai-employee-monitoring/">AI employee monitoring</a></li>
+    <li aria-current="page">AI productivity tracking</li>
+  </ol>
+</nav>
+
+<main>
+  <header class="post-head">
+    <div class="post-head__text">
+      <h1>AI productivity tracking: how the scores work, and when they fail</h1>
+      <p class="post-head__lead">A plain look inside the productivity score: what goes in, how the AI labels it, a worked example of a score getting it wrong, and better measures by role.</p>
+      <p class="post-meta"><span>By <b>Workzenly team</b></span><span>Updated November 26, 2026</span><span>7 min read</span></p>
+    </div>
+    <aside class="post-head__aside">
+      <strong>Measure hours you can trust</strong>
+      <p>Workzenly gives you real start, break and end times from a time clock employees use in the open, with overtime flagged before it happens.</p>
+      <a class="button button--small" href="/features/time-and-attendance/">See time and attendance</a>
+    </aside>
+  </header>
+
+  <div class="post">
+    <nav class="toc" aria-label="On this page">
+      <p class="toc__title">On this page</p>
+      <ol>
+        <li><a href="#how-it-works">How AI productivity tracking builds a score</a></li>
+        <li><a href="#example">A worked example: two employees, one misleading score</a></li>
+        <li><a href="#limits">Five reasons productivity scores mislead</a></li>
+        <li><a href="#better">What to measure instead, by type of job</a></li>
+        <li><a href="#responsible">If you use AI productivity tracking, use it carefully</a></li>
+        <li><a href="#shift-teams">The simpler answer for hourly and shift teams</a></li>
+        <li><a href="#faq">Questions</a></li>
+      </ol>
+    </nav>
+
+    <article class="prose">
+      <div class="summary">
+        <p class="summary__title">Quick answer</p>
+        <ul>
+          <li>AI productivity tracking scores employees from activity data, mainly app and website time, keyboard and mouse input and idle minutes. It measures activity, not results.</li>
+          <li>Scores break down for calls, reading, thinking, offline work and shift jobs, and people learn to game them: Wells Fargo fired over a dozen staff in 2024 for simulating keyboard activity.</li>
+          <li>Use output measures that fit the job, look at team trends rather than individual rankings, and keep a person in any decision that affects pay or discipline.</li>
+        </ul>
+      </div>
+
+      <p>AI productivity tracking is software that collects data about how employees use their computers and turns it into a productivity score, a ranking or an alert. Vendors describe it as objective. In practice, nearly every score is built from the same raw material: which apps and websites are open, how much the keyboard and mouse move, and how long someone goes without input. That makes it good at measuring activity and poor at measuring work. This article opens up the score, shows a worked example of how it goes wrong and lists better measures for different kinds of jobs.</p>
+
+      <h2 id="how-it-works">How AI productivity tracking builds a score</h2>
+      <p>Most tools follow the same four steps, whatever the branding.</p>
+      <ol>
+        <li><strong>Capture.</strong> An agent on the laptop logs the active window, website, keyboard and mouse events, and sometimes screenshots, every few seconds.</li>
+        <li><strong>Classify.</strong> Each app and site is labeled productive, unproductive or neutral. Older tools used fixed lists. Newer ones use machine learning to guess the label from the window title or screen content, and let admins adjust it by team.</li>
+        <li><strong>Detect idle time.</strong> If there is no input for a set period, often a few minutes, the time is marked idle and usually subtracted. Our guide to <a href="/employee-monitoring/idle-time-tracking/">idle time tracking</a> explains the thresholds.</li>
+        <li><strong>Score and compare.</strong> Productive time divided by tracked time gives a percentage. Some tools weight categories, add “focus time” for long stretches in one app, and compare each person with the team average.</li>
+      </ol>
+      <p>The AI part is mostly in step 2 and in the summaries layered on top: “Jordan’s productivity fell 12% this week,” or “Team B spends more time in chat than peers.” The model is predicting what the activity means. It never sees the work itself.</p>
+
+      <h2 id="example">A worked example: two employees, one misleading score</h2>
+      <p>Take two people on the same customer success team, both working an 8-hour day. The numbers are illustrative, but the pattern is typical of activity-based scoring.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Activity</th><th>Employee A</th><th>Employee B</th><th>How the tool labels it</th></tr></thead>
+          <tbody>
+            <tr><td>CRM and ticketing app</td><td>2.0 h</td><td>4.5 h</td><td>Productive</td></tr>
+            <tr><td>Phone calls with customers (headset, no typing)</td><td>3.5 h</td><td>0.5 h</td><td>Idle after 5 minutes without input</td></tr>
+            <tr><td>Reading product docs in a browser</td><td>1.0 h</td><td>0.5 h</td><td>Neutral</td></tr>
+            <tr><td>Team chat</td><td>1.0 h</td><td>2.0 h</td><td>Neutral</td></tr>
+            <tr><td>Lunch</td><td>0.5 h</td><td>0.5 h</td><td>Untracked</td></tr>
+            <tr><td><strong>Productivity score</strong></td><td><strong>27%</strong> (2.0 of 7.5 h)</td><td><strong>60%</strong> (4.5 of 7.5 h)</td><td>Productive ÷ tracked time</td></tr>
+            <tr><td><strong>Customer issues resolved</strong></td><td><strong>14</strong></td><td><strong>6</strong></td><td>Not measured</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Employee A solved more than twice as many problems and spent the day talking to customers. The tool scores A at less than half of B. A manager who acts on the dashboard would coach the wrong person. Tuning the labels helps a little, for example counting the phone system as productive, but the deeper problem stays: the score measures inputs, so it rewards whoever generates the most visible input.</p>
+
+      <h2 id="limits">Five reasons productivity scores mislead</h2>
+      <ul>
+        <li><strong>Activity is not output.</strong> Typing fast is not the same as solving a problem. Thinking, reading, meetings, calls and whiteboard sessions look idle.</li>
+        <li><strong>Labels are guesses.</strong> A spreadsheet can be a budget or a fantasy football league. A video site can be training or a distraction. AI classification makes these guesses at scale.</li>
+        <li><strong>People game the metric.</strong> Once a number is used to judge people, they work to the number. In June 2024, <a href="https://www.bloomberg.com/news/articles/2024-06-13/wells-fires-over-a-dozen-for-simulation-of-keyboard-activity" target="_blank" rel="noopener">Bloomberg reported</a> that Wells Fargo fired more than a dozen employees after reviewing allegations of “simulation of keyboard activity creating impression of active work.” Mouse jigglers and auto-typers exist because activity scores exist.</li>
+        <li><strong>Most work is not on a laptop.</strong> Cooks, cashiers, nurses, drivers and technicians do their jobs away from a keyboard. For them, desktop activity tracking measures nothing useful.</li>
+        <li><strong>Scores cost trust.</strong> In the <a href="https://www.apa.org/pubs/reports/work-in-america/2023-work-america-ai-monitoring" target="_blank" rel="noopener">American Psychological Association’s 2023 Work in America survey</a>, 51% of monitored workers said they felt micromanaged, compared with 33% of workers who were not monitored.</li>
+      </ul>
+
+      <aside class="cta-inline" aria-label="See Workzenly time and attendance">
+        <div>
+          <p class="cta-inline__title">For shift teams, hours are the honest metric</p>
+          <p>Workzenly records clock-ins on a phone or kiosk, checks location at the punch with geofencing, and compares hours worked with the schedule. No activity scores.</p>
+        </div>
+        <a class="cta-inline__btn" href="/features/time-and-attendance/">See time and attendance</a>
+      </aside>
+
+      <h2 id="better">What to measure instead, by type of job</h2>
+      <p>The best productivity measure is one the employee would recognize as their actual job. Pair a small number of output measures with accurate hours.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Role</th><th>Output measures</th><th>Time and attendance data that helps</th></tr></thead>
+          <tbody>
+            <tr><td>Restaurant and retail</td><td>Sales per labor hour, ticket times, customer complaints</td><td>Hours worked vs. scheduled, late arrivals, overtime</td></tr>
+            <tr><td>Warehouse</td><td>Orders picked accurately, damage rate</td><td>Shift hours, breaks taken, overtime by week</td></tr>
+            <tr><td>Field service and construction</td><td>Jobs completed, callbacks, safety incidents</td><td>Clock-in at the job site, travel vs. on-site time</td></tr>
+            <tr><td>Healthcare</td><td>Patient outcomes, charting completed on time</td><td>Shift coverage, consecutive hours, missed breaks</td></tr>
+            <tr><td>Customer support</td><td>Issues resolved, first-contact resolution, satisfaction</td><td>Scheduled vs. actual hours, coverage by hour</td></tr>
+            <tr><td>Office and knowledge work</td><td>Projects delivered, deadlines met, quality reviews</td><td>Hours for non-exempt staff, overtime trends</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>For more on choosing metrics, see <a href="/employee-monitoring/how-to-measure-employee-productivity/">how to measure employee productivity</a>. If you are weighing desktop tracking against a time clock, our comparison of <a href="/employee-monitoring/productivity-monitoring-vs-time-tracking/">productivity monitoring vs time tracking</a> sets out the trade-offs, and <a href="/employee-monitoring/employee-productivity-analytics/">employee productivity analytics</a> covers team-level reporting.</p>
+
+      <h2 id="responsible">If you use AI productivity tracking, use it carefully</h2>
+      <p>Some teams have a real need, such as billing clients by the hour or proving coverage in a call center. If you go ahead:</p>
+      <ol>
+        <li><strong>Tell people exactly what is tracked.</strong> New York, Connecticut and Delaware require notice of electronic monitoring, and it is the right default everywhere.</li>
+        <li><strong>Turn off what you do not need.</strong> Screenshots and keystroke logs are rarely necessary to answer a productivity question.</li>
+        <li><strong>Look at teams and trends, not daily rankings.</strong> A sudden drop across a team often points to a broken process or tool, not to people.</li>
+        <li><strong>Let employees see and correct their own data.</strong> Relabeling a misclassified app is a two-minute fix that saves a bad conversation.</li>
+        <li><strong>Never let the score decide alone.</strong> In California, Civil Rights Council rules on automated-decision systems took effect October 1, 2025. Illinois’ amended Human Rights Act covers AI in employment decisions from January 1, 2026, and Colorado’s 2026 law on automated decision-making technology adds notice and human review rights. A manager should review every decision about pay, discipline or termination.</li>
+        <li><strong>Count the hours.</strong> If the tool shows a non-exempt employee working at 9 p.m., that time is likely hours worked and must be paid, including overtime.</li>
+      </ol>
+      <p>One more change is coming fast: employees using AI themselves. <a href="https://www.pewresearch.org/short-reads/2025/10/06/about-1-in-5-us-workers-now-use-ai-in-their-job-up-since-last-year/" target="_blank" rel="noopener">Pew Research Center found in September 2025</a> that 21% of US workers did at least some of their job with AI, up from 16% a year earlier. A score that counts keystrokes will rate an employee who drafts with an AI assistant as less active, even if they produce more. That is one more reason to measure results. Your <a href="/employee-monitoring/ai-acceptable-use-policy/">AI acceptable use policy</a> should say which tools are approved.</p>
+
+      <h2 id="shift-teams">The simpler answer for hourly and shift teams</h2>
+      <p>For most hourly workforces, the question is not “how active was this person’s mouse” but “did they work the shift they were scheduled for, at the right place, and are their hours right on the paycheck.” A time and attendance system answers that directly.</p>
+      <p>Workzenly records clock-ins on the employee’s phone or a shared kiosk, uses GPS and geofencing to confirm the punch came from the site, and builds timesheets with breaks and overtime worked out. Managers see late arrivals, missed punches and people near 40 hours during the week. It does not track apps or websites, take screenshots or log keystrokes. Read more on <a href="/employee-monitoring/bossware/">what bossware is</a> to see the difference, and see how this cluster fits together in our <a href="/employee-monitoring/ai-employee-monitoring/">AI employee monitoring</a> hub and the main <a href="/employee-monitoring/">employee monitoring guide</a>.</p>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq-list">
+        <details><summary>What is AI productivity tracking?</summary><p>AI productivity tracking is software that records how employees use their computers, such as apps, websites, keyboard and mouse activity and idle time, then uses automated classification to label that time and produce a productivity score, ranking or alert for managers. It measures digital activity rather than the results of the work.</p></details>
+        <details><summary>How accurate are AI productivity scores?</summary><p>They are accurate about activity and unreliable about productivity. Calls, reading, meetings, thinking and offline work often register as idle or neutral, and app labels are guesses. Employees can also inflate scores with mouse jigglers. Treat a score as a prompt for a conversation, never as a verdict.</p></details>
+        <details><summary>Can my employer see if I use a mouse jiggler?</summary><p>Often, yes. Some monitoring tools look for repetitive, machine-like input patterns, and IT can spot unknown USB devices or software. In 2024, Wells Fargo fired more than a dozen employees after reviewing allegations of simulated keyboard activity, according to Bloomberg. Faking activity can be treated as misconduct.</p></details>
+        <details><summary>Is AI productivity tracking legal?</summary><p>On employer-owned devices it is generally legal in the US, but New York, Connecticut and Delaware require notice. If scores feed decisions about pay, discipline or firing, California, Illinois and Colorado rules on automated decisions can apply, and the results must not discriminate against protected groups.</p></details>
+        <details><summary>What is better than a productivity score for hourly workers?</summary><p>Accurate hours plus a few job-specific outcomes. For hourly teams, a time clock showing actual start, break and end times, compared with the schedule, answers most questions. Add measures like sales per labor hour, orders picked accurately or jobs completed, depending on the role.</p></details>
+      </div>
+
+      <aside class="cta-inline cta-inline--quiet" aria-label="Book a demo">
+        <div>
+          <p class="cta-inline__title">Replace guesswork with real hours</p>
+          <p>Book a demo to see timesheets built from actual punches, with breaks, overtime and attendance worked out for you.</p>
+        </div>
+        <a class="cta-inline__btn" href="/#start">Book a demo</a>
+      </aside>
+
+      <div class="byline">
+        <span class="byline__mark" aria-hidden="true">W</span>
+        <p>Written by the Workzenly team, who build time clock, scheduling, PTO and payroll software for US businesses. This guide is general information, not legal advice. Federal, state and local rules on monitoring and AI change often; confirm current requirements with your state labor department or an employment attorney.</p>
+      </div>
+    </article>
+  </div>
+
+  <section class="related" aria-labelledby="related-title">
+    <h2 id="related-title">Keep reading</h2>
+    <div class="related__list">
+      <a class="related__item" href="/employee-monitoring/ai-employee-monitoring/"><b>AI employee monitoring: how it works and the rules</b><span>Future of monitoring and AI</span></a>
+      <a class="related__item" href="/employee-monitoring/bossware/"><b>What is bossware?</b><span>Future of monitoring and AI</span></a>
+      <a class="related__item" href="/employee-monitoring/how-to-measure-employee-productivity/"><b>How to measure employee productivity</b><span>Metrics and reports</span></a>
+    </div>
+  </section>
+
+  <section class="close-cta" aria-labelledby="close-title">
+    <h2 id="close-title">Track time, not keystrokes</h2>
+    <div class="close-cta__side">
+      <p>Workzenly records clock-ins, breaks, overtime and attendance in the open, and gives every employee one app to see their own hours, schedule, PTO and pay.</p>
+      <a class="button" href="/#start">Book a demo</a>
+    </div>
+  </section>
+</main>
+
+<footer class="simple-foot">
+  <div class="simple-foot__brand"><a class="logo" href="/" aria-label="Workzenly home"><img src="/assets/workzenly-logo-sm.png" alt="Workzenly" class="logo__img" width="168" height="52" loading="lazy"></a><p>© <span id="year">2026</span> Workzenly</p></div>
+  <nav aria-label="Footer">
+    <a href="/features/time-clock/">Time clock</a>
+    <a href="/features/scheduling/">Scheduling</a>
+    <a href="/features/payroll/">Payroll</a>
+    <a href="/features/pto/">PTO</a>
+    <a href="/solutions/">Solutions</a>
+    <a href="/tools/">Best tools</a>
+    <a href="/templates/">Free templates</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/blog/">Guides</a>
+  </nav>
+  <p><a href="mailto:info@workzenly.com">info@workzenly.com</a> · <a href="https://www.linkedin.com/company/workzenly" target="_blank" rel="noopener">LinkedIn</a></p>
+</footer>
+
+<script src="/blog.js" defer></script>
+</body>
+</html>
