@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Workforce Planning Analytics: Forecast Staffing Needs</title>
+  <meta name="description" content="Workforce planning analytics with a worked example: forecast labor hours, estimate turnover, size the gap, compare overtime with hiring, and plan scenarios.">
+  <meta name="theme-color" content="#0b0b0b">
+  <link rel="canonical" href="https://workzenly.com/employee-monitoring/workforce-planning-analytics/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Workzenly">
+  <meta property="og:url" content="https://workzenly.com/employee-monitoring/workforce-planning-analytics/">
+  <meta property="og:title" content="Workforce Planning Analytics: Forecast Staffing Needs">
+  <meta property="og:description" content="Workforce planning analytics with a worked example: forecast labor hours, estimate turnover, size the gap, compare overtime with hiring, and plan scenarios.">
+  <meta property="og:image" content="https://workzenly.com/og-image.png">
+  <meta property="article:published_time" content="2026-11-26">
+  <meta property="article:section" content="Employee monitoring">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/blog.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Workforce planning analytics: forecast the hours and people you need",
+      "description": "Workforce planning analytics with a worked example: forecast labor hours, estimate turnover, size the gap, compare overtime with hiring, and plan scenarios.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@type": "Organization",
+        "sameAs": [
+          "https://www.linkedin.com/company/workzenly"
+        ],
+        "name": "Workzenly",
+        "url": "https://workzenly.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Workzenly",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://workzenly.com/apple-touch-icon.png"
+        }
+      },
+      "mainEntityOfPage": "https://workzenly.com/employee-monitoring/workforce-planning-analytics/",
+      "image": "https://workzenly.com/og-image.png",
+      "keywords": "workforce planning analytics, labor forecasting, staffing plan, workforce analytics, scheduling"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://workzenly.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Employee monitoring",
+          "item": "https://workzenly.com/employee-monitoring/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Workforce analytics",
+          "item": "https://workzenly.com/employee-monitoring/workforce-analytics/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Workforce planning analytics",
+          "item": "https://workzenly.com/employee-monitoring/workforce-planning-analytics/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is workforce planning analytics?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Workforce planning analytics uses historical labor data, such as timesheets, sales or volume, turnover and time to fill, to forecast how many hours and people a business will need, compare that with expected staff, and choose how to close the gap. It turns staffing into a plan with dates and costs instead of a last-minute scramble."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you calculate how many employees you need?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Divide forecast workload by productivity to get labor hours, for example $63,000 in sales divided by $90 of sales per labor hour equals 700 hours. Then divide by the average hours per employee, such as 28, to get 25 people. Add a margin for turnover and absences based on your own history."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between workforce planning and scheduling?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Workforce planning decides how many people with which skills you need over the coming months, and when to hire or train them. Scheduling assigns the people you have to specific shifts this week or next. Planning sets headcount; scheduling uses it. Good plans use timesheet history so schedules can be built without constant overtime."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How far ahead should a small business plan staffing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most small hourly businesses plan one season or quarter ahead and refresh monthly. The minimum horizon is your time to fill plus training time, because that is how early you must start recruiting. If hiring takes three weeks and training one, you need to know about a gap at least four weeks before it opens."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is overtime cheaper than hiring?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually not over more than a few weeks. Overtime costs 1.5 times the regular rate for hours over 40, so 140 overtime hours at $18 cost $1,260 a week more than straight time. Short peaks can justify it, but sustained overtime adds cost, fatigue and turnover risk. Compare it with hiring and training costs."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body data-keyword="workforce planning analytics" data-intent="informational" data-topic="Employee monitoring">
+
+<header class="nav">
+  <a class="logo" href="/" aria-label="Workzenly home"><img src="/assets/workzenly-logo-sm.png" alt="Workzenly" class="logo__img" width="168" height="52"></a>
+  <nav class="nav__links" aria-label="Main">
+    <a class="link" href="/features/">Features</a>
+    <a class="link" href="/features/scheduling/">Scheduling</a>
+    <a class="link" href="/features/payroll/">Payroll</a>
+    <a class="link" href="/solutions/">Solutions</a>
+    <a class="link" href="/pricing/">Pricing</a>
+    <a class="link" href="/blog/" aria-current="page">Resources</a>
+  </nav>
+  <a class="button button--small" href="/#start">Book a demo</a>
+</header>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="/">Home</a></li>
+    <li><a href="/employee-monitoring/">Employee monitoring</a></li>
+    <li><a href="/employee-monitoring/workforce-analytics/">Workforce analytics</a></li>
+    <li aria-current="page">Workforce planning analytics</li>
+  </ol>
+</nav>
+
+<main>
+  <header class="post-head">
+    <div class="post-head__text">
+      <h1>Workforce planning analytics: forecast the hours and people you need</h1>
+      <p class="post-head__lead">A step-by-step method for hourly employers: forecast labor hours from sales, subtract expected turnover, size the gap and choose the cheapest way to close it.</p>
+      <p class="post-meta"><span>By <b>Workzenly team</b></span><span>Updated November 26, 2026</span><span>6 min read</span></p>
+    </div>
+    <aside class="post-head__aside">
+      <strong>Plan from last season's real hours</strong>
+      <p>Workzenly keeps timesheet history by location and role, so labor forecasts start from what the work actually took.</p>
+      <a class="button button--small" href="/features/timesheets/">See timesheets</a>
+    </aside>
+  </header>
+
+  <div class="post">
+    <nav class="toc" aria-label="On this page">
+      <p class="toc__title">On this page</p>
+      <ol>
+        <li><a href="#what-is">What workforce planning analytics covers</a></li>
+        <li><a href="#example">Worked example: staffing a busy season</a></li>
+        <li><a href="#scenarios">Plan for scenarios, not one number</a></li>
+        <li><a href="#hourly">Plan by hour of day, not just by week</a></li>
+        <li><a href="#laws">Scheduling laws that shape the plan</a></li>
+        <li><a href="#data">Data habits that make forecasts reliable</a></li>
+        <li><a href="#faq">Questions</a></li>
+      </ol>
+    </nav>
+
+    <article class="prose">
+      <div class="summary">
+        <p class="summary__title">Quick answer</p>
+        <ul>
+          <li>Labor hours needed = forecast workload ÷ output per labor hour, such as $63,000 ÷ $90 = 700 hours a week.</li>
+          <li>Subtract expected turnover from current supply, then compare overtime, new hires and extra shifts to close the gap.</li>
+          <li>Plan low, base and high scenarios, and build in overtime and predictive scheduling rules as constraints.</li>
+        </ul>
+      </div>
+
+      <p>Workforce planning analytics uses your labor data to forecast how many hours and people you will need, compare that with the staff you will actually have, and decide early how to close the gap: hire, cross-train, adjust schedules or accept some overtime. For an hourly business, the inputs are mostly already on hand: timesheet history, sales or volume by day, turnover, and how long it takes to hire and train someone. The output is a staffing plan with dates and costs, rather than a scramble the week the busy season starts.</p>
+      <p>This guide walks through the four core calculations with one worked example, shows how to plan for scenarios, and covers the scheduling laws and data habits that make the forecast hold up.</p>
+
+      <h2 id="what-is">What workforce planning analytics covers</h2>
+      <p>Workforce planning analytics is the forward-looking part of <a href="/employee-monitoring/workforce-analytics/">workforce analytics</a>. Most reporting looks back at what happened; planning analytics uses that history to answer four questions about the future:</p>
+      <ol>
+        <li><strong>Demand:</strong> How many labor hours will the work require, by week, day and role?</li>
+        <li><strong>Supply:</strong> How many hours can the current team cover, after expected turnover and time off?</li>
+        <li><strong>Gap:</strong> What is the difference, and when does it open?</li>
+        <li><strong>Action:</strong> Which mix of hiring, overtime, cross-training and schedule changes closes it at the lowest cost and risk?</li>
+      </ol>
+      <p>Large companies do this for years ahead, by job family. A restaurant group, clinic or warehouse usually plans one season or quarter ahead, by role and location, and refreshes the plan monthly. The method is the same.</p>
+
+      <h2 id="example">Worked example: staffing a busy season</h2>
+      <p>A two-location restaurant group is planning for December. The figures are illustrative, but every step uses data a typical hourly employer has.</p>
+
+      <h3>Step 1: forecast demand in labor hours</h3>
+      <p>Last December, weekly sales averaged $60,000. Management expects 5% growth, so the forecast is $63,000 a week. Timesheets and point-of-sale data from last December show the team produced $90 of sales per labor hour.</p>
+      <p><strong>Hours needed = forecast sales ÷ sales per labor hour = $63,000 ÷ $90 = 700 hours a week.</strong></p>
+      <p>Sales per labor hour is a productivity ratio; our guide to <a href="/employee-monitoring/employee-productivity-analytics/">employee productivity analytics</a> explains how to calculate it for different industries. Using last year's ratio for the same season matters, because a December hour is busier than a February one.</p>
+
+      <h3>Step 2: estimate supply</h3>
+      <p>The group has 22 hourly employees who average 28 hours a week, which gives 616 hours. Two people have approved PTO in the peak week, but the planner uses average weekly supply here and handles PTO in the schedule.</p>
+      <p><strong>Current supply = 22 × 28 = 616 hours a week.</strong></p>
+
+      <h3>Step 3: add expected turnover</h3>
+      <p>Over the past year, separations averaged 5% of headcount a month. Over the two months until peak, the group can expect 22 × 5% × 2 = 2.2 departures, so plan for 2. At 28 hours each, that removes 56 hours.</p>
+      <p><strong>Gap = demand − (supply − turnover) = 700 − (616 − 56) = 140 hours a week.</strong></p>
+
+      <h3>Step 4: choose how to close the gap</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Option</th><th>Weekly cost for 140 hours at $18 base</th><th>Trade-offs</th></tr></thead>
+          <tbody>
+            <tr><td>Overtime for current staff</td><td>140 × $27.00 = $3,780</td><td>Only applies to hours over 40 in a workweek; most part-timers would not hit overtime, and long weeks raise burnout and mistakes</td></tr>
+            <tr><td>Hire 5 part-timers at 28 hours</td><td>140 × $18.00 = $2,520, plus hiring and training cost</td><td>Needs a lead time of several weeks; lower cost per hour</td></tr>
+            <tr><td>Mix: hire 3, add hours to current part-timers</td><td>Depends on who wants more hours</td><td>Fastest; check that added hours do not push anyone past 40</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>At $18 an hour, time and a half is $27. If all 140 hours were overtime, the premium alone would be 140 × $9 = $1,260 a week more than straight time. Over a four-week peak, that is $5,040, which helps decide how much to spend on recruiting. Our <a href="/blog/how-to-calculate-overtime/">guide to calculating overtime</a> covers the regular-rate rules if bonuses or differentials are involved.</p>
+      <p><strong>Step 5: work back from the date.</strong> If filling a role takes three weeks and training takes one, postings must go up at least four weeks before peak. The <a href="/employee-monitoring/hr-metrics/">HR metrics guide</a> shows how to measure time to fill from your own records, so the lead time is based on your data rather than a guess.</p>
+
+      <aside class="cta-inline" aria-label="See Workzenly timesheets">
+        <div>
+          <p class="cta-inline__title">Forecasts are only as good as last year's timesheets</p>
+          <p>Workzenly builds timesheets from every clock-in and keeps the history by location and role, so you can see exactly how many hours last season took and plan the next one from real numbers.</p>
+        </div>
+        <a class="cta-inline__btn" href="/features/timesheets/">See timesheets</a>
+      </aside>
+
+      <h2 id="scenarios">Plan for scenarios, not one number</h2>
+      <p>A single forecast is almost always wrong. A low, base and high scenario shows how much the plan depends on the sales guess. Using the same $90 sales per labor hour:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Scenario</th><th>Weekly sales</th><th>Hours needed</th><th>Gap after turnover (supply 560)</th></tr></thead>
+          <tbody>
+            <tr><td>Low (−5% vs last year)</td><td>$57,000</td><td>633</td><td>73 hours</td></tr>
+            <tr><td>Base (+5%)</td><td>$63,000</td><td>700</td><td>140 hours</td></tr>
+            <tr><td>High (+10%)</td><td>$66,000</td><td>733</td><td>173 hours</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The plan that works across all three: hire three people now (covering 84 hours), which is right even in the low case, and line up extra shifts from current part-timers for the base and high cases. Commit to what is certain, keep options for the rest.</p>
+
+      <h2 id="hourly">Plan by hour of day, not just by week</h2>
+      <p>Weekly hours tell you how many people to employ. Hourly demand tells you when they need to be there. A café that needs 700 hours a week might need six people from 7 to 9 a.m. and two from 2 to 4 p.m. Planning analytics at this level uses sales or traffic by hour and the punches from your time clock to compare what you scheduled with what the day needed.</p>
+      <ul>
+        <li><strong>Coverage ratio:</strong> scheduled hours in a time block ÷ hours needed in that block. Below 1.0 means understaffed; well above it means paying for idle time.</li>
+        <li><strong>Schedule adherence:</strong> actual clocked hours ÷ scheduled hours, by shift. Persistent gaps show where plans and reality differ, often because of late arrivals or early departures.</li>
+        <li><strong>Absence allowance:</strong> add a margin for unplanned absences based on your own history. The BLS reported that 3.2% of full-time wage and salary workers had an absence in an average week of 2025 (<a href="https://www.bls.gov/cps/cpsaat47.htm" target="_blank" rel="noopener">BLS CPS Table 47</a>); your rate by role and day of week is the better input.</li>
+      </ul>
+      <p>Tools like an <a href="/tools/best-employee-scheduling-apps/">employee scheduling app</a> help turn the hourly plan into shifts. Tracking attendance patterns with <a href="/employee-monitoring/absenteeism-tracking/">absenteeism tracking</a> gives you the margin to build in.</p>
+
+      <h2 id="laws">Scheduling laws that shape the plan</h2>
+      <p>Planning analytics has to respect labor rules, or the cheapest plan on paper becomes the most expensive one in practice.</p>
+      <ul>
+        <li><strong>Overtime.</strong> The FLSA requires time and a half for non-exempt employees after 40 hours in a workweek. Some states add daily overtime; California, for example, requires it after 8 hours in a workday. Check our <a href="/blog/overtime-laws-by-state/">overtime laws by state</a> page.</li>
+        <li><strong>Predictive scheduling.</strong> Oregon and several cities, including Seattle, Chicago, Philadelphia, Los Angeles, San Francisco and New York City, require covered employers in some industries to post schedules in advance, commonly 14 days, and pay premiums for late changes. The <a href="/blog/predictive-scheduling/">predictive scheduling guide</a> lists the rules by city.</li>
+        <li><strong>Minors.</strong> Federal and state child labor rules limit the hours and times of day teenagers can work, which matters when a seasonal plan relies on students.</li>
+      </ul>
+      <p>Build these into the plan as constraints: maximum weekly hours per person, posting deadlines and role eligibility.</p>
+
+      <h2 id="data">Data habits that make forecasts reliable</h2>
+      <ul>
+        <li><strong>Use actual hours, not scheduled hours,</strong> to calculate past productivity. Schedules show intent; timesheets show what happened.</li>
+        <li><strong>Keep a clean role and location on every punch</strong> so you can split hours by job.</li>
+        <li><strong>Record why people leave.</strong> Voluntary quits and seasonal endings need different plans; our <a href="/employee-monitoring/people-analytics/">people analytics guide</a> shows how to analyze exit patterns.</li>
+        <li><strong>Check the forecast against outcomes.</strong> After each season, compare forecast hours with actual hours and adjust the ratio.</li>
+        <li><strong>Add outside signals.</strong> Rising local wages or tight labor markets lengthen time to fill. The Bureau of Labor Statistics publishes local wage data (OEWS) and turnover by industry (JOLTS) that show when that is happening.</li>
+      </ul>
+      <p>For the bigger picture on how time and attendance data fits into monitoring decisions, see the <a href="/employee-monitoring/">employee monitoring guide</a>.</p>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq-list">
+        <details><summary>What is workforce planning analytics?</summary><p>Workforce planning analytics uses historical labor data, such as timesheets, sales or volume, turnover and time to fill, to forecast how many hours and people a business will need, compare that with expected staff, and choose how to close the gap. It turns staffing into a plan with dates and costs instead of a last-minute scramble.</p></details>
+        <details><summary>How do you calculate how many employees you need?</summary><p>Divide forecast workload by productivity to get labor hours, for example $63,000 in sales divided by $90 of sales per labor hour equals 700 hours. Then divide by the average hours per employee, such as 28, to get 25 people. Add a margin for turnover and absences based on your own history.</p></details>
+        <details><summary>What is the difference between workforce planning and scheduling?</summary><p>Workforce planning decides how many people with which skills you need over the coming months, and when to hire or train them. Scheduling assigns the people you have to specific shifts this week or next. Planning sets headcount; scheduling uses it. Good plans use timesheet history so schedules can be built without constant overtime.</p></details>
+        <details><summary>How far ahead should a small business plan staffing?</summary><p>Most small hourly businesses plan one season or quarter ahead and refresh monthly. The minimum horizon is your time to fill plus training time, because that is how early you must start recruiting. If hiring takes three weeks and training one, you need to know about a gap at least four weeks before it opens.</p></details>
+        <details><summary>Is overtime cheaper than hiring?</summary><p>Usually not over more than a few weeks. Overtime costs 1.5 times the regular rate for hours over 40, so 140 overtime hours at $18 cost $1,260 a week more than straight time. Short peaks can justify it, but sustained overtime adds cost, fatigue and turnover risk. Compare it with hiring and training costs.</p></details>
+      </div>
+
+      <aside class="cta-inline cta-inline--quiet" aria-label="Book a demo">
+        <div>
+          <p class="cta-inline__title">Turn timesheet history into staffing plans</p>
+          <p>Book a 20-minute demo to see Workzenly's timesheets, overtime warnings and schedules working from the same hours.</p>
+        </div>
+        <a class="cta-inline__btn" href="/#start">Book a demo</a>
+      </aside>
+
+      <div class="byline">
+        <span class="byline__mark" aria-hidden="true">W</span>
+        <p>Written by the Workzenly team, who build time clock, scheduling, PTO and payroll software for US businesses. This guide is general information, not legal or tax advice. Federal, state and local rules change; confirm current requirements with your state labor department or an employment attorney.</p>
+      </div>
+    </article>
+  </div>
+
+  <section class="related" aria-labelledby="related-title">
+    <h2 id="related-title">Keep reading</h2>
+    <div class="related__list">
+      <a class="related__item" href="/employee-monitoring/workforce-analytics/"><b>Workforce analytics: the complete guide</b><span>Workforce analytics</span></a>
+      <a class="related__item" href="/employee-monitoring/employee-productivity-analytics/"><b>Employee productivity analytics</b><span>Workforce analytics</span></a>
+      <a class="related__item" href="/blog/predictive-scheduling/"><b>Predictive scheduling laws by city and state</b><span>Scheduling</span></a>
+    </div>
+  </section>
+
+  <section class="close-cta" aria-labelledby="close-title">
+    <h2 id="close-title">Run time, schedules and pay in one place</h2>
+    <div class="close-cta__side">
+      <p>Workzenly handles time clocks, schedules, PTO and payroll for employers, and gives every employee one app for all of it.</p>
+      <a class="button" href="/#start">Book a demo</a>
+    </div>
+  </section>
+</main>
+
+<footer class="simple-foot">
+  <div class="simple-foot__brand"><a class="logo" href="/" aria-label="Workzenly home"><img src="/assets/workzenly-logo-sm.png" alt="Workzenly" class="logo__img" width="168" height="52" loading="lazy"></a><p>© <span id="year">2026</span> Workzenly</p></div>
+  <nav aria-label="Footer">
+    <a href="/features/time-clock/">Time clock</a>
+    <a href="/features/scheduling/">Scheduling</a>
+    <a href="/features/payroll/">Payroll</a>
+    <a href="/features/pto/">PTO</a>
+    <a href="/solutions/">Solutions</a>
+    <a href="/tools/">Best tools</a>
+    <a href="/templates/">Free templates</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/blog/">Guides</a>
+  </nav>
+  <p><a href="mailto:info@workzenly.com">info@workzenly.com</a> · <a href="https://www.linkedin.com/company/workzenly" target="_blank" rel="noopener">LinkedIn</a></p>
+</footer>
+
+<script src="/blog.js" defer></script>
+</body>
+</html>

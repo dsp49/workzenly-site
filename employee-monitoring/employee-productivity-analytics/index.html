@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Employee Productivity Analytics: Output Per Hour</title>
+  <meta name="description" content="Employee productivity analytics without screen tracking: formulas by industry, a three-store worked example, and how to measure output per labor hour fairly.">
+  <meta name="theme-color" content="#0b0b0b">
+  <link rel="canonical" href="https://workzenly.com/employee-monitoring/employee-productivity-analytics/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Workzenly">
+  <meta property="og:url" content="https://workzenly.com/employee-monitoring/employee-productivity-analytics/">
+  <meta property="og:title" content="Employee Productivity Analytics: Output Per Hour">
+  <meta property="og:description" content="Employee productivity analytics without screen tracking: formulas by industry, a three-store worked example, and how to measure output per labor hour fairly.">
+  <meta property="og:image" content="https://workzenly.com/og-image.png">
+  <meta property="article:published_time" content="2026-11-26">
+  <meta property="article:section" content="Employee monitoring">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/blog.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Employee productivity analytics: measure output per labor hour",
+      "description": "Employee productivity analytics without screen tracking: formulas by industry, a three-store worked example, and how to measure output per labor hour fairly.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@type": "Organization",
+        "sameAs": [
+          "https://www.linkedin.com/company/workzenly"
+        ],
+        "name": "Workzenly",
+        "url": "https://workzenly.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Workzenly",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://workzenly.com/apple-touch-icon.png"
+        }
+      },
+      "mainEntityOfPage": "https://workzenly.com/employee-monitoring/employee-productivity-analytics/",
+      "image": "https://workzenly.com/og-image.png",
+      "keywords": "employee productivity analytics, sales per labor hour, labor productivity, productivity measurement, workforce analytics"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://workzenly.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Employee monitoring",
+          "item": "https://workzenly.com/employee-monitoring/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Workforce analytics",
+          "item": "https://workzenly.com/employee-monitoring/workforce-analytics/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Employee productivity analytics",
+          "item": "https://workzenly.com/employee-monitoring/employee-productivity-analytics/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is employee productivity analytics?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Employee productivity analytics measures useful output per labor hour, such as sales per labor hour, units per hour or visits per paid hour, and analyzes why it differs across locations, shifts and time periods. The aim is to improve scheduling, staffing and processes. It works best at team level and paired with a quality measure."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you calculate productivity per employee hour?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Divide the output for a period by the labor hours worked in that period. A store with $52,000 in weekly sales and 520 hours worked has sales per labor hour of $100. Use hours from timesheets, not schedules, and compare the same periods, such as this December against last December."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is activity tracking a good measure of productivity?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not on its own. Active and idle time, keystrokes and app usage measure activity at a computer, not the value of the work. They miss thinking and customer time, encourage people to game the score, and do not apply to most hourly roles. Output per labor hour, checked against quality, is a more reliable measure."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can employers track productivity without monitoring screens?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Most employers measure productivity with records they already have: sales, orders, units shipped or jobs completed from their business systems, divided by hours worked from the time clock. That gives output per labor hour for each store, shift or crew, without screenshots, keystroke logging or website tracking."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a good sales per labor hour?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no single good number, because it depends on industry, prices and service level. A grocery store, a boutique and a restaurant will post very different ratios. The useful comparison is with your own history for the same season and with your other locations, checked against complaints, wait times and overtime."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body data-keyword="employee productivity analytics" data-intent="informational" data-topic="Employee monitoring">
+
+<header class="nav">
+  <a class="logo" href="/" aria-label="Workzenly home"><img src="/assets/workzenly-logo-sm.png" alt="Workzenly" class="logo__img" width="168" height="52"></a>
+  <nav class="nav__links" aria-label="Main">
+    <a class="link" href="/features/">Features</a>
+    <a class="link" href="/features/scheduling/">Scheduling</a>
+    <a class="link" href="/features/payroll/">Payroll</a>
+    <a class="link" href="/solutions/">Solutions</a>
+    <a class="link" href="/pricing/">Pricing</a>
+    <a class="link" href="/blog/" aria-current="page">Resources</a>
+  </nav>
+  <a class="button button--small" href="/#start">Book a demo</a>
+</header>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="/">Home</a></li>
+    <li><a href="/employee-monitoring/">Employee monitoring</a></li>
+    <li><a href="/employee-monitoring/workforce-analytics/">Workforce analytics</a></li>
+    <li aria-current="page">Employee productivity analytics</li>
+  </ol>
+</nav>
+
+<main>
+  <header class="post-head">
+    <div class="post-head__text">
+      <h1>Employee productivity analytics: measure output per labor hour</h1>
+      <p class="post-head__lead">How to measure productivity with output per labor hour, compare locations fairly, and why activity scores from desktop tracking are a weak substitute.</p>
+      <p class="post-meta"><span>By <b>Workzenly team</b></span><span>Updated November 26, 2026</span><span>5 min read</span></p>
+    </div>
+    <aside class="post-head__aside">
+      <strong>The hours half of every ratio</strong>
+      <p>Workzenly records actual clock-ins by location and role, so output per labor hour uses real hours, not the schedule.</p>
+      <a class="button button--small" href="/features/timesheets/">See timesheets</a>
+    </aside>
+  </header>
+
+  <div class="post">
+    <nav class="toc" aria-label="On this page">
+      <p class="toc__title">On this page</p>
+      <ol>
+        <li><a href="#what-is">What employee productivity analytics measures</a></li>
+        <li><a href="#formulas">Productivity formulas by industry</a></li>
+        <li><a href="#example">Worked example: three stores, one week</a></li>
+        <li><a href="#activity">Why activity scores are a weak stand-in</a></li>
+        <li><a href="#transparent">How to run productivity analytics transparently</a></li>
+        <li><a href="#pitfalls">Pitfalls to avoid</a></li>
+        <li><a href="#faq">Questions</a></li>
+      </ol>
+    </nav>
+
+    <article class="prose">
+      <div class="summary">
+        <p class="summary__title">Quick answer</p>
+        <ul>
+          <li>Employee productivity analytics divides useful output, such as sales, units or visits, by hours worked from timesheets.</li>
+          <li>Pair every speed measure with a quality measure and with hours by time of day before acting.</li>
+          <li>Activity scores from desktop tracking measure inputs, miss most hourly work and carry notice and trust costs.</li>
+        </ul>
+      </div>
+
+      <p>Employee productivity analytics measures how much useful work a team produces for each hour it is paid for, and uses the trend to improve staffing, scheduling and processes. The core formula is the same one economists use: output divided by labor hours. In a store that is sales per labor hour; in a warehouse, units picked per hour; in home care, visits completed per caregiver hour. Done well, employee productivity analytics tells you which location, shift or process gets more done with the same hours, and why. It does not require watching anyone's screen.</p>
+      <p>This guide shows the formulas by industry, a worked comparison of three locations, why activity scores from desktop tracking are a weak stand-in for output, and how to run productivity analytics in a way employees can see and trust.</p>
+
+      <h2 id="what-is">What employee productivity analytics measures</h2>
+      <p>The Bureau of Labor Statistics defines labor productivity as output per hour worked (<a href="https://www.bls.gov/productivity/" target="_blank" rel="noopener">BLS productivity program</a>). Employee productivity analytics applies that idea inside one business. It has three parts:</p>
+      <ol>
+        <li><strong>An output measure</strong> that reflects value: sales, orders, units, visits, jobs completed or tickets resolved.</li>
+        <li><strong>An accurate count of labor hours</strong>, from the time clock rather than the schedule.</li>
+        <li><strong>Context</strong> that explains differences: traffic, product mix, staffing levels, quality and safety.</li>
+      </ol>
+      <p>It is one part of <a href="/employee-monitoring/workforce-analytics/">workforce analytics</a>, and it is different from tracking individual activity. The goal is to understand how the system performs, such as whether the Saturday schedule fits Saturday traffic, more than to grade each person. For national trends, our <a href="/blog/labor-productivity-statistics/">labor productivity statistics</a> page covers the latest BLS figures.</p>
+
+      <h2 id="formulas">Productivity formulas by industry</h2>
+      <p>Pick one output measure that the team can influence and that you already record. The labor hours always come from timesheets.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Industry</th><th>Common measure</th><th>Formula</th></tr></thead>
+          <tbody>
+            <tr><td>Retail</td><td>Sales per labor hour</td><td>Net sales ÷ hours worked</td></tr>
+            <tr><td>Restaurants</td><td>Covers or sales per labor hour</td><td>Guests served (or sales) ÷ hours worked</td></tr>
+            <tr><td>Warehouses and distribution</td><td>Units per hour</td><td>Units picked, packed or shipped ÷ hours worked in that function</td></tr>
+            <tr><td>Home care and clinics</td><td>Visits per paid hour</td><td>Completed visits ÷ paid caregiver hours, including travel time</td></tr>
+            <tr><td>Construction and field services</td><td>Units installed per crew hour</td><td>Feet, fixtures or jobs completed ÷ crew hours on site</td></tr>
+            <tr><td>Contact centers</td><td>Contacts resolved per hour</td><td>Resolved contacts ÷ hours logged in</td></tr>
+            <tr><td>Professional services</td><td>Utilization</td><td>Billable hours ÷ total hours worked</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>For utilization in service businesses, the guide to <a href="/employee-monitoring/employee-utilization-rate/">employee utilization rate</a> goes deeper. For a wider list of output, quality and efficiency measures, see the <a href="/employee-monitoring/employee-productivity-metrics/">employee productivity metrics</a> hub.</p>
+
+      <h2 id="example">Worked example: three stores, one week</h2>
+      <p>A small retail chain compares its three stores for the same week. The figures are illustrative.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Store</th><th>Net sales</th><th>Hours worked</th><th>Sales per labor hour</th><th>Customer complaints</th></tr></thead>
+          <tbody>
+            <tr><td>A</td><td>$48,000</td><td>600</td><td>$80</td><td>3</td></tr>
+            <tr><td>B</td><td>$52,000</td><td>520</td><td>$100</td><td>14</td></tr>
+            <tr><td>C</td><td>$39,000</td><td>520</td><td>$75</td><td>2</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>On sales per labor hour alone, Store B looks best and Store C worst. The analysis does not stop there.</p>
+      <ul>
+        <li><strong>Store B</strong> has the highest output per hour but also the most complaints. Hourly sales data show long checkout lines on Saturday afternoon. It is probably understaffed at peak, and the "productivity" is partly customers waiting. Adding 20 hours on Saturday would lower its ratio to $96 if sales stayed flat ($52,000 ÷ 540), and may raise sales.</li>
+        <li><strong>Store C</strong> schedules the same 520 hours as B on lower sales. Comparing scheduled shifts with hourly traffic shows three people on the floor from 2 to 5 p.m. on weekdays, when traffic is lowest. Moving 40 of those hours to the evening rush keeps total hours the same and puts them where customers are.</li>
+        <li><strong>Store A</strong> is steady, with a solid ratio and few complaints. Its schedule is the template to study.</li>
+      </ul>
+      <p>The lesson is that a productivity ratio is a question, not a verdict. Pair it with a quality measure (complaints, returns, errors or rework) and with hours by time of day before acting. The same historical ratio becomes the input for <a href="/employee-monitoring/workforce-planning-analytics/">workforce planning analytics</a>, which turns forecast sales into the hours you will need.</p>
+
+      <aside class="cta-inline" aria-label="See Workzenly timesheets">
+        <div>
+          <p class="cta-inline__title">Productivity analytics needs the real hours, not the schedule</p>
+          <p>Workzenly records every clock-in and clock-out by location and role and builds the timesheet from them, so output per labor hour is calculated from the hours people actually worked.</p>
+        </div>
+        <a class="cta-inline__btn" href="/features/timesheets/">See timesheets</a>
+      </aside>
+
+      <h2 id="activity">Why activity scores are a weak stand-in</h2>
+      <p>Many employee monitoring tools offer "productivity analytics" built from computer activity: active and idle minutes, keyboard and mouse use, time in apps and websites labeled productive or unproductive, and sometimes screenshots. For some desk-based roles, that data can show where time goes. As a measure of productivity, it has well-known problems:</p>
+      <ul>
+        <li><strong>Activity is an input, not an output.</strong> An hour of typing can produce a finished proposal or nothing at all. Thinking, reading and talking with a customer often look idle.</li>
+        <li><strong>People adjust to the measure.</strong> When an activity score becomes a target, people learn to raise the score. Mouse movers and scripted keystrokes exist for exactly this reason.</li>
+        <li><strong>It misses most hourly work.</strong> Cooks, cashiers, nurses, drivers and installers do not spend the shift at a keyboard.</li>
+        <li><strong>It carries notice and trust costs.</strong> New York, Connecticut and Delaware require employers to give notice of electronic monitoring, and covert tracking can damage morale. Our article on whether <a href="/employee-monitoring/does-employee-monitoring-improve-productivity/">employee monitoring improves productivity</a> looks at the evidence.</li>
+      </ul>
+      <p>Workzenly does not collect this kind of data. It does not take screenshots, log keystrokes or track websites and apps. It records time: clock-ins, breaks, overtime, PTO and, when GPS and geofencing are turned on, the location at clock-in. Combined with your sales or production records, that is the labor-hours half of every formula above. The comparison of <a href="/employee-monitoring/productivity-monitoring-vs-time-tracking/">productivity monitoring vs time tracking</a> explains the two approaches side by side.</p>
+
+      <h2 id="transparent">How to run productivity analytics transparently</h2>
+      <ol>
+        <li><strong>Choose team-level measures first.</strong> Sales per labor hour by store and shift is more useful, and fairer, than a score per person.</li>
+        <li><strong>Tell employees what is measured and why.</strong> Share the formula and the team's numbers. People can often explain a dip faster than any report.</li>
+        <li><strong>Pair every speed measure with a quality measure.</strong> Units per hour with error rate; visits per hour with missed or late visits; sales per labor hour with complaints or returns.</li>
+        <li><strong>Adjust for things people cannot control.</strong> Traffic, weather, product mix, equipment downtime and staffing shortages all change output per hour.</li>
+        <li><strong>Use the results to fix systems.</strong> Move hours to match demand, fix the slow step in the process, train where errors cluster. Discipline based on a single ratio is rarely fair.</li>
+      </ol>
+      <p>When the question is why a team's output dropped, the methods in the <a href="/employee-monitoring/people-analytics/">people analytics guide</a> help separate a scheduling problem from a hiring or management one.</p>
+
+      <h2 id="pitfalls">Pitfalls to avoid</h2>
+      <ul>
+        <li><strong>Pushing work off the clock.</strong> Pressure to improve output per hour can lead people to start early or finish tasks after clocking out. Under the FLSA, work the employer knows or should know about is hours worked and must be paid, including overtime. Off-the-clock work also makes your productivity numbers look better than they are.</li>
+        <li><strong>Comparing unlike work.</strong> A store with more large-ticket sales or a warehouse zone with heavier items will post different ratios for reasons unrelated to effort.</li>
+        <li><strong>Burning people out.</strong> Rising output per hour paired with rising overtime and absences is a warning sign, not a success. Track the <a href="/employee-monitoring/hr-metrics/">HR metrics</a> for overtime share and lost worktime alongside productivity.</li>
+        <li><strong>Overreacting to one week.</strong> Use four-week averages for decisions; single weeks swing with holidays and weather.</li>
+      </ul>
+      <p>For how productivity analytics fits into wider monitoring decisions, see the <a href="/employee-monitoring/">employee monitoring guide</a>, and for a step-by-step approach to measurement, read <a href="/employee-monitoring/how-to-measure-employee-productivity/">how to measure employee productivity</a>.</p>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq-list">
+        <details><summary>What is employee productivity analytics?</summary><p>Employee productivity analytics measures useful output per labor hour, such as sales per labor hour, units per hour or visits per paid hour, and analyzes why it differs across locations, shifts and time periods. The aim is to improve scheduling, staffing and processes. It works best at team level and paired with a quality measure.</p></details>
+        <details><summary>How do you calculate productivity per employee hour?</summary><p>Divide the output for a period by the labor hours worked in that period. A store with $52,000 in weekly sales and 520 hours worked has sales per labor hour of $100. Use hours from timesheets, not schedules, and compare the same periods, such as this December against last December.</p></details>
+        <details><summary>Is activity tracking a good measure of productivity?</summary><p>Not on its own. Active and idle time, keystrokes and app usage measure activity at a computer, not the value of the work. They miss thinking and customer time, encourage people to game the score, and do not apply to most hourly roles. Output per labor hour, checked against quality, is a more reliable measure.</p></details>
+        <details><summary>Can employers track productivity without monitoring screens?</summary><p>Yes. Most employers measure productivity with records they already have: sales, orders, units shipped or jobs completed from their business systems, divided by hours worked from the time clock. That gives output per labor hour for each store, shift or crew, without screenshots, keystroke logging or website tracking.</p></details>
+        <details><summary>What is a good sales per labor hour?</summary><p>There is no single good number, because it depends on industry, prices and service level. A grocery store, a boutique and a restaurant will post very different ratios. The useful comparison is with your own history for the same season and with your other locations, checked against complaints, wait times and overtime.</p></details>
+      </div>
+
+      <aside class="cta-inline cta-inline--quiet" aria-label="Book a demo">
+        <div>
+          <p class="cta-inline__title">Measure productivity from hours people actually worked</p>
+          <p>Book a 20-minute demo to see Workzenly timesheets by location and role, ready to set against your sales or production numbers.</p>
+        </div>
+        <a class="cta-inline__btn" href="/#start">Book a demo</a>
+      </aside>
+
+      <div class="byline">
+        <span class="byline__mark" aria-hidden="true">W</span>
+        <p>Written by the Workzenly team, who build time clock, scheduling, PTO and payroll software for US businesses. This guide is general information, not legal or tax advice. Federal, state and local rules change; confirm current requirements with your state labor department or an employment attorney.</p>
+      </div>
+    </article>
+  </div>
+
+  <section class="related" aria-labelledby="related-title">
+    <h2 id="related-title">Keep reading</h2>
+    <div class="related__list">
+      <a class="related__item" href="/employee-monitoring/workforce-analytics/"><b>Workforce analytics: the complete guide</b><span>Workforce analytics</span></a>
+      <a class="related__item" href="/employee-monitoring/workforce-planning-analytics/"><b>Workforce planning analytics</b><span>Workforce analytics</span></a>
+      <a class="related__item" href="/employee-monitoring/how-to-measure-employee-productivity/"><b>How to measure employee productivity</b><span>Metrics and reports</span></a>
+    </div>
+  </section>
+
+  <section class="close-cta" aria-labelledby="close-title">
+    <h2 id="close-title">Run time, schedules and pay in one place</h2>
+    <div class="close-cta__side">
+      <p>Workzenly handles time clocks, schedules, PTO and payroll for employers, and gives every employee one app for all of it.</p>
+      <a class="button" href="/#start">Book a demo</a>
+    </div>
+  </section>
+</main>
+
+<footer class="simple-foot">
+  <div class="simple-foot__brand"><a class="logo" href="/" aria-label="Workzenly home"><img src="/assets/workzenly-logo-sm.png" alt="Workzenly" class="logo__img" width="168" height="52" loading="lazy"></a><p>© <span id="year">2026</span> Workzenly</p></div>
+  <nav aria-label="Footer">
+    <a href="/features/time-clock/">Time clock</a>
+    <a href="/features/scheduling/">Scheduling</a>
+    <a href="/features/payroll/">Payroll</a>
+    <a href="/features/pto/">PTO</a>
+    <a href="/solutions/">Solutions</a>
+    <a href="/tools/">Best tools</a>
+    <a href="/templates/">Free templates</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/blog/">Guides</a>
+  </nav>
+  <p><a href="mailto:info@workzenly.com">info@workzenly.com</a> · <a href="https://www.linkedin.com/company/workzenly" target="_blank" rel="noopener">LinkedIn</a></p>
+</footer>
+
+<script src="/blog.js" defer></script>
+</body>
+</html>

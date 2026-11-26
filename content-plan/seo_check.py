@@ -14,7 +14,7 @@ from collections import Counter, defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PLAN = json.load(open(os.path.join(ROOT, "content-plan", "plan.json"), encoding="utf-8"))
-SECTIONS = {"blog": {}, "tools": {}, "templates": {}}
+SECTIONS = {"blog": {}, "tools": {}, "templates": {}, "employee-monitoring": {}}
 for _p in PLAN["posts"]:
     SECTIONS[_p.get("section", "blog")][_p["slug"]] = _p
 POSTS = SECTIONS["blog"]
@@ -124,14 +124,16 @@ def words(text):
 
 def check(path, quiet=False):
     rel = os.path.relpath(path, ROOT).replace("\\", "/")
-    m = re.match(r"(blog|features|tools|templates|solutions)/([^/]+)/index\.html$", rel)
+    m = re.match(r"(blog|features|tools|templates|solutions|employee-monitoring)/(?:([^/]+)/)?index\.html$", rel)
     fails, warns = [], []
     if not m:
         return rel, ["path must be <blog|tools|templates|features|solutions>/<slug>/index.html"], [], {}
     kind, slug = m.groups()
+    slug = slug or ""
     plan = (FEATS if kind == "features" else SOLS if kind == "solutions" else SECTIONS[kind]).get(slug)
     listicle = kind in ("tools", "templates")
-    article_kind = kind in ("blog", "tools", "templates")
+    article_kind = kind in ("blog", "tools", "templates", "employee-monitoring")
+    em = kind == "employee-monitoring"
     if not plan:
         return rel, [f"slug '{slug}' is not in content-plan/plan.json"], [], {}
     kw, intent = plan["keyword"], plan["intent"]
@@ -162,7 +164,8 @@ def check(path, quiet=False):
     if not has_kw(md, kw):
         fails.append(f"meta description lacks primary keyword '{kw}'")
 
-    expected = f"https://workzenly.com/{kind}/{slug}/"
+    own_url = f"/{kind}/" + (f"{slug}/" if slug else "")
+    expected = "https://workzenly.com" + own_url
     can = root.find("link", pred=lambda n: n.attrs.get("rel") == "canonical")
     if not can or can.attrs.get("href") != expected:
         fails.append(f"canonical must be {expected}")
@@ -245,6 +248,8 @@ def check(path, quiet=False):
     w = words(text)
     info["words"] = len(w)
     need = LISTICLE_MIN_WORDS[kind] if listicle else (MIN_WORDS[intent] if kind == "blog" else 900)
+    if em:
+        need = {"pillar": 3000, "hub": 1800}.get(plan.get("role"), MIN_WORDS[intent])
     if len(w) < need:
         fails.append(f"{len(w)} words (need ≥ {need} for {intent})")
     first100 = " ".join(w[:100])
@@ -290,7 +295,7 @@ def check(path, quiet=False):
         if any(x.tag in ("nav", "footer") or "related" in x.classes() for x in a.ancestors()):
             continue
         base_ = href.split("#")[0]
-        if (href.startswith(("/blog/", "/features/", "/tools/", "/templates/", "/solutions/")) and base_ != f"/{kind}/{slug}/"
+        if (href.startswith(("/blog/", "/features/", "/tools/", "/templates/", "/solutions/", "/employee-monitoring/")) and base_ != own_url
                 and base_ not in ("/tools/", "/templates/", "/blog/", "/features/", "/solutions/")):
             in_links.add(href.split("#")[0])
     info["internal_links"] = len(in_links)
@@ -353,6 +358,10 @@ def check(path, quiet=False):
                     warns.append("BlogPosting.headline differs from the <h1>")
     if kind == "blog":
         need_types = {"BlogPosting", "BreadcrumbList", "FAQPage"}
+    elif em:
+        need_types = {"BreadcrumbList", "FAQPage"}
+        if not types & {"BlogPosting", "Article", "CollectionPage"}:
+            fails.append("JSON-LD needs a BlogPosting, Article or CollectionPage")
     elif listicle:
         need_types = {"Article", "ItemList", "BreadcrumbList", "FAQPage"}
     else:
@@ -363,7 +372,29 @@ def check(path, quiet=False):
         fails.append("FAQ questions on the page and in FAQPage JSON-LD differ")
 
     # --- tools ---
-    if kind == "blog" and plan.get("tool"):
+    # --- employee monitoring cluster links (pillar -> hubs -> articles, articles -> hub + pillar) ---
+    if em:
+        hrefs = {a.attrs.get("href", "").split("#")[0] for a in main.find_all("a")} if main else set()
+        role = plan.get("role")
+        cluster_pages = [p for p in PLAN["posts"] if p.get("section") == "employee-monitoring"]
+        if role == "pillar":
+            missing = [p["url"] for p in cluster_pages if p.get("role") == "hub" and p["url"] not in hrefs]
+            if missing:
+                fails.append(f"pillar must link every cluster hub; missing {len(missing)}: {missing[:4]}")
+        elif role == "hub":
+            kids = [p["url"] for p in cluster_pages if p.get("role") == "article" and p.get("hub") == own_url]
+            missing = [u for u in kids if u not in hrefs]
+            if missing:
+                fails.append(f"hub must link all its articles; missing {missing}")
+            if "/employee-monitoring/" not in hrefs:
+                fails.append("hub must link the pillar /employee-monitoring/")
+        else:
+            if plan.get("hub") not in hrefs:
+                fails.append(f"article must link its hub {plan.get('hub')}")
+            if "/employee-monitoring/" not in hrefs:
+                fails.append("article must link the pillar /employee-monitoring/")
+
+    if kind in ("blog", "employee-monitoring") and plan.get("tool"):
         if not content.find(cls="tool"):
             fails.append("calculator post needs a working .tool widget")
         if not any(not a.get("src") and a.get("type") != "application/ld+json" and s.strip() for a, s in b.scripts):
@@ -436,7 +467,10 @@ def main(argv):
     args = [a for a in argv if not a.startswith("--")]
     if "--all" in argv:
         args = []
-        for kind in ("blog", "tools", "templates", "features", "solutions"):
+        pil = os.path.join(ROOT, "employee-monitoring", "index.html")
+        if os.path.isfile(pil):
+            args.append(pil)
+        for kind in ("blog", "tools", "templates", "features", "solutions", "employee-monitoring"):
             d = os.path.join(ROOT, kind)
             if os.path.isdir(d):
                 for s in sorted(os.listdir(d)):

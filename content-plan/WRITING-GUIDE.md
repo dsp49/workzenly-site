@@ -111,3 +111,43 @@ for their keyword: complete, current, honest and quick to scan.
    two or three sentences on when and how to use it. Letters and HR forms add the key legal notes (for example,
    at-will language, final paycheck timing varies by state, keep records for the required period) as principles,
    verified on dol.gov or the state labor site, and tell readers to check their state.
+
+## Employee monitoring cluster (/employee-monitoring/)
+
+A semantic cluster of 151 pages: one pillar (`/employee-monitoring/`, keyword "employee monitoring"), 25 cluster
+hubs and 125 articles, all flat under `/employee-monitoring/<slug>/`. plan.json entries have `section:
+"employee-monitoring"`, `role` (pillar, hub, article), `cluster`, and for articles `hub` (the hub URL).
+Copy `content-plan/templates/blog-post.html` and change only what this section needs:
+
+- **Breadcrumbs** (visible and BreadcrumbList JSON-LD): Home › Employee monitoring › <Hub name> › <Article>.
+  Hubs: Home › Employee monitoring › <Hub>. Pillar: Home › Employee monitoring. Nav "Resources" link stays.
+- **JSON-LD**: articles use BlogPosting; hubs and the pillar use CollectionPage (or Article) plus an ItemList of
+  the pages they introduce; all have BreadcrumbList and FAQPage.
+- **Linking (the checker enforces it):** the pillar links all 25 hubs; each hub links all 5 of its articles and
+  the pillar; each article links its hub and the pillar in the body, plus 2–3 sibling articles in the same
+  cluster and at least one article in a related cluster. Use descriptive anchors that contain the target’s
+  keyword. Existing Workzenly pages worth linking where relevant: /blog/time-theft/, /blog/burnout-statistics/,
+  /tools/best-time-and-attendance-software/, /tools/best-employee-time-clock-apps/, /templates/attendance-tracker-templates/.
+- **Hub pages** (≥ 1800 words): define the cluster topic, answer its main question, then one section per article
+  (2–3 sentences and a link), a short comparison table where it helps, FAQ. Show the 5 articles as `.post-grid`
+  cards near the top so readers and Google see the cluster.
+- **Pillar** (≥ 3000 words): the definitive guide to employee monitoring: what it is, types, laws in brief,
+  benefits and risks, how to implement it fairly, how to choose software, then the 25 hubs grouped under 5–6
+  headings as `.post-grid` cards with one-line summaries. FAQ with 6–7 questions.
+- **Articles**: follow the normal intent rules above (informational ≥ 1300 words, transactional ≥ 1000 with real
+  templates or forms in `.template` blocks, commercial ≥ 1500). Commercial "best/free X software" articles
+  follow the listicle honesty rules: verify every product on its own site today, no prices unless published
+  there, no ratings, and say “check the vendor’s site”. Screenshots/logos are optional here; if you use them,
+  capture with `content-plan/capture_tool.py` exactly as in the listicles.
+- **Workzenly honesty rule (important):** Workzenly is time-and-attendance based monitoring: time clock on phone
+  or shared kiosk, GPS and geofencing at clock-in, timesheets, breaks, overtime alerts, attendance reports, PTO,
+  scheduling, payroll, HR documents and an employee app. It does **not** take screenshots, record screens, log
+  keystrokes, track websites or apps, read email, or monitor in stealth. Never imply it does. Where a page is
+  about those methods, explain them neutrally and present Workzenly as the transparent alternative that tracks
+  time, location at clock-in and attendance. The mid-article CTA links the feature page in plan.json `feature`.
+- **Law and facts:** monitoring law changes and varies by state (New York, Connecticut and Delaware notice laws;
+  Illinois BIPA; California CCPA/CPRA for employee data; ECPA and the Stored Communications Act federally; NLRB
+  guidance on surveillance of protected activity). Verify on official sources (state statutes, nlrb.gov, ftc.gov,
+  dol.gov, courts) with WebSearch/WebFetch, cite the agency by name, and soften anything you cannot confirm.
+  Court cases must be real and described accurately (name, court, year, holding). No invented statistics,
+  surveys, customers or case studies; statistics must come from a named primary source with a link.

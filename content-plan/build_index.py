@@ -212,6 +212,10 @@ for s in ("tools", "templates", "blog"):
     if data[s]:
         urls.append((f"/{s}/", "0.8"))
         urls += [(p["url"], "0.7") for p in data[s]]
+# employee-monitoring cluster: only pages marked "published" in plan.json (audited and released)
+for p in PLAN["posts"]:
+    if p.get("section") == "employee-monitoring" and p.get("published") and os.path.isfile(os.path.join(ROOT, p["url"].strip("/"), "index.html")):
+        urls.append((p["url"], {"pillar": "0.9", "hub": "0.8"}.get(p.get("role"), "0.7")))
 # lastmod comes from each page's own JSON-LD dateModified, so a rebuild or a
 # sitewide nav tweak never re-dates old pages. Hubs take the newest date of
 # the pages they list. Bump a page's dateModified only when its content changes.

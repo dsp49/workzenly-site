@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Insider Threat Detection: A Guide for US Employers</title>
+  <meta name="description" content="Insider threat detection explained for US employers: the CISA threat types, how detection works, methods compared, legal limits and five in-depth guides.">
+  <meta name="theme-color" content="#0b0b0b">
+  <link rel="canonical" href="https://workzenly.com/employee-monitoring/insider-threat-detection/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Workzenly">
+  <meta property="og:url" content="https://workzenly.com/employee-monitoring/insider-threat-detection/">
+  <meta property="og:title" content="Insider Threat Detection: A Guide for US Employers">
+  <meta property="og:description" content="Insider threat detection explained for US employers: the CISA threat types, how detection works, methods compared, legal limits and five in-depth guides.">
+  <meta property="og:image" content="https://workzenly.com/og-image.png">
+  <meta property="article:published_time" content="2026-11-26">
+  <meta property="article:section" content="Employee monitoring">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/blog.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "headline": "Insider threat detection: how US employers spot risk from within",
+      "name": "Insider threat detection: how US employers spot risk from within",
+      "description": "Insider threat detection explained for US employers: the CISA threat types, how detection works, methods compared, legal limits and five in-depth guides.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@type": "Organization",
+        "sameAs": [
+          "https://www.linkedin.com/company/workzenly"
+        ],
+        "name": "Workzenly",
+        "url": "https://workzenly.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Workzenly",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://workzenly.com/apple-touch-icon.png"
+        }
+      },
+      "mainEntityOfPage": "https://workzenly.com/employee-monitoring/insider-threat-detection/",
+      "url": "https://workzenly.com/employee-monitoring/insider-threat-detection/",
+      "image": "https://workzenly.com/og-image.png",
+      "keywords": "insider threat detection, insider threat indicators, what is data loss prevention, insider threat program, intentional insider threat, insider threat prevention",
+      "isPartOf": {
+        "@type": "WebPage",
+        "name": "Employee monitoring",
+        "url": "https://workzenly.com/employee-monitoring/"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Insider threat detection guides",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Insider threat indicators",
+          "url": "https://workzenly.com/employee-monitoring/insider-threat-indicators/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "What is data loss prevention",
+          "url": "https://workzenly.com/employee-monitoring/what-is-data-loss-prevention/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Insider threat program",
+          "url": "https://workzenly.com/employee-monitoring/insider-threat-program/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Intentional insider threat",
+          "url": "https://workzenly.com/employee-monitoring/intentional-insider-threat/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Insider threat prevention",
+          "url": "https://workzenly.com/employee-monitoring/insider-threat-prevention/"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://workzenly.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Employee monitoring",
+          "item": "https://workzenly.com/employee-monitoring/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Insider threat detection",
+          "item": "https://workzenly.com/employee-monitoring/insider-threat-detection/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is insider threat detection?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Insider threat detection is the process of spotting when someone with legitimate access to a business, such as an employee, former employee, contractor or vendor, uses that access in a way that could cause harm, intentionally or by mistake. It combines technical signals like unusual downloads and logins with human signals such as reports from coworkers and HR context."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the main types of insider threats?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CISA groups insider threats into unintentional ones, which are negligent or accidental, and intentional ones, also called malicious insiders. It also names collusive threats, where an insider works with an outside party, and third-party threats from contractors and vendors. Most incidents in research studies come from negligence and mistakes rather than malice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do small businesses need insider threat detection software?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most small businesses get more value from basics than from specialist software: access reviews, multi-factor authentication, same-day offboarding, the audit logs already in Microsoft 365 or Google Workspace, and a clear reporting channel. Dedicated data loss prevention or behavior analytics tools make sense once you hold regulated data such as Social Security numbers, health records or card data."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it legal to monitor employees for insider threats?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Generally yes, on company-owned systems and accounts, but notice rules apply in states such as New York, Connecticut and Delaware, and federal labor law protects employees discussing pay and working conditions. California employees also have data rights under the CCPA. Use a written policy, collect acknowledgments and have an employment attorney review your approach."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is insider threat detection different from employee monitoring?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Employee monitoring is the broad practice of tracking work, time, location or activity, often for payroll or productivity. Insider threat detection is a narrower security use that looks for misuse of access or data. A business can do it with access logs and data controls without watching screens or keystrokes."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body data-keyword="insider threat detection" data-intent="informational" data-topic="Employee monitoring">
+
+<header class="nav">
+  <a class="logo" href="/" aria-label="Workzenly home"><img src="/assets/workzenly-logo-sm.png" alt="Workzenly" class="logo__img" width="168" height="52"></a>
+  <nav class="nav__links" aria-label="Main">
+    <a class="link" href="/features/">Features</a>
+    <a class="link" href="/features/scheduling/">Scheduling</a>
+    <a class="link" href="/features/payroll/">Payroll</a>
+    <a class="link" href="/solutions/">Solutions</a>
+    <a class="link" href="/pricing/">Pricing</a>
+    <a class="link" href="/blog/" aria-current="page">Resources</a>
+  </nav>
+  <a class="button button--small" href="/#start">Book a demo</a>
+</header>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="/">Home</a></li>
+    <li><a href="/employee-monitoring/">Employee monitoring</a></li>
+    <li aria-current="page">Insider threat detection</li>
+  </ol>
+</nav>
+
+<main>
+  <header class="post-head">
+    <div class="post-head__text">
+      <h1>Insider threat detection: how US employers spot risk from within</h1>
+      <p class="post-head__lead">How detection works, which methods fit a small business, the legal limits, and five guides that go deeper.</p>
+      <p class="post-meta"><span>By <b>Workzenly team</b></span><span>Updated November 26, 2026</span><span>9 min read</span></p>
+    </div>
+    <aside class="post-head__aside">
+      <strong>Need proof of who signed what?</strong>
+      <p>Workzenly keeps signed confidentiality and monitoring policy acknowledgments in each employee’s folder.</p>
+      <a class="button button--small" href="/features/hr-documents/">See HR documents</a>
+    </aside>
+  </header>
+
+  <div class="post">
+    <nav class="toc" aria-label="On this page">
+      <p class="toc__title">On this page</p>
+      <ol>
+        <li><a href="#definition">What insider threat detection means</a></li>
+        <li><a href="#why">Why it matters for a small business</a></li>
+        <li><a href="#how">How detection works</a></li>
+        <li><a href="#methods">Detection methods compared</a></li>
+        <li><a href="#indicators">Insider threat indicators</a></li>
+        <li><a href="#dlp">What is data loss prevention</a></li>
+        <li><a href="#program">Building an insider threat program</a></li>
+        <li><a href="#intentional">The intentional insider threat</a></li>
+        <li><a href="#prevention">Insider threat prevention</a></li>
+        <li><a href="#limits">Legal and fairness limits</a></li>
+        <li><a href="#workzenly">Where Workzenly fits</a></li>
+        <li><a href="#faq">Frequently asked questions</a></li>
+      </ol>
+    </nav>
+
+    <article class="prose">
+      <div class="summary">
+        <p class="summary__title">Quick answer</p>
+        <ul>
+          <li>Insider threat detection spots misuse of legitimate access by employees, former staff, contractors or vendors, whether deliberate or accidental.</li>
+          <li>It needs both technical signals (logins, data movement) and human signals (HR context, reports), followed by fair triage.</li>
+          <li>For a small business, access reviews, offboarding, built-in audit logs and a reporting channel do more than heavy surveillance tools.</li>
+        </ul>
+      </div>
+
+      <p><strong>Insider threat detection</strong> is the work of noticing, early, when someone who already has legitimate access to your business (an employee, a former employee, a contractor or a vendor) is using that access in a way that could hurt the company, whether on purpose or by mistake. It combines technical signals, such as unusual file downloads or logins at odd hours, with human signals, such as a manager noticing that a resigning employee is copying customer lists. This hub explains how detection works in a US small or mid-sized business, what it can and cannot tell you, and where each of the five guides in this cluster fits.</p>
+
+      <div class="post-grid" style="padding:0;margin:28px 0;grid-template-columns:repeat(auto-fill,minmax(210px,1fr))">
+        <a class="post-card" href="/employee-monitoring/insider-threat-indicators/"><div><span class="post-card__topic">Warning signs</span><b>Insider threat indicators</b></div><p>Behavioral, digital and access signals, and what each one does and does not prove.</p></a>
+        <a class="post-card" href="/employee-monitoring/what-is-data-loss-prevention/"><div><span class="post-card__topic">Technology</span><b>What is data loss prevention?</b></div><p>How DLP tools spot sensitive data leaving, and when a small business needs one.</p></a>
+        <a class="post-card" href="/employee-monitoring/insider-threat-program/"><div><span class="post-card__topic">Program</span><b>Insider threat program</b></div><p>Who must have one, the core parts, and a lean version for private employers.</p></a>
+        <a class="post-card" href="/employee-monitoring/intentional-insider-threat/"><div><span class="post-card__topic">Malicious insiders</span><b>Intentional insider threat</b></div><p>Motives, real US cases, and the legal tools employers have afterward.</p></a>
+        <a class="post-card" href="/employee-monitoring/insider-threat-prevention/"><div><span class="post-card__topic">Controls</span><b>Insider threat prevention</b></div><p>Access, offboarding, policy and culture controls that stop most incidents.</p></a>
+      </div>
+
+      <h2 id="definition">What insider threat detection means</h2>
+      <p>The Cybersecurity and Infrastructure Security Agency (CISA) defines an insider as <a href="https://www.cisa.gov/topics/physical-security/insider-threat-mitigation/defining-insider-threats" target="_blank" rel="noopener">any person who has or had authorized access to or knowledge of an organization’s resources</a>, including its people, facilities, information, equipment and networks. An insider threat is the potential for that person to use their access or knowledge, knowingly or not, to harm the organization.</p>
+      <p>Two words in that definition matter for detection. <em>Has or had</em> means former employees count, which is why some incidents surface only after someone leaves. <em>Knowingly or not</em> means most insider incidents are not villains. CISA splits insider threats into types:</p>
+      <ul>
+        <li><strong>Negligent:</strong> people who know the rules and ignore them, such as sharing a password or emailing payroll files to a personal account to work from home.</li>
+        <li><strong>Accidental:</strong> honest mistakes, such as sending a spreadsheet of Social Security numbers to the wrong “Mike.”</li>
+        <li><strong>Intentional (malicious):</strong> people who act to harm the organization for personal gain or a grievance. Our guide to the <a href="/employee-monitoring/intentional-insider-threat/">intentional insider threat</a> covers this group in depth.</li>
+        <li><strong>Collusive:</strong> insiders working with an outside party, often for fraud or theft.</li>
+        <li><strong>Third-party:</strong> contractors and vendors with some access who are not employees.</li>
+      </ul>
+      <p>Detection, in plain terms, is the process by which a person who may pose a risk comes to the attention of someone who can act. CISA describes it as needing <a href="https://www.cisa.gov/topics/physical-security/insider-threat-mitigation/detecting-and-identifying-insider-threats" target="_blank" rel="noopener">both human and technological elements</a>. A business that relies only on software misses context, and a business that relies only on gut feel misses evidence.</p>
+
+      <h2 id="why">Why it matters for a US small business</h2>
+      <p>Large companies have security teams. A 40-person dental group or a regional HVAC company usually has an office manager, an outside IT provider and an owner who does payroll on Sunday night. That makes insider risk easier to miss, not smaller.</p>
+      <p>The research is mostly about larger organizations, but the pattern is consistent. Verizon’s <a href="https://www.verizon.com/about/news/2025-data-breach-investigations-report" target="_blank" rel="noopener">2025 Data Breach Investigations Report</a> found that the human element was involved in roughly 60% of breaches, and that breaches involving a third party doubled to 30%. The Ponemon Institute’s <a href="https://ponemon.dtex.ai/" target="_blank" rel="noopener">2026 Cost of Insider Risks Global Report</a>, sponsored by the insider-risk vendor DTEX, puts the average annual cost of insider risk at about $19.5 million per organization in its sample, with negligent, non-malicious behavior the largest share. Those are big-company numbers from a vendor-sponsored study, so treat them as direction, not a forecast for your business. The direction is clear: most insider losses come from ordinary people with ordinary access.</p>
+      <p>For a small employer, the realistic risks look like this: a bookkeeper who quietly adds a fake vendor, a departing sales rep who exports the CRM, a shift lead who shares the POS manager code, a contractor whose login still works three months after the job ended, and an employee who clicks a phishing link that hands an attacker their access.</p>
+
+      <h2 id="how">How insider threat detection works</h2>
+      <p>Every detection approach compares what someone is doing with what is normal for their role, then raises a flag when the gap is large enough to look at. The signals come from four places.</p>
+      <ol>
+        <li><strong>Access and identity logs.</strong> Who logged in, from where, when, and to what. Logins at 2 a.m. from a new country, or a payroll clerk opening the engineering drive, stand out. Our guide to <a href="/employee-monitoring/employee-login-tracking/">employee login tracking</a> explains what these logs show.</li>
+        <li><strong>Data movement.</strong> Large downloads, uploads to personal cloud storage, files sent to personal email, or USB copies. Data loss prevention (DLP) tools watch for this.</li>
+        <li><strong>Behavior analytics.</strong> User and entity behavior analytics (UEBA) tools build a baseline for each account and score deviations. They catch slow changes that a fixed rule misses, and they produce false positives that need a human to review.</li>
+        <li><strong>Human and HR signals.</strong> A resignation, a demotion, a serious grievance, a disciplinary case, or a coworker’s report. These do not mean someone is a threat, but they explain why a technical flag deserves a closer look.</li>
+      </ol>
+      <p>A good process then <em>triages</em>: most flags have innocent explanations (a quarter-end report, a new project, a manager who asked for the file). Only a small share should reach HR or legal. The guide to <a href="/employee-monitoring/insider-threat-indicators/">insider threat indicators</a> lists the common signals with the innocent explanation next to each one, so you can avoid accusing people on thin evidence.</p>
+
+      <h2 id="methods">Detection methods compared</h2>
+      <p>No single tool covers everything. The table compares the main methods on what they catch and what they cost in privacy and effort.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Method</th><th>What it catches</th><th>Privacy impact</th><th>Fit for a small business</th></tr></thead>
+          <tbody>
+            <tr><td>Access reviews and offboarding checks</td><td>Orphaned accounts, excess permissions, ex-staff access</td><td>Low</td><td>Essential, mostly process</td></tr>
+            <tr><td>Login and audit logs (Microsoft 365, Google Workspace, payroll, CRM)</td><td>Odd login times and places, mass exports, admin changes</td><td>Low to moderate</td><td>Usually already included in your plan</td></tr>
+            <tr><td>Data loss prevention (DLP)</td><td>Sensitive data sent by email, uploaded or copied</td><td>Moderate, content is scanned</td><td>Worth it if you hold SSNs, health or card data</td></tr>
+            <tr><td>UEBA and insider-risk platforms</td><td>Gradual or unusual behavior across systems</td><td>Higher, broad activity data</td><td>Mostly mid-size and regulated firms</td></tr>
+            <tr><td>Screen, keystroke or full activity capture</td><td>Detailed evidence of what was on screen or typed</td><td>High</td><td>Rarely proportionate; strong notice and legal review needed</td></tr>
+            <tr><td>Reporting channel and trained managers</td><td>Concerning behavior, grievances, coercion, fraud tips</td><td>Low</td><td>Essential, costs little</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Notice that the two cheapest rows, access hygiene and a reporting channel, are also the two that matter most for a small team. Full screen or keystroke capture sits at the far end of the privacy scale; our explainer on <a href="/employee-monitoring/keystroke-logging/">keystroke logging</a> covers why it carries legal and morale risk.</p>
+
+      <aside class="cta-inline" aria-label="See Workzenly HR documents">
+        <div>
+          <p class="cta-inline__title">Keep every signed policy where you can find it</p>
+          <p>When an incident happens, the first question is what the employee agreed to. Workzenly files signed confidentiality, acceptable use and monitoring acknowledgments in each person’s folder, searchable by name.</p>
+        </div>
+        <a class="cta-inline__btn" href="/features/hr-documents/">See HR documents</a>
+      </aside>
+
+      <h2 id="indicators">Insider threat indicators</h2>
+      <p>Indicators are the observable signals that make a person or account worth a second look: downloading far more than usual, accessing systems outside the job, disabling security tools, working unusual hours without a reason, expressing serious grievances, or showing sudden unexplained wealth. No single indicator proves anything, and several are common among loyal, overworked employees.</p>
+      <p>Read the full guide to <a href="/employee-monitoring/insider-threat-indicators/">insider threat indicators and warning signs</a> for a table of signals, innocent explanations and proportionate responses.</p>
+
+      <h2 id="dlp">What is data loss prevention</h2>
+      <p>Data loss prevention is a category of tools and policies that identify sensitive data (Social Security numbers, card numbers, health records, source code) and watch it in use, in motion and at rest, then log, warn, block or encrypt when it moves where it should not. DLP is often the first technical insider control a small business adds, because Microsoft 365 and Google Workspace include some DLP features in certain plans.</p>
+      <p>Our guide answering <a href="/employee-monitoring/what-is-data-loss-prevention/">what is data loss prevention</a> explains the types of DLP, example rules and how to roll it out without drowning in alerts.</p>
+
+      <h2 id="program">Building an insider threat program</h2>
+      <p>An insider threat program is the people, policies and process that turn detection into fair decisions. Federal agencies with classified access must run one under Executive Order 13587, and cleared defense contractors must run one under the National Industrial Security Program rules in 32 CFR Part 117. Private employers are not generally required to, but the same structure works at small scale: a named owner, a small cross-functional group (HR, IT, legal or an outside advisor), written policies, training, a reporting channel and a response playbook.</p>
+      <p>See the <a href="/employee-monitoring/insider-threat-program/">insider threat program</a> guide for the components and a lean 90-day version.</p>
+
+      <h2 id="intentional">The intentional insider threat</h2>
+      <p>Intentional, or malicious, insiders act on purpose: stealing trade secrets before joining a competitor, committing payroll or vendor fraud, sabotaging systems after a dispute, or leaking information. CISA notes that people who move toward harmful acts usually do so through a deliberate decision, not on impulse, which is why there is often a window in which warning signs are visible.</p>
+      <p>The <a href="/employee-monitoring/intentional-insider-threat/">intentional insider threat</a> guide walks through motives, real US court cases and the legal tools employers can use after the fact.</p>
+
+      <h2 id="prevention">Insider threat prevention</h2>
+      <p>Prevention reduces how much damage any one person can do, whatever their intent. The core controls are least-privilege access, separation of duties for money, multi-factor authentication, same-day offboarding, signed confidentiality and acceptable use policies, short annual training and a culture in which people report mistakes early. Prevention is cheaper than detection and far less intrusive.</p>
+      <p>Our guide to <a href="/employee-monitoring/insider-threat-prevention/">insider threat prevention</a> turns these into a checklist sized for a small business, including an offboarding list.</p>
+
+      <h2 id="limits">Legal and fairness limits on detection</h2>
+      <p>Detection involves watching employees, so US employment and privacy law applies. A few points shape any program:</p>
+      <ul>
+        <li><strong>Notice.</strong> New York, Connecticut and Delaware require employers to give notice of electronic monitoring, and other states have their own rules. Our overview of <a href="/employee-monitoring/employee-monitoring-laws/">employee monitoring laws</a> covers the federal and state picture.</li>
+        <li><strong>Labor law.</strong> The National Labor Relations Act protects employees who discuss pay and conditions together, so monitoring must not target protected activity. The NLRB’s acting general counsel <a href="https://www.nlrb.gov/news-outreach/news-story/gc-25-05-rescission-of-certain-general-counsel-memoranda" target="_blank" rel="noopener">rescinded an earlier memo on electronic surveillance in February 2025</a>, but the underlying statute still applies.</li>
+        <li><strong>Employee data.</strong> California employees have privacy rights under the CCPA as amended by the CPRA, including a right to know what personal information is collected about them.</li>
+        <li><strong>Fair treatment.</strong> Indicators must be applied to behavior and access, never to age, race, religion, national origin, disability or other protected traits.</li>
+      </ul>
+      <p>Transparency helps on all four fronts. Tell employees what is logged and why, put it in a written policy, collect signed acknowledgments, and keep detection focused on company systems and company data. Our guide on <a href="/employee-monitoring/transparent-vs-stealth-monitoring/">transparent vs stealth monitoring</a> explains why hidden monitoring usually backfires.</p>
+
+      <h2 id="workzenly">Where Workzenly fits</h2>
+      <p>Workzenly is not an insider threat detection tool. It does not take screenshots, record screens, log keystrokes, track websites or apps, read email or monitor in stealth. What it does is keep two of the records an insider threat process depends on clean and in one place.</p>
+      <ul>
+        <li><strong>HR documents:</strong> signed confidentiality, acceptable use and monitoring policy acknowledgments stored in each employee’s folder, with access set by permission, so you can show who agreed to what and when.</li>
+        <li><strong>Time and attendance:</strong> clock-in records from a phone or shared kiosk, with GPS and geofencing at clock-in when you turn it on, so you can tell whether a 2 a.m. login happened during a scheduled shift. Our <a href="/employee-monitoring/">employee monitoring guide</a> explains this transparent, time-based approach in full.</li>
+      </ul>
+
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq-list">
+        <details><summary>What is insider threat detection?</summary><p>Insider threat detection is the process of spotting when someone with legitimate access to a business, such as an employee, former employee, contractor or vendor, uses that access in a way that could cause harm, intentionally or by mistake. It combines technical signals like unusual downloads and logins with human signals such as reports from coworkers and HR context.</p></details>
+        <details><summary>What are the main types of insider threats?</summary><p>CISA groups insider threats into unintentional ones, which are negligent or accidental, and intentional ones, also called malicious insiders. It also names collusive threats, where an insider works with an outside party, and third-party threats from contractors and vendors. Most incidents in research studies come from negligence and mistakes rather than malice.</p></details>
+        <details><summary>Do small businesses need insider threat detection software?</summary><p>Most small businesses get more value from basics than from specialist software: access reviews, multi-factor authentication, same-day offboarding, the audit logs already in Microsoft 365 or Google Workspace, and a clear reporting channel. Dedicated data loss prevention or behavior analytics tools make sense once you hold regulated data such as Social Security numbers, health records or card data.</p></details>
+        <details><summary>Is it legal to monitor employees for insider threats?</summary><p>Generally yes, on company-owned systems and accounts, but notice rules apply in states such as New York, Connecticut and Delaware, and federal labor law protects employees discussing pay and working conditions. California employees also have data rights under the CCPA. Use a written policy, collect acknowledgments and have an employment attorney review your approach.</p></details>
+        <details><summary>How is insider threat detection different from employee monitoring?</summary><p>Employee monitoring is the broad practice of tracking work, time, location or activity, often for payroll or productivity. Insider threat detection is a narrower security use that looks for misuse of access or data. A business can do it with access logs and data controls without watching screens or keystrokes.</p></details>
+      </div>
+
+      <aside class="cta-inline cta-inline--quiet" aria-label="Book a demo">
+        <div>
+          <p class="cta-inline__title">See Workzenly with your own team</p>
+          <p>We will show you HR documents, time clock records and permissions on a 30-minute call.</p>
+        </div>
+        <a class="cta-inline__btn" href="/#start">Book a demo</a>
+      </aside>
+
+      <div class="byline">
+        <span class="byline__mark" aria-hidden="true">W</span>
+        <p>Written by the Workzenly team, who build time clock, scheduling, PTO, payroll and HR document software for US businesses. This guide is general information, not legal or security advice. Federal, state and local rules change; confirm current requirements with an employment attorney and a qualified security professional.</p>
+      </div>
+    </article>
+  </div>
+
+  <section class="related" aria-labelledby="related-title">
+    <h2 id="related-title">Keep reading</h2>
+    <div class="related__list">
+      <a class="related__item" href="/employee-monitoring/suspicious-activity-monitoring/"><b>Suspicious activity monitoring</b><span>Monitoring features</span></a>
+      <a class="related__item" href="/employee-monitoring/employee-monitoring-for-data-security/"><b>Employee monitoring for data security</b><span>Benefits</span></a>
+      <a class="related__item" href="/employee-monitoring/employee-monitoring-policy/"><b>Employee monitoring policy</b><span>Policies</span></a>
+    </div>
+  </section>
+
+  <section class="close-cta" aria-labelledby="close-title">
+    <h2 id="close-title">Run time, schedules and pay in one place</h2>
+    <div class="close-cta__side">
+      <p>Workzenly handles time clocks, schedules, PTO, payroll and HR documents for employers, and gives every employee one app for all of it.</p>
+      <a class="button" href="/#start">Book a demo</a>
+    </div>
+  </section>
+</main>
+
+<footer class="simple-foot">
+  <div class="simple-foot__brand"><a class="logo" href="/" aria-label="Workzenly home"><img src="/assets/workzenly-logo-sm.png" alt="Workzenly" class="logo__img" width="168" height="52" loading="lazy"></a><p>© <span id="year">2026</span> Workzenly</p></div>
+  <nav aria-label="Footer">
+    <a href="/features/time-clock/">Time clock</a>
+    <a href="/features/scheduling/">Scheduling</a>
+    <a href="/features/payroll/">Payroll</a>
+    <a href="/features/pto/">PTO</a>
+    <a href="/solutions/">Solutions</a>
+    <a href="/tools/">Best tools</a>
+    <a href="/templates/">Free templates</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/blog/">Guides</a>
+  </nav>
+  <p><a href="mailto:info@workzenly.com">info@workzenly.com</a> · <a href="https://www.linkedin.com/company/workzenly" target="_blank" rel="noopener">LinkedIn</a></p>
+</footer>
+
+<script src="/blog.js" defer></script>
+</body>
+</html>
