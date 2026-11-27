@@ -535,3 +535,24 @@ details[open] .plus::after { transform: rotate(0deg); }
   .foot__statement { grid-column: 1 / -1; }
   .foot__statement p:first-child { font-size: 19px; }
 }
+
+/* Header actions: sign up + demo */
+.nav__cta { justify-self: end; display: flex; align-items: center; gap: 22px; font-size: 15px; font-weight: 500; }
+.nav__cta .link { white-space: nowrap; }
+@media (max-width: 760px) { .nav__cta { gap: 14px; } }
+
+/* Lead forms (sign up, demo) */
+[data-ui] .dialog__input--area { height: auto; min-height: 104px; padding: 12px 14px; resize: vertical; line-height: 1.45; }
+[data-ui] .dialog__req { color: var(--accent); }
+[data-ui] .dialog__hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+[data-ui] .dialog__btn:disabled { opacity: 0.6; cursor: progress; }
+[data-ui] .dialog__status { margin-top: 12px; font-size: 13px; text-align: center; color: #a8a8a8; min-height: 1em; }
+[data-ui] .dialog__status.is-error { color: #ff9b8a; }
+[data-ui] .dialog__done p:not(.dialog__title) { font-size: 16px; line-height: 1.55; color: #d6d6d2; }
+.lead-page { margin-top: 0; min-height: calc(100svh - 70px); }
+.lead-page .start__text { align-self: center; }
+.lead-page__points { margin-top: 32px; display: grid; gap: 12px; font-size: 17px; color: #d6d6d2; }
+.lead-page__points li { padding-left: 26px; position: relative; }
+.lead-page__points li::before { content: ""; position: absolute; left: 0; top: 0.55em; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
+.lead-page__switch { margin-top: 28px; font-size: 15px; color: var(--muted); }
+.lead-page__switch a { color: var(--ink); }

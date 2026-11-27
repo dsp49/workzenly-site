@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leads | Workzenly admin</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0b0b0b">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <style>
+    .adm { padding: 32px var(--margin) 80px; }
+    .adm h1 { font-size: clamp(36px, 4vw, 56px); }
+    .adm__bar { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    .adm__bar input, .adm__bar select { height: 42px; padding: 0 14px; border-radius: 8px; background: #181818; border: 1px solid #333; }
+    .adm__bar input { width: min(360px, 100%); }
+    .adm__bar button { height: 42px; padding: 0 18px; border-radius: 999px; border: 1px solid #333; background: #181818; cursor: pointer; font-weight: 600; }
+    .adm__bar button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+    .adm__msg { margin-top: 16px; color: var(--muted); font-size: 14px; min-height: 1.2em; }
+    .adm__msg.err { color: #ff9b8a; }
+    .adm__stats { margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap; }
+    .adm__stat { background: var(--surface); border-radius: 8px; padding: 14px 18px; min-width: 140px; }
+    .adm__stat b { display: block; font-size: 28px; font-variant-numeric: tabular-nums; }
+    .adm__stat span { color: var(--muted); font-size: 13px; }
+    .adm__wrap { margin-top: 20px; overflow-x: auto; border: 1px solid #262626; border-radius: 10px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #222; vertical-align: top; }
+    th { position: sticky; top: 0; background: #141414; color: var(--muted); font-weight: 500; white-space: nowrap; }
+    td { max-width: 320px; overflow-wrap: anywhere; }
+    td.nowrap { white-space: nowrap; }
+    .tag { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; background: #26301a; color: var(--accent); }
+    .tag--demo { background: #1d2633; color: #9cc8fa; }
+  </style>
+</head>
+<body>
+<main class="adm">
+  <h1>Sign-ups and demo requests</h1>
+  <form class="adm__bar" id="auth">
+    <label class="visually-hidden" for="token">Admin token</label>
+    <input id="token" type="password" placeholder="Admin token" autocomplete="current-password" required>
+    <select id="type" aria-label="Show">
+      <option value="">All</option>
+      <option value="signup">Sign-ups</option>
+      <option value="demo">Demo requests</option>
+    </select>
+    <button class="primary" type="submit">Load</button>
+    <button type="button" id="csv">Download CSV</button>
+    <button type="button" id="logout">Forget token</button>
+  </form>
+  <p class="adm__msg" id="msg" role="status"></p>
+  <div class="adm__stats" id="stats" hidden></div>
+  <div class="adm__wrap" id="wrap" hidden>
+    <table>
+      <thead><tr><th>When (UTC)</th><th>Type</th><th>Name</th><th>Email</th><th>Company</th><th>Phone</th><th>Team size</th><th>Plan / role</th><th>Message</th><th>Page</th><th>Country</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+</main>
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const KEY = 'wz-admin-token';
+  $('token').value = sessionStorage.getItem(KEY) || '';
+  const msg = (t, err) => { $('msg').textContent = t; $('msg').classList.toggle('err', !!err); };
+  const qs = (extra) => {
+    const p = new URLSearchParams(extra || {});
+    if ($('type').value) p.set('type', $('type').value);
+    return p.toString();
+  };
+  const call = async (extra) => {
+    const token = $('token').value.trim();
+    if (!token) throw new Error('Enter the admin token.');
+    sessionStorage.setItem(KEY, token);
+    const res = await fetch('/api/leads?' + qs(extra), { headers: { authorization: 'Bearer ' + token } });
+    if (!res.ok) {
+      const out = await res.json().catch(() => ({}));
+      throw new Error(out.error || 'Request failed (' + res.status + ').');
+    }
+    return res;
+  };
+  const cell = (text, cls) => { const td = document.createElement('td'); if (cls) td.className = cls; td.textContent = text || ''; return td; };
+
+  const load = async () => {
+    msg('Loading…');
+    try {
+      const { leads } = await (await call()).json();
+      const rows = $('rows'); rows.textContent = '';
+      for (const l of leads) {
+        const tr = document.createElement('tr');
+        tr.append(cell(l.created_at.replace('T', ' ').replace('Z', ''), 'nowrap'));
+        const t = cell(''); const tag = document.createElement('span');
+        tag.className = 'tag' + (l.type === 'demo' ? ' tag--demo' : ''); tag.textContent = l.type === 'demo' ? 'Demo' : 'Sign-up';
+        t.append(tag); tr.append(t);
+        const em = cell(''); const a = document.createElement('a'); a.href = 'mailto:' + l.email; a.textContent = l.email; em.append(a);
+        tr.append(cell(l.name), em, cell(l.company), cell(l.phone, 'nowrap'), cell(l.team_size, 'nowrap'),
+          cell(l.plan || l.role), cell(l.message), cell(l.page), cell(l.country));
+        rows.append(tr);
+      }
+      const s = leads.filter((l) => l.type === 'signup').length;
+      $('stats').innerHTML = '';
+      [['Total', leads.length], ['Sign-ups', s], ['Demo requests', leads.length - s]].forEach(([k, v]) => {
+        const d = document.createElement('div'); d.className = 'adm__stat';
+        const b = document.createElement('b'); b.textContent = v; const sp = document.createElement('span'); sp.textContent = k;
+        d.append(b, sp); $('stats').append(d);
+      });
+      $('stats').hidden = false; $('wrap').hidden = !leads.length;
+      msg(leads.length ? '' : 'No submissions yet.');
+    } catch (e) { msg(e.message, true); }
+  };
+
+  $('auth').addEventListener('submit', (e) => { e.preventDefault(); load(); });
+  $('type').addEventListener('change', () => { if ($('token').value) load(); });
+  $('csv').addEventListener('click', async () => {
+    try {
+      const blob = await (await call({ format: 'csv' })).blob();
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'workzenly-leads-' + new Date().toISOString().slice(0, 10) + '.csv';
+      a.click(); URL.revokeObjectURL(a.href);
+    } catch (e) { msg(e.message, true); }
+  });
+  $('logout').addEventListener('click', () => { sessionStorage.removeItem(KEY); $('token').value = ''; msg('Token forgotten.'); });
+  if ($('token').value) load();
+})();
+</script>
+</body>
+</html>

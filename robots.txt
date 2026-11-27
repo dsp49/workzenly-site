@@ -1,5 +1,8 @@
 User-agent: *
 Allow: /
 Disallow: /content-plan/
+Disallow: /admin/
+Disallow: /api/
+Disallow: /thanks/
 
 Sitemap: https://workzenly.com/sitemap.xml

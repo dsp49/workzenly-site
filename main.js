@@ -90,17 +90,6 @@
   }
 
   /* ---------- Start: the form opens a filled-in email ---------- */
-  $('#start-form')?.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const f = e.currentTarget;
-    const company = f.company.value.trim() || 'my company';
-    const side = f.querySelector('input[name="side"]:checked')?.value || 'an employer';
-    const size = f.size.value;
-    const subject = `Workzenly demo for ${company}`;
-    const body = `Hello Workzenly,\n\nI would like a demo.\n\nCompany: ${company}\nI am: ${side}\nTeam size: ${size}\n\nThank you.`;
-    location.href = `mailto:info@workzenly.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-  });
-
   /* ---------- Reveals, staggered inside each section ---------- */
   $$('main section, footer').forEach((sec) => {
     $$('.reveal', sec).forEach((el, i) => el.style.setProperty('--d', `${Math.min(i, 6) * 80}ms`));

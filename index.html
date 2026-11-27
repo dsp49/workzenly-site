@@ -119,7 +119,7 @@
     <a class="link" href="/pricing/">Pricing</a>
     <a class="link" href="/blog/">Resources</a>
   </nav>
-  <a class="button button--small" href="#start">Book a demo</a>
+  <div class="nav__cta"><a class="link" href="/signup/">Sign up</a><a class="button button--small" href="#start">Book a demo</a></div>
 </header>
 
 <main class="fp" id="top">
@@ -571,24 +571,31 @@
       <h2 id="start-title" class="reveal">Start with<br> your team</h2>
       <p class="reveal">Tell us who you are and we will set up a demo workspace with your company name before the call.</p>
     </div>
-    <form class="dialog reveal" data-ui id="start-form">
+    <form class="dialog reveal" data-ui id="start-form" data-lead="demo" action="/api/lead" method="post">
       <p class="dialog__title">Name your workspace</p>
+      <input type="hidden" name="type" value="demo">
+      <div class="dialog__hp" aria-hidden="true"><label for="start-website">Leave this empty</label><input id="start-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
       <label class="dialog__label" for="company">Company name</label>
-      <input class="dialog__input" id="company" name="company" type="text" value="Northfield Coffee" autocomplete="organization">
+      <input class="dialog__input" id="company" name="company" type="text" placeholder="Northfield Coffee" maxlength="160" autocomplete="organization">
+      <label class="dialog__label" for="start-name">Full name <span class="dialog__req">*</span></label>
+      <input class="dialog__input" id="start-name" name="name" type="text" required maxlength="120" autocomplete="name">
+      <label class="dialog__label" for="start-email">Work email <span class="dialog__req">*</span></label>
+      <input class="dialog__input" id="start-email" name="email" type="email" required maxlength="200" autocomplete="email">
       <p class="dialog__label" id="side-label">I am</p>
       <div class="dialog__seg" role="radiogroup" aria-labelledby="side-label">
-        <label><input type="radio" name="side" value="an employer" checked><span>Hiring people</span></label>
-        <label><input type="radio" name="side" value="an employee"><span>Working somewhere</span></label>
+        <label><input type="radio" name="role" value="employer" checked><span>Hiring people</span></label>
+        <label><input type="radio" name="role" value="employee"><span>Working somewhere</span></label>
       </div>
       <label class="dialog__label" for="size">Team size</label>
-      <select class="dialog__input" id="size" name="size">
-        <option>1–10 people</option>
-        <option selected>11–50 people</option>
-        <option>51–200 people</option>
+      <select class="dialog__input" id="size" name="team_size">
+        <option>1-10 people</option>
+        <option selected>11-50 people</option>
+        <option>51-200 people</option>
         <option>More than 200</option>
       </select>
       <button class="dialog__btn" type="submit">Book a demo</button>
-      <p class="dialog__note">Opens an email to our team with these details filled in.</p>
+      <p class="dialog__status" aria-live="polite"></p>
+      <p class="dialog__note">Prefer to start now? <a href="/signup/">Sign up</a></p>
     </form>
   </section>
 
@@ -621,9 +628,11 @@
       <nav aria-label="Resources"><h2>Resources</h2><ul>
         <li><a href="/features/">All features</a></li>
         <li><a href="/pricing/">Pricing</a></li>
+        <li><a href="/signup/">Sign up</a></li>
         <li><a href="/blog/">Blog</a></li>
         <li><a href="/tools/">Software comparisons</a></li>
         <li><a href="/templates/">Free templates</a></li>
+        <li><a href="/signup/">Sign up</a></li>
         <li><a href="#start">Book a demo</a></li>
         <li><a href="mailto:info@workzenly.com">info@workzenly.com</a></li>
         <li><a href="https://www.linkedin.com/company/workzenly" target="_blank" rel="noopener">LinkedIn</a></li>
@@ -634,6 +643,7 @@
 </footer>
 
 <script src="/main.js"></script>
+<script src="/lead.js" defer></script>
 <script src="/feature.js" defer></script>
 </body>
 </html>

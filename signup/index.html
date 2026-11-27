@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign Up for Workzenly: Time Clock, Scheduling, PTO and Payroll</title>
+  <meta name="description" content="Sign up for Workzenly: time clocks, schedules, PTO and payroll for US employers, with one app for every employee. Plans from $29 a month.">
+  <meta name="theme-color" content="#0b0b0b">
+  <link rel="canonical" href="https://workzenly.com/signup/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Workzenly">
+  <meta property="og:url" content="https://workzenly.com/signup/">
+  <meta property="og:title" content="Sign Up for Workzenly: Time Clock, Scheduling, PTO and Payroll">
+  <meta property="og:description" content="Sign up for Workzenly: time clocks, schedules, PTO and payroll for US employers, with one app for every employee. Plans from $29 a month.">
+  <meta property="og:image" content="https://workzenly.com/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/blog.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="logo" href="/" aria-label="Workzenly home"><img src="/assets/workzenly-logo-sm.png" alt="Workzenly" class="logo__img" width="168" height="52"></a>
+  <nav class="nav__links" aria-label="Main">
+    <a class="link" href="/features/">Features</a>
+    <a class="link" href="/features/scheduling/">Scheduling</a>
+    <a class="link" href="/features/payroll/">Payroll</a>
+    <a class="link" href="/solutions/">Solutions</a>
+    <a class="link" href="/pricing/">Pricing</a>
+    <a class="link" href="/blog/">Resources</a>
+  </nav>
+  <div class="nav__cta"><a class="link" href="/signup/">Sign up</a><a class="button button--small" href="/demo/">Book a demo</a></div>
+</header>
+
+<main>
+  <section class="start lead-page" aria-labelledby="signup-title">
+    <div class="start__text">
+      <h1 id="signup-title" style="font-size:clamp(48px,6vw,96px);line-height:.92">Sign up for Workzenly</h1>
+      <p>Create your Workzenly workspace. We will email you to finish setup and import your team.</p>
+      <ul class="lead-page__points">
+        <li>Time clock, schedules, PTO and payroll in one place</li>
+        <li>One app for every employee</li>
+        <li>Plans from $29 a month, 20% off with annual billing</li>
+      </ul>
+      <p class="lead-page__switch">Want a walkthrough first? <a href="/demo/">Book a demo</a></p>
+    </div>
+    <form class="dialog" data-ui data-lead="signup" action="/api/lead" method="post">
+      <p class="dialog__title">Create your workspace</p>
+      <input type="hidden" name="type" value="signup">
+      <div class="dialog__hp" aria-hidden="true"><label for="signup-website">Leave this empty</label><input id="signup-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+      <label class="dialog__label" for="signup-name">Full name <span class="dialog__req">*</span></label>
+      <input class="dialog__input" id="signup-name" name="name" type="text" required maxlength="120" autocomplete="name">
+      <label class="dialog__label" for="signup-email">Work email <span class="dialog__req">*</span></label>
+      <input class="dialog__input" id="signup-email" name="email" type="email" required maxlength="200" autocomplete="email">
+      <label class="dialog__label" for="signup-company">Company name <span class="dialog__req">*</span></label>
+      <input class="dialog__input" id="signup-company" name="company" type="text" maxlength="160" autocomplete="organization" required>
+      <label class="dialog__label" for="signup-phone">Phone (optional)</label>
+      <input class="dialog__input" id="signup-phone" name="phone" type="tel" maxlength="40" autocomplete="tel">
+      <label class="dialog__label" for="signup-size">Team size</label>
+      <select class="dialog__input" id="signup-size" name="team_size">
+        <option value="">Choose one</option>
+        <option>1-10 people</option>
+        <option>11-50 people</option>
+        <option>51-200 people</option>
+        <option>More than 200</option>
+      </select>
+      <label class="dialog__label" for="signup-plan">Plan</label>
+      <select class="dialog__input" id="signup-plan" name="plan">
+        <option value="not-sure">Not sure yet</option>
+        <option value="starter">Starter: $29/month + $4 per employee</option>
+        <option value="plus">Plus: $49/month + $6 per employee</option>
+        <option value="complete">Complete: $89/month + $9 per employee</option>
+      </select>
+      <button class="dialog__btn" type="submit">Sign up</button>
+      <p class="dialog__status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+
+<footer class="simple-foot">
+  <div class="simple-foot__brand"><a class="logo" href="/" aria-label="Workzenly home"><img src="/assets/workzenly-logo-sm.png" alt="Workzenly" class="logo__img" width="168" height="52" loading="lazy"></a><p>&copy; <span id="year">2026</span> Workzenly</p></div>
+  <nav aria-label="Footer">
+    <a href="/features/time-clock/">Time clock</a>
+    <a href="/features/scheduling/">Scheduling</a>
+    <a href="/features/payroll/">Payroll</a>
+    <a href="/features/pto/">PTO</a>
+    <a href="/solutions/">Solutions</a>
+    <a href="/tools/">Best tools</a>
+    <a href="/templates/">Free templates</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/blog/">Guides</a>
+  </nav>
+  <p><a href="mailto:info@workzenly.com">info@workzenly.com</a> &middot; <a href="https://www.linkedin.com/company/workzenly" target="_blank" rel="noopener">LinkedIn</a></p>
+</footer>
+<script src="/lead.js" defer></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
