@@ -3066,6 +3066,25 @@
    "feature": "time-and-attendance"
   },
   {
+   "section": "blog",
+   "batch": "H_software",
+   "slug": "black-friday-saas-deals-2026",
+   "url": "/blog/black-friday-saas-deals-2026/",
+   "keyword": "black friday saas deals",
+   "intent": "commercial",
+   "volume": 0,
+   "kd": 0,
+   "volume_source": "unknown",
+   "country": "us",
+   "secondary": [
+    "black friday software deals 2026",
+    "cyber monday saas deals",
+    "saas discount codes"
+   ],
+   "tool": false,
+   "feature": "payroll"
+  },
+  {
    "section": "employee-monitoring",
    "batch": "EM_pillar",
    "role": "pillar",
