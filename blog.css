@@ -112,6 +112,8 @@
 .tool { background: var(--surface); border-radius: var(--radius); padding: 28px; }
 .tool__title { font-size: 22px; font-weight: 600; letter-spacing: -0.02em; margin: 0 0 18px !important; }
 .tool__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 0 !important; }
+.tool__sub { grid-column: 1 / -1; margin: 8px 0 -4px !important; padding-top: 14px; border-top: 1px solid #262626; font-size: 15px; font-weight: 600; color: var(--accent); }
+#nt-rows { padding-top: 10px; border-top: 1px solid #262626; }
 .tool label { display: block; font-size: 14px; color: var(--muted); margin-bottom: 6px; }
 .tool input, .tool select {
   width: 100%; height: 50px; padding: 0 14px; border-radius: 8px;
