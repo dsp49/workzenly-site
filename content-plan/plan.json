@@ -3085,6 +3085,506 @@
    "feature": "payroll"
   },
   {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "what-is-payroll",
+   "url": "/blog/what-is-payroll/",
+   "keyword": "what is payroll",
+   "intent": "informational",
+   "volume": 14800,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "payroll meaning",
+    "payroll definition",
+    "how payroll works",
+    "types of payroll"
+   ],
+   "tool": false,
+   "feature": "payroll"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "applicant-tracking-system",
+   "url": "/blog/applicant-tracking-system/",
+   "keyword": "applicant tracking system",
+   "intent": "informational",
+   "volume": 33100,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "what is an applicant tracking system",
+    "ats meaning",
+    "ats software",
+    "how does an ats work"
+   ],
+   "tool": false,
+   "feature": "hiring"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "what-is-hris",
+   "url": "/blog/what-is-hris/",
+   "keyword": "what is hris",
+   "intent": "informational",
+   "volume": 27100,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "hris meaning",
+    "hris system",
+    "human resources information system",
+    "hris vs hrms"
+   ],
+   "tool": false,
+   "feature": "hr-documents"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "performance-improvement-plan",
+   "url": "/blog/performance-improvement-plan/",
+   "keyword": "performance improvement plan",
+   "intent": "informational",
+   "volume": 33100,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "what is a pip",
+    "pip at work",
+    "performance improvement plan template",
+    "performance improvement plan example"
+   ],
+   "tool": false,
+   "feature": "performance-reviews"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "360-degree-feedback",
+   "url": "/blog/360-degree-feedback/",
+   "keyword": "360 degree feedback",
+   "intent": "informational",
+   "volume": 14800,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "360 feedback",
+    "360 review",
+    "360 degree feedback questions",
+    "360 performance review"
+   ],
+   "tool": false,
+   "feature": "performance-reviews"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "split-shift",
+   "url": "/blog/split-shift/",
+   "keyword": "split shift",
+   "intent": "informational",
+   "volume": 9900,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "what is a split shift",
+    "split shift pay",
+    "split shift premium",
+    "split shift california"
+   ],
+   "tool": false,
+   "feature": "scheduling"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "on-call-pay",
+   "url": "/blog/on-call-pay/",
+   "keyword": "on call pay",
+   "intent": "informational",
+   "volume": 6600,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "on-call pay laws",
+    "do you get paid for on call",
+    "on call hours worked",
+    "standby pay"
+   ],
+   "tool": false,
+   "feature": "overtime-tracking"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "predictive-scheduling",
+   "url": "/blog/predictive-scheduling/",
+   "keyword": "predictive scheduling",
+   "intent": "informational",
+   "volume": 2900,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "fair workweek law",
+    "predictive scheduling laws",
+    "secure scheduling",
+    "predictability pay"
+   ],
+   "tool": false,
+   "feature": "scheduling"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "per-diem",
+   "url": "/blog/per-diem/",
+   "keyword": "per diem",
+   "intent": "informational",
+   "volume": 74000,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "per diem meaning",
+    "per diem rates 2026",
+    "gsa per diem",
+    "per diem for employees"
+   ],
+   "tool": false,
+   "feature": "expenses"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "accountable-plan",
+   "url": "/blog/accountable-plan/",
+   "keyword": "accountable plan",
+   "intent": "informational",
+   "volume": 4400,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "accountable plan rules",
+    "accountable vs nonaccountable plan",
+    "accountable plan reimbursement",
+    "irs accountable plan"
+   ],
+   "tool": false,
+   "feature": "expenses"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "probationary-period",
+   "url": "/blog/probationary-period/",
+   "keyword": "probationary period",
+   "intent": "informational",
+   "volume": 14800,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "what is a probationary period",
+    "90 day probationary period",
+    "probation period at work",
+    "probationary employee"
+   ],
+   "tool": false,
+   "feature": "onboarding"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "employee-offboarding",
+   "url": "/blog/employee-offboarding/",
+   "keyword": "employee offboarding",
+   "intent": "informational",
+   "volume": 8100,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "offboarding",
+    "offboarding checklist",
+    "offboarding process",
+    "what is offboarding"
+   ],
+   "tool": false,
+   "feature": "onboarding"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "labor-cost-percentage",
+   "url": "/blog/labor-cost-percentage/",
+   "keyword": "labor cost percentage",
+   "intent": "informational",
+   "volume": 2400,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "labor cost percentage formula",
+    "restaurant labor cost percentage",
+    "how to calculate labor cost",
+    "labor cost"
+   ],
+   "tool": false,
+   "feature": "scheduling"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "reporting-time-pay",
+   "url": "/blog/reporting-time-pay/",
+   "keyword": "reporting time pay",
+   "intent": "informational",
+   "volume": 1900,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "show up pay",
+    "show-up pay",
+    "reporting time pay california",
+    "call-in pay"
+   ],
+   "tool": false,
+   "feature": "scheduling"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "job-requisition",
+   "url": "/blog/job-requisition/",
+   "keyword": "job requisition",
+   "intent": "informational",
+   "volume": 6600,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "what is a job requisition",
+    "job requisition form",
+    "requisition number",
+    "job requisition vs job posting"
+   ],
+   "tool": false,
+   "feature": "hiring"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "living-wage",
+   "url": "/blog/living-wage/",
+   "keyword": "living wage",
+   "intent": "informational",
+   "volume": 40500,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "what is a living wage",
+    "living wage vs minimum wage",
+    "living wage calculator",
+    "living wage by state"
+   ],
+   "tool": false,
+   "feature": "payroll"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "total-compensation",
+   "url": "/blog/total-compensation/",
+   "keyword": "total compensation",
+   "intent": "informational",
+   "volume": 6600,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "what is total compensation",
+    "total compensation statement",
+    "total compensation package",
+    "total rewards"
+   ],
+   "tool": false,
+   "feature": "payroll"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "supplemental-wages",
+   "url": "/blog/supplemental-wages/",
+   "keyword": "supplemental wages",
+   "intent": "informational",
+   "volume": 2900,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "supplemental wages tax rate",
+    "bonus tax rate",
+    "supplemental pay",
+    "how are bonuses taxed"
+   ],
+   "tool": false,
+   "feature": "payroll"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "clopening",
+   "url": "/blog/clopening/",
+   "keyword": "clopening",
+   "intent": "informational",
+   "volume": 2400,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "clopening shift",
+    "clopening laws",
+    "rest between shifts",
+    "close open shift"
+   ],
+   "tool": false,
+   "feature": "scheduling"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "leave-of-absence",
+   "url": "/blog/leave-of-absence/",
+   "keyword": "leave of absence",
+   "intent": "informational",
+   "volume": 22200,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "what is a leave of absence",
+    "leave of absence policy",
+    "personal leave of absence",
+    "leave of absence request"
+   ],
+   "tool": false,
+   "feature": "pto"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "sabbatical",
+   "url": "/blog/sabbatical/",
+   "keyword": "sabbatical",
+   "intent": "informational",
+   "volume": 27100,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "what is a sabbatical",
+    "sabbatical leave",
+    "paid sabbatical",
+    "sabbatical policy"
+   ],
+   "tool": false,
+   "feature": "pto"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "okrs",
+   "url": "/blog/okrs/",
+   "keyword": "okrs",
+   "intent": "informational",
+   "volume": 33100,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "what are okrs",
+    "objectives and key results",
+    "okr examples",
+    "okr vs kpi"
+   ],
+   "tool": false,
+   "feature": "performance-reviews"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "employee-referral-program",
+   "url": "/blog/employee-referral-program/",
+   "keyword": "employee referral program",
+   "intent": "informational",
+   "volume": 6600,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "employee referral bonus",
+    "referral program ideas",
+    "how employee referrals work",
+    "referral bonus tax"
+   ],
+   "tool": false,
+   "feature": "hiring"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "personal-day",
+   "url": "/blog/personal-day/",
+   "keyword": "personal day",
+   "intent": "informational",
+   "volume": 8100,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "what is a personal day",
+    "personal day vs sick day",
+    "personal day policy",
+    "personal time off"
+   ],
+   "tool": false,
+   "feature": "pto"
+  },
+  {
+   "section": "blog",
+   "batch": "T_glossary",
+   "slug": "signing-bonus",
+   "url": "/blog/signing-bonus/",
+   "keyword": "signing bonus",
+   "intent": "informational",
+   "volume": 12100,
+   "kd": 0,
+   "volume_source": "estimate_2026-11",
+   "country": "us",
+   "secondary": [
+    "sign-on bonus",
+    "signing bonus clawback",
+    "signing bonus tax",
+    "how signing bonuses work"
+   ],
+   "tool": false,
+   "feature": "hiring"
+  },
+  {
    "section": "employee-monitoring",
    "batch": "EM_pillar",
    "role": "pillar",
