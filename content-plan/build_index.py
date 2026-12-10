@@ -223,6 +223,9 @@ for s in ("tools", "templates", "blog"):
 for p in PLAN["posts"]:
     if p.get("section") == "employee-monitoring" and p.get("published") and os.path.isfile(os.path.join(ROOT, p["url"].strip("/"), "index.html")):
         urls.append((p["url"], {"pillar": "0.9", "hub": "0.8"}.get(p.get("role"), "0.7")))
+# pages flagged "noindex" in plan.json carry <meta name="robots" content="noindex, follow"> and stay out of the sitemap
+NOINDEX = {p["url"] for p in PLAN["posts"] if p.get("noindex")}
+urls = [(u, pr) for u, pr in urls if u not in NOINDEX]
 # lastmod comes from each page's own JSON-LD dateModified, so a rebuild or a
 # sitewide nav tweak never re-dates old pages. Hubs take the newest date of
 # the pages they list. Bump a page's dateModified only when its content changes.
