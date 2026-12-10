@@ -137,6 +137,13 @@ def hub(section, items, counts):
     page = f"""<!doctype html>
 <html lang="en">
 <head>
+  <!-- Google tag -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-M8GLPWMN"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){{dataLayer.push(arguments);}}
+    gtag('js', new Date());
+  </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{esc(cfg["title"])}</title>
