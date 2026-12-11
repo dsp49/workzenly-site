@@ -887,7 +887,7 @@
   </url>
   <url>
     <loc>https://workzenly.com/about/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -897,7 +897,22 @@
   </url>
   <url>
     <loc>https://workzenly.com/authors/bhagya-lakshmi/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://workzenly.com/contact/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://workzenly.com/editorial-policy/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://workzenly.com/how-we-review-software/</loc>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.5</priority>
   </url>
 </urlset>
