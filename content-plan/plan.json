@@ -6237,6 +6237,70 @@
    "feature": "timesheets",
    "published": true,
    "noindex": true
+  },
+  {
+   "batch": "G_dec2026",
+   "slug": "no-tax-on-overtime",
+   "url": "/blog/no-tax-on-overtime/",
+   "keyword": "no tax on overtime",
+   "intent": "informational",
+   "country": "us",
+   "secondary": [
+    "qualified overtime compensation",
+    "no tax on overtime deduction",
+    "w2 box 12 code tt"
+   ],
+   "tool": false,
+   "feature": "payroll",
+   "section": "blog"
+  },
+  {
+   "batch": "G_dec2026",
+   "slug": "no-tax-on-tips",
+   "url": "/blog/no-tax-on-tips/",
+   "keyword": "no tax on tips",
+   "intent": "informational",
+   "country": "us",
+   "secondary": [
+    "qualified tips deduction",
+    "no tax on tips deduction",
+    "w2 box 12 code tp"
+   ],
+   "tool": false,
+   "feature": "payroll",
+   "section": "blog"
+  },
+  {
+   "batch": "G_dec2026",
+   "slug": "fair-labor-standards-act",
+   "url": "/blog/fair-labor-standards-act/",
+   "keyword": "fair labor standards act",
+   "intent": "informational",
+   "country": "us",
+   "secondary": [
+    "flsa",
+    "flsa overtime",
+    "flsa minimum wage"
+   ],
+   "tool": false,
+   "feature": "time-clock",
+   "section": "blog"
+  },
+  {
+   "batch": "G_dec2026",
+   "slug": "salary-vs-hourly",
+   "url": "/blog/salary-vs-hourly/",
+   "keyword": "salary vs hourly",
+   "intent": "informational",
+   "country": "us",
+   "secondary": [
+    "salary vs hourly pay",
+    "salaried vs hourly employees",
+    "hourly vs salary"
+   ],
+   "tool": false,
+   "feature": "payroll",
+   "section": "blog"
   }
  ],
  "features": [
