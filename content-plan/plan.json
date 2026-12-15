@@ -6237,6 +6237,182 @@
    "feature": "timesheets",
    "published": true,
    "noindex": true
+  },
+  {
+   "batch": "G_dec2026",
+   "slug": "no-tax-on-overtime",
+   "url": "/blog/no-tax-on-overtime/",
+   "keyword": "no tax on overtime",
+   "intent": "informational",
+   "country": "us",
+   "secondary": [
+    "qualified overtime compensation",
+    "no tax on overtime deduction",
+    "w2 box 12 code tt"
+   ],
+   "tool": false,
+   "feature": "payroll",
+   "section": "blog"
+  },
+  {
+   "batch": "G_dec2026",
+   "slug": "no-tax-on-tips",
+   "url": "/blog/no-tax-on-tips/",
+   "keyword": "no tax on tips",
+   "intent": "informational",
+   "country": "us",
+   "secondary": [
+    "qualified tips deduction",
+    "no tax on tips deduction",
+    "w2 box 12 code tp"
+   ],
+   "tool": false,
+   "feature": "payroll",
+   "section": "blog"
+  },
+  {
+   "batch": "G_dec2026",
+   "slug": "fair-labor-standards-act",
+   "url": "/blog/fair-labor-standards-act/",
+   "keyword": "fair labor standards act",
+   "intent": "informational",
+   "country": "us",
+   "secondary": [
+    "flsa",
+    "flsa overtime",
+    "flsa minimum wage"
+   ],
+   "tool": false,
+   "feature": "time-clock",
+   "section": "blog"
+  },
+  {
+   "batch": "G_dec2026",
+   "slug": "double-time-pay",
+   "url": "/blog/double-time-pay/",
+   "keyword": "double time pay",
+   "intent": "informational",
+   "country": "us",
+   "secondary": [
+    "what is double time",
+    "double time california",
+    "double time calculation"
+   ],
+   "tool": false,
+   "feature": "payroll",
+   "section": "blog"
+  },
+  {
+   "batch": "G_dec2026",
+   "slug": "biweekly-vs-semimonthly-pay",
+   "url": "/blog/biweekly-vs-semimonthly-pay/",
+   "keyword": "biweekly vs semimonthly",
+   "intent": "informational",
+   "country": "us",
+   "secondary": [
+    "biweekly vs semi monthly pay",
+    "semimonthly pay",
+    "biweekly pay"
+   ],
+   "tool": false,
+   "feature": "payroll",
+   "section": "blog"
+  },
+  {
+   "batch": "G_dec2026",
+   "slug": "salary-vs-hourly",
+   "url": "/blog/salary-vs-hourly/",
+   "keyword": "salary vs hourly",
+   "intent": "informational",
+   "country": "us",
+   "secondary": [
+    "salary vs hourly pay",
+    "salaried vs hourly employees",
+    "hourly vs salary"
+   ],
+   "tool": false,
+   "feature": "payroll",
+   "section": "blog"
+  },
+  {
+   "batch": "G_dec2026",
+   "slug": "unlimited-pto",
+   "url": "/blog/unlimited-pto/",
+   "keyword": "unlimited pto",
+   "intent": "informational",
+   "country": "us",
+   "secondary": [
+    "unlimited pto policy",
+    "unlimited vacation",
+    "unlimited paid time off"
+   ],
+   "tool": false,
+   "feature": "pto",
+   "section": "blog"
+  },
+  {
+   "batch": "G_dec2026",
+   "slug": "pto-vs-sick-leave",
+   "url": "/blog/pto-vs-sick-leave/",
+   "keyword": "pto vs sick leave",
+   "intent": "informational",
+   "country": "us",
+   "secondary": [
+    "pto vs sick time",
+    "sick leave vs pto",
+    "combined pto policy"
+   ],
+   "tool": false,
+   "feature": "pto",
+   "section": "blog"
+  },
+  {
+   "batch": "G_dec2026",
+   "slug": "shift-schedules",
+   "url": "/blog/shift-schedules/",
+   "keyword": "shift schedule",
+   "intent": "informational",
+   "country": "us",
+   "secondary": [
+    "types of shift schedules",
+    "rotating schedule",
+    "rotating shift schedule"
+   ],
+   "tool": false,
+   "feature": "scheduling",
+   "section": "blog"
+  },
+  {
+   "batch": "G_dec2026",
+   "slug": "12-hour-shift-schedules",
+   "url": "/blog/12-hour-shift-schedules/",
+   "keyword": "12 hour shift schedule",
+   "intent": "informational",
+   "country": "us",
+   "secondary": [
+    "12 hour shift schedules",
+    "4 on 4 off schedule",
+    "3 12 hour shifts"
+   ],
+   "tool": false,
+   "feature": "scheduling",
+   "section": "blog"
+  },
+  {
+   "batch": "G_dec2026",
+   "slug": "unpaid-time-off",
+   "url": "/blog/unpaid-time-off/",
+   "keyword": "unpaid time off",
+   "intent": "informational",
+   "country": "us",
+   "secondary": [
+    "unpaid leave",
+    "unpaid time off policy",
+    "unpaid personal leave"
+   ],
+   "tool": false,
+   "feature": "pto",
+   "section": "blog"
   }
  ],
  "features": [
