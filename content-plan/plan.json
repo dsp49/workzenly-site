@@ -6301,6 +6301,70 @@
    "tool": false,
    "feature": "payroll",
    "section": "blog"
+  },
+  {
+   "batch": "H_dec2026",
+   "slug": "w-2-form",
+   "url": "/blog/w-2-form/",
+   "keyword": "w2 form",
+   "intent": "informational",
+   "country": "us",
+   "secondary": [
+    "w-2 form",
+    "w-2 form explained",
+    "w2 boxes explained"
+   ],
+   "tool": false,
+   "feature": "payroll",
+   "section": "blog"
+  },
+  {
+   "batch": "H_dec2026",
+   "slug": "w-2-box-12-codes",
+   "url": "/blog/w-2-box-12-codes/",
+   "keyword": "w-2 box 12 codes",
+   "intent": "informational",
+   "country": "us",
+   "secondary": [
+    "w2 box 12 codes",
+    "box 12 code dd",
+    "w2 code tt"
+   ],
+   "tool": false,
+   "feature": "payroll",
+   "section": "blog"
+  },
+  {
+   "batch": "H_dec2026",
+   "slug": "1099-nec",
+   "url": "/blog/1099-nec/",
+   "keyword": "1099-nec",
+   "intent": "informational",
+   "country": "us",
+   "secondary": [
+    "form 1099-nec",
+    "1099 nec threshold",
+    "1099-nec deadline"
+   ],
+   "tool": false,
+   "feature": "payroll",
+   "section": "blog"
+  },
+  {
+   "batch": "H_dec2026",
+   "slug": "form-941",
+   "url": "/blog/form-941/",
+   "keyword": "form 941",
+   "intent": "informational",
+   "country": "us",
+   "secondary": [
+    "941 form",
+    "form 941 due dates",
+    "quarterly payroll tax return"
+   ],
+   "tool": false,
+   "feature": "payroll",
+   "section": "blog"
   }
  ],
  "features": [
