@@ -6365,6 +6365,70 @@
    "tool": false,
    "feature": "payroll",
    "section": "blog"
+  },
+  {
+   "batch": "G_dec2026",
+   "slug": "double-time-pay",
+   "url": "/blog/double-time-pay/",
+   "keyword": "double time pay",
+   "intent": "informational",
+   "country": "us",
+   "secondary": [
+    "what is double time",
+    "double time california",
+    "double time calculation"
+   ],
+   "tool": false,
+   "feature": "payroll",
+   "section": "blog"
+  },
+  {
+   "batch": "G_dec2026",
+   "slug": "biweekly-vs-semimonthly-pay",
+   "url": "/blog/biweekly-vs-semimonthly-pay/",
+   "keyword": "biweekly vs semimonthly",
+   "intent": "informational",
+   "country": "us",
+   "secondary": [
+    "biweekly vs semi monthly pay",
+    "semimonthly pay",
+    "biweekly pay"
+   ],
+   "tool": false,
+   "feature": "payroll",
+   "section": "blog"
+  },
+  {
+   "batch": "G_dec2026",
+   "slug": "unlimited-pto",
+   "url": "/blog/unlimited-pto/",
+   "keyword": "unlimited pto",
+   "intent": "informational",
+   "country": "us",
+   "secondary": [
+    "unlimited pto policy",
+    "unlimited vacation",
+    "unlimited paid time off"
+   ],
+   "tool": false,
+   "feature": "pto",
+   "section": "blog"
+  },
+  {
+   "batch": "G_dec2026",
+   "slug": "shift-schedules",
+   "url": "/blog/shift-schedules/",
+   "keyword": "shift schedule",
+   "intent": "informational",
+   "country": "us",
+   "secondary": [
+    "types of shift schedules",
+    "rotating schedule",
+    "rotating shift schedule"
+   ],
+   "tool": false,
+   "feature": "scheduling",
+   "section": "blog"
   }
  ],
  "features": [
